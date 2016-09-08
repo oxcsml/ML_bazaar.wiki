@@ -18,21 +18,28 @@ Tsar: Tigran.
 The informal topical meetings are in the **1st floor meeting room**.
 ###11:00-12:00 Bayesian Nonparametrics
 Tsarinas: Frauke and Konstantina
+
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |15/09/2016||||
+
 ###13:30-14:30 Probabilistic Inference
 Tsars: Sebastian and Tigran
+
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |15/09/2016||||
+
 ###14:30-15:30 Kernel Methods
 Tsarina: Qinyi
+
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |15/09/2016||||
+
 ###14:30-15:30 Deep Learning
 Tsar: Hyunjik
+
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |15/09/2016||||
