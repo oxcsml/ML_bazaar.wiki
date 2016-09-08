@@ -6,13 +6,33 @@ Meetings take place on **Thursdays** at the Department of Statistics [St Giles' 
   
 
 
-## Lunch talks
-Lunch talks take place in the **2nd floor open research area, 12:00-13:30**. Lunch talk tsar is Tigran.
+# Lunch talks
+Lunch talks take place in the **2nd floor open research area, 12:00-13:30**. 
+Tsar: Tigran.
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |15/09/2016||||
 
-##Topical meetings
-
-###Bayesian Nonparametrics
+#Topical meetings
+The informal topical meetings are in the **1st floor meeting room**.
+###11:00-12:00 Bayesian Nonparametrics
+Tsarinas: Frauke and Konstantina
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+|15/09/2016||||
+###13:30-14:30 Probabilistic Inference
+Tsars: Sebastian and Tigran
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+|15/09/2016||||
+###14:30-15:30 Kernel Methods
+Tsarina: Qinyi
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+|15/09/2016||||
+###14:30-15:30 Deep Learning
+Tsar: Hyunjik
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+|15/09/2016||||
