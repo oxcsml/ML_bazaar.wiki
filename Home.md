@@ -7,7 +7,8 @@ Meetings take place on **Thursdays** at the Department of Statistics [St Giles' 
 
 
 # Lunch talks
-Lunch talks take place in the **2nd floor open research area, 12:00-13:30**. 
+Lunch talks take place in the **2nd floor open research area, 12:00-13:30**.
+ 
 Tsar: Tigran.
 
 | Date           | Presenter   | Topic                  | Materials |
