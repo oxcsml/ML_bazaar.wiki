@@ -38,7 +38,7 @@ Tsarina: Qinyi
 |----------------|-------------|------------------------|-----------|
 |15/09/2016||||
 
-###14:30-15:30 Deep Learning
+###15:30-16:30 Deep Learning
 Tsar: Hyunjik
 
 | Date           | Presenter   | Topic                  | Materials |
