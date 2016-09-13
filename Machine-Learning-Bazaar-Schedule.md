@@ -29,7 +29,8 @@ Tsars: Sebastian and Tigran
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-|15/09/2016||||
+|15/09/2016|Sebastian|Measuring Sample Quality with Stein’s Method by Gotham and Mackey
+|[https://arxiv.org/abs/1506.03039v3](https://arxiv.org/abs/1506.03039v3) this version is more self contained|
 
 ###14:30-15:30 Kernel Methods
 Tsarina: Qinyi
