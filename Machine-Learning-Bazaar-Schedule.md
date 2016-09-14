@@ -43,4 +43,4 @@ Tsar: Hyunjik
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-|15/09/2016||||
+|15/09/2016|Hyunjik Kim|Tricks of the trade for training neural nets & Introduction to deep generative models|
