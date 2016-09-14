@@ -13,7 +13,7 @@ Tsar: Tigran.
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-|15/09/2016||||
+|15/09/2016|Dr. Seth Flaxman|Stein Variational Gradient Descent: A General Purpose Bayesian Inference Algorithm|https://arxiv.org/abs/1608.04471|
 
 #Topical meetings
 The informal topical meetings are in the **1st floor meeting room**.
