@@ -22,7 +22,7 @@ Tsarinas: Frauke and Konstantina
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-|15/09/2016||||
+|15/09/2016||Organisational Meeting||
 
 ###13:30-14:30 Probabilistic Inference
 Tsars: Sebastian and Tigran
