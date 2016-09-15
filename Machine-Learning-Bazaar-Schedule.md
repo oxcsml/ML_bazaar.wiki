@@ -31,6 +31,14 @@ Tsars: Sebastian and Tigran
 |----------------|-------------|------------------------|-----------|
 |15/09/2016|Sebastian|Measuring Sample Quality with Stein’s Method by Gotham and Mackey |[https://arxiv.org/abs/1506.03039v3](https://arxiv.org/abs/1506.03039v3) this version is more self contained|
 
+Topics
+* More on Stein discrepancy
+  * Link to estimating equations
+* MCMC in general
+ * HMC
+ * SCALE algorithm [https://arxiv.org/abs/1609.03436](https://arxiv.org/abs/1609.03436)
+* Variational Inference
+
 ###14:30-15:30 Kernel Methods
 Tsarina: Qinyi
 
