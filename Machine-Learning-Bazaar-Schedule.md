@@ -38,7 +38,7 @@ Tsarina: Qinyi
 |----------------|-------------|------------------------|-----------|
 |15/09/2016||Organisational Meeting||
 |22/09/2016||Ch. 1 of Wahba 1990|[book](http://epubs.siam.org/doi/book/10.1137/1.9781611970128)|
-|29/09/2016||Kernelised Stein Discrepancy|[paper 1](https://arxiv.org/abs/1602.02964), [paper 2](https://arxiv.org/abs/1602.03253)|
+|29/09/2016|Dino|Kernelised Stein Discrepancy|[paper 1](https://arxiv.org/abs/1602.02964), [paper 2](https://arxiv.org/abs/1602.03253)|
 ###15:30-16:30 Deep Learning
 Tsar: Hyunjik
 
