@@ -36,7 +36,8 @@ Tsarina: Qinyi
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-|15/09/2016||||
+|15/09/2016||Organisational Meeting||
+|22/09/2016||Chapter 1 of Spline Models for Observational Data|http://epubs.siam.org/doi/book/10.1137/1.9781611970128|
 
 ###15:30-16:30 Deep Learning
 Tsar: Hyunjik
