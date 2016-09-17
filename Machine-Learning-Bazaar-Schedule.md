@@ -33,12 +33,16 @@ Tsars: Sebastian and Tigran
 
 Topics
 * More on Stein discrepancy
-  * Link to estimating equations
+  * Link to estimating equations [https://projecteuclid.org/euclid.bj/1081282689](https://projecteuclid.org/euclid.bj/1081282689)
 * MCMC in general
  * HMC
- * SCALE algorithm [https://arxiv.org/abs/1609.03436](https://arxiv.org/abs/1609.03436)
+* QMC
+* MLMC 
 * Variational Inference
 
+Talks
+* SCALE algorithm (Andi) [https://arxiv.org/abs/1609.03436](https://arxiv.org/abs/1609.03436)
+* Correlated Subsampling (Arnaud)
 ###14:30-15:30 Kernel Methods
 Tsarina: Qinyi
 
