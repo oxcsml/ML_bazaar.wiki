@@ -43,6 +43,7 @@ Topics
 Talks
 * SCALE algorithm (Andi) [https://arxiv.org/abs/1609.03436](https://arxiv.org/abs/1609.03436)
 * Correlated Subsampling (Arnaud)
+
 ###14:30-15:30 Kernel Methods
 Tsarina: Qinyi
 
