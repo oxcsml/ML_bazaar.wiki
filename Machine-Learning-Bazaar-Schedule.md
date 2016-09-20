@@ -23,6 +23,7 @@ Tsarinas: Frauke and Konstantina
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |15/09/2016||Organisational Meeting||
+|22/09/2016| François | "Edge exchangeable models for network data" by Harry Crane and Walter Dempsey | https://arxiv.org/abs/1603.04571|
 
 ###13:30-14:30 Probabilistic Inference
 Tsars: Sebastian and Tigran
