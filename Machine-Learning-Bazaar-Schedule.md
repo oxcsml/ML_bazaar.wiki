@@ -71,3 +71,5 @@ Tsar: Hyunjik
 |----------------|-------------|------------------------|-----------|
 |15/09/2016||Organisational Meeting|
 |22/09/2016|Hyunjik|Introduction & Intuition for Feed-forward NNs|[DL Summer School lecture](http://videolectures.net/deeplearning2016_larochelle_neural_networks/) , [Stanford CS231n Notes](http://cs231n.github.io/)|
+
+List of references: [ML Bazaar : Deep Learning meetings material](https://github.com/oxmlcs/ML_bazaar/wiki/ML-Bazaar-:-Deep-Learning-meetings-material)
