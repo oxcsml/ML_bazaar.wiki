@@ -1,0 +1,61 @@
+Introductory material
+* Supervised Learning
+ * Feed-Forward Neural Networks
+    * Hugo Larochelle's lecture @ Deep Learning Summer School(DLSS) 2016 [[slides](https://dl.dropboxusercontent.com/u/19557502/cifar_dlss_2016.pdf)] [[video](http://videolectures.net/deeplearning2016_larochelle_neural_networks/)]
+    * Chapter 6 of Deep Learning Book by Goodfellow, Bengio & Courville [[pdf](http://www.deeplearningbook.org/contents/mlp.html)]
+    * Module 1: Neural Networks of Stanford CS231n course [[course website](http://cs231n.github.io/)]
+ * Convolutional Neural Networks (CNNs)
+    * Module 2: CNNs of Stanford CS231n course [[course website](http://cs231n.github.io/)]
+    * Chapter 9 of Deep Learning Book [[pdf](http://www.deeplearningbook.org/contents/convnets.html)]
+    * A guide to convolution arithmetic for deep learning [[pdf](https://arxiv.org/pdf/1603.07285v1.pdf)]
+ * Recurrent Neural Networks (RNNs)
+    * Yoshua Bengio's lecture @ DLSS 2016 [[slides](https://drive.google.com/file/d/0B_wzP_JlVFcKdlhTUG9KMTVjLVNhMlJKYnJybC1BcDJEVngw/view)] [[video](http://videolectures.net/deeplearning2016_bengio_neural_networks/)]
+    * Chapter 10 of Deep Learning Book [[pdf](http://www.deeplearningbook.org/contents/rnn.html)]
+* Unsupervised Learning
+ * Chapter 20 of Deep Learning Book [[pdf](http://www.deeplearningbook.org/contents/generative_models.html)]
+ * Ruslan Salakhutdinov's lecture @ DLSS 2016 [[slides](https://drive.google.com/file/d/0B_wzP_JlVFcKYXZKTkJWUWE2NjA/view)] [[video](http://videolectures.net/deeplearning2016_salakhutdinov_generative_models/)]
+
+Papers
+(Papers that have been presented previously marked by ~~strikethrough~~)
+* High-level Review
+ * Deep Learning [[pdf](https://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf)]
+* Deep Generative Models
+ * ~~Auto Encoding Variational Bayes (Variational Autoencoder)~~ [[arxiv](https://arxiv.org/abs/1312.6114)]
+ * ~~Stochastic Backpropagation and Approximate Inference in Deep Generative Models~~ [[arxiv](https://arxiv.org/abs/1401.4082)] 
+ * Importance Weighted Autoencoders [[arxiv](https://arxiv.org/abs/1509.00519)]
+ * Auxiliary Deep Generative Models [[arxiv](https://arxiv.org/abs/1602.05473)]
+ * Generative Adversarial Nets [[arxiv](https://arxiv.org/abs/1406.2661)]
+ * ~~Training Generative Neural Networks via Maximum Mean Discrepancy optimization~~ [[arxiv](https://arxiv.org/abs/1505.03906)]
+ * Adversarial Autoencoders [[arxiv](http://arxiv.org/abs/1511.05644)]
+ * Bidirectional Helmholtz Machines [[arxiv](https://arxiv.org/abs/1506.03877)]
+ * Composing graphical models with neural networks
+for structured representations and fast inference [[arxiv](http://arxiv.org/abs/1603.06277)]
+ * Improved Techniques for Training GANs [[arxiv](https://arxiv.org/abs/1606.03498)]
+ * A Note on the Evaluation of Generative Models [[arxiv](https://arxiv.org/abs/1511.01844)]
+ * A Test of Relative Similarity for Model Selection in Generative Models [[arxiv](http://arxiv.org/abs/1511.04581)]
+
+* Bayesian Deep Neural Networks
+ * ~~Bayesian Dark Knowledge~~ [[arxiv](https://arxiv.org/abs/1506.04416)]
+ * ~~Weight Uncertainty in Neural Networks (Bayes by Backprop)~~ [[arxiv](https://arxiv.org/abs/1505.05424)]
+ * Probabilistic Backpropagation for Scalable Learning of Bayesian Neural Networks [[arxiv](https://arxiv.org/abs/1502.05336)]
+ * ~~Structured and Efficient Variational Deep Learning with Matrix Gaussian Posteriors~~ [[arxiv](https://arxiv.org/abs/1603.04733)]
+
+* Modelling Stochastic Neural Networks with discrete units
+ * Reweighted Wake-Sleep [[arxiv](https://arxiv.org/abs/1406.2751)]
+ * ~~Variational Inference for Monte Carlo Objectives (VIMCO)~~ [[arxiv](https://arxiv.org/abs/1602.06725)]
+ * ~~MuProp: Unbiased Backpropagation for Stochastic Neural Networks~~ [[arxiv](http://arxiv.org/abs/1511.05176)]
+
+* Optimization
+ * Batch normalization: Accelerating deep network training by reducing internal covariate shift [[arxiv](https://arxiv.org/abs/1502.03167)]
+ * ~~Adam: A Method for Stochastic Optimization~~ [[arxiv](https://arxiv.org/abs/1412.6980)]
+* Notable Applications & Models
+ * Image Classification : ImageNet Classification with Deep CNNs [[pdf](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf)]
+ * Video Classification: Large-scale Video Classification with CNNs [[pdf](http://vision.stanford.edu/pdf/karpathy14.pdf)]
+ * Speech Recognition : DNNs for Acoustic Modeling in Speech Recognition [[pdf](http://static.googleusercontent.com/media/research.google.com/ko//pubs/archive/38131.pdf)]
+ * Image Captioning: Show, Attend and Tell: Neural Image Caption
+Generation with Visual Attention [[arxiv](https://arxiv.org/abs/1502.03044)]
+ * Question Answering: Teaching Machines to Read and Comprehend [[arxiv](https://arxiv.org/abs/1506.03340)]
+ * Visual Question Answering: Ask Your Neurons: A Neural-based Approach to Answering Questions about Images [[arxiv](https://arxiv.org/abs/1505.01121)]
+ * Machine Translation: Neural Machine Translation by Jointly Learning to Align and Translate [[arxiv](https://arxiv.org/abs/1409.0473)]
+ * Neural Turing Machines [[arxiv](https://arxiv.org/abs/1410.5401)]
+ * Memory Networks [[arxiv](http://arxiv.org/abs/1410.3916)]
