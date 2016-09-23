@@ -69,4 +69,5 @@ Tsar: Hyunjik
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-|15/09/2016|Hyunjik Kim|Tricks of the trade for training neural nets & Introduction to deep generative models|
+|15/09/2016||Organisational Meeting|
+|22/09/2016|Hyunjik|Introduction & Intuition for Feed-forward NNs|[DL Summer School lecture](http://videolectures.net/deeplearning2016_larochelle_neural_networks/) , [Stanford CS231n Notes](http://cs231n.github.io/)|
