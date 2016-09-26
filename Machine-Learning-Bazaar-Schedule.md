@@ -14,7 +14,7 @@ Tsar: Tigran.
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |15/09/2016|Dr. Seth Flaxman|Stein Variational Gradient Descent: A General Purpose Bayesian Inference Algorithm|https://arxiv.org/abs/1608.04471|
-|22/09/2016|Dr. Dmitry Chistikov|Nonnegative matrix factorization|https://arxiv.org/abs/1608.04471|
+|22/09/2016|Dr. Dmitry Chistikov|Nonnegative matrix factorization||
 #Topical meetings
 The informal topical meetings are in the **1st floor meeting room**.
 ###11:00-12:00 Bayesian Nonparametrics
@@ -32,6 +32,7 @@ Tsars: Sebastian and Tigran
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |15/09/2016|Sebastian|Measuring Sample Quality with Stein’s Method by Gotham and Mackey |[https://arxiv.org/abs/1506.03039v3](https://arxiv.org/abs/1506.03039v3) this version is more self contained|
+|22/09/2016|Tigran Nagapetyan| Introduction to QMC|dsec.pku.edu.cn/~tieli/notes/numer_anal/MCQMC_Caflisch.pdf|
 
 Topics
 * More on Stein discrepancy
