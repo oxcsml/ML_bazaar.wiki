@@ -72,7 +72,7 @@ Tsar: Hyunjik
 |----------------|-------------|------------------------|-----------|
 |15/09/2016||Organisational Meeting|
 |22/09/2016|Hyunjik|Introduction & Intuition for Feed-forward NNs|[pdf](https://github.com/oxmlcs/ML_bazaar/blob/master/feedforwardnns.pdf)|
-|22/09/2016|Leonard|Introduction to CNNs||
-|22/09/2016|Hyunjik|Introduction to RNNs||
+|29/09/2016|Leonard|Introduction to CNNs||
+|29/09/2016|Hyunjik|Introduction to RNNs||
 
 List of references: [ML Bazaar : Deep Learning meetings material](https://github.com/oxmlcs/ML_bazaar/wiki/ML-Bazaar-:-Deep-Learning-meetings-material)
