@@ -57,7 +57,7 @@ Tsarina: Qinyi
 |15/09/2016||Organisational Meeting||
 |22/09/2016||Ch. 1 of Wahba 1990|[book](http://epubs.siam.org/doi/book/10.1137/1.9781611970128)|
 |29/09/2016||**no meeting**||
-|06/10/2016|Dino|Kernelised Stein Discrepancy|[paper 1](https://arxiv.org/abs/1602.02964), [paper 2](https://arxiv.org/abs/1602.03253)|
+|06/10/2016||TBD: clashes with [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) ||
 |13/10/2016|Tamara|||
 |20/10/2016|Hyunjik|||
 |27/10/2016|Qinyi|||
