@@ -47,7 +47,9 @@ for structured representations and fast inference [[arxiv](http://arxiv.org/abs/
 
 * Optimization
  * Batch normalization: Accelerating deep network training by reducing internal covariate shift [[arxiv](https://arxiv.org/abs/1502.03167)]
+ * Layer normalization [[arxiv](https://arxiv.org/abs/1607.06450)]
  * ~~Adam: A Method for Stochastic Optimization~~ [[arxiv](https://arxiv.org/abs/1412.6980)]
+
 * Notable Applications & Models
  * Image Classification : ImageNet Classification with Deep CNNs [[pdf](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf)]
  * Video Classification: Large-scale Video Classification with CNNs [[pdf](http://vision.stanford.edu/pdf/karpathy14.pdf)]
@@ -59,3 +61,7 @@ Generation with Visual Attention [[arxiv](https://arxiv.org/abs/1502.03044)]
  * Machine Translation: Neural Machine Translation by Jointly Learning to Align and Translate [[arxiv](https://arxiv.org/abs/1409.0473)]
  * Neural Turing Machines [[arxiv](https://arxiv.org/abs/1410.5401)]
  * Memory Networks [[arxiv](http://arxiv.org/abs/1410.3916)]
+
+* Others
+ * Do Deep Nets Really Need to be Deep? [[arxiv](http://arxiv.org/abs/1312.6184)]
+ * The Loss Surfaces of Multilayer Networks [[arxiv](http://arxiv.org/abs/1412.0233)]
