@@ -16,7 +16,8 @@ Tsar: Tigran.
 |15/09/2016|Dr. Seth Flaxman|Stein Variational Gradient Descent: A General Purpose Bayesian Inference Algorithm|https://arxiv.org/abs/1608.04471|
 |22/09/2016|Dr. Dmitry Chistikov|Nonnegative matrix factorization||
 #Topical meetings
-The informal topical meetings are in the **1st floor meeting room**.
+The informal topical meetings are in the **1st floor meeting room**.  
+
 ###11:00-12:00 Bayesian Nonparametrics
 Tsarinas: Frauke and Konstantina
 
@@ -24,8 +25,9 @@ Tsarinas: Frauke and Konstantina
 |----------------|-------------|------------------------|-----------|
 |15/09/2016||Organisational Meeting||
 |22/09/2016| François | "Edge exchangeable models for network data" by Harry Crane and Walter Dempsey | https://arxiv.org/abs/1603.04571|
-|29/09/2016|  |no meeting | |
-
+|29/09/2016|  |No Meeting | |  
+|  
+  
 ###13:30-14:30 Probabilistic Inference
 Tsars: Sebastian and Tigran
 
