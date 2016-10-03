@@ -75,8 +75,9 @@ Tsar: Hyunjik
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |15/09/2016||Organisational Meeting|
-|22/09/2016|Hyunjik|Introduction & Intuition for Feed-forward NNs|[pdf](https://github.com/oxmlcs/ML_bazaar/blob/master/feedforwardnns.pdf)|
-|29/09/2016|Leonard|Introduction to CNNs||
-|29/09/2016|Hyunjik|Introduction to RNNs||
+|22/09/2016|Hyunjik|Introduction & Intuition for Feed-forward NNs|[notes](https://github.com/oxmlcs/ML_bazaar/blob/master/feedforwardnns.pdf)|
+|29/09/2016|Leonard|Introduction to CNNs|[notes - module 2 of Stanford CS231n course](http://cs231n.github.io/)|
+|29/09/2016|Hyunjik|Introduction to RNNs|[notes](https://github.com/oxmlcs/ML_bazaar/blob/master/rnn_summary.pdf)|
+|06/10/2016||Show, Attend and Tell: Neural Image Caption Generation with Visual Attention|[pdf](https://arxiv.org/pdf/1502.03044v3.pdf)|
 
 List of references: [ML Bazaar : Deep Learning meetings material](https://github.com/oxmlcs/ML_bazaar/wiki/ML-Bazaar-:-Deep-Learning-meetings-material)
