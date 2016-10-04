@@ -10,7 +10,7 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |11:00-12:00 | Bayesian Nonparametrics | Everyone| Bring A Question Session | |  
 |12:00-13:30 | Lunch talk | Tigran Nagapetyan| Regression-based MLMC | |
 |13:30-14:30 | Probabilistic Inference | see Sebastian Vollmers's talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)| Measuring sample quality using Steins discrepancy | |
-
+|14:30-15:30 | Kernel Methods |see Arthur Gretton's talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)|[paper](https://arxiv.org/pdf/1602.02964v4.pdf)|
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:30**.
  
