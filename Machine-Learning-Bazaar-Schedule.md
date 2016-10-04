@@ -42,7 +42,7 @@ Tsars: Sebastian and Tigran
 |15/09/2016|Sebastian|Measuring Sample Quality with Stein’s Method by Gotham and Mackey |[https://arxiv.org/abs/1506.03039v3](https://arxiv.org/abs/1506.03039v3) this version is more self contained|
 |22/09/2016|Tigran Nagapetyan| Introduction to QMC|dsec.pku.edu.cn/~tieli/notes/numer_anal/MCQMC_Caflisch.pdf|
 |29/09/2016|Andi Wang| The Scalable Langevin Exact Algorithm: Bayesian Inference for Big Data|https://arxiv.org/abs/1609.03436|
-
+|06/10/2016||Sebastian Vollmer see talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)| Measuring sample quality using Steins discrepancy ||
 
 Topics
 * More on Stein discrepancy
