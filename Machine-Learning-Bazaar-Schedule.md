@@ -21,6 +21,10 @@ Tsar: Tigran.
 |----------------|-------------|------------------------|-----------|
 |15/09/2016|Dr. Seth Flaxman|Stein Variational Gradient Descent: A General Purpose Bayesian Inference Algorithm|https://arxiv.org/abs/1608.04471|
 |22/09/2016|Dr. Dmitry Chistikov|Nonnegative matrix factorization||
+|29/09/2016|Dr. Konstantina Palla |Scene Labeling with LSTM Recurrent Neural Networks|goo.gl/B4A41G|
+|06/10/2016|Dr. Tigran Nagapetyan |Regression Based Multilevel Monte Carlo||
+
+
 #Topical meetings
 The informal topical meetings are in the **1st floor meeting room**.  
 
@@ -42,8 +46,8 @@ Tsars: Sebastian and Tigran
 |15/09/2016|Sebastian|Measuring Sample Quality with Stein’s Method by Gotham and Mackey |[https://arxiv.org/abs/1506.03039v3](https://arxiv.org/abs/1506.03039v3) this version is more self contained|
 |22/09/2016|Tigran Nagapetyan| Introduction to QMC|dsec.pku.edu.cn/~tieli/notes/numer_anal/MCQMC_Caflisch.pdf|
 |29/09/2016|Andi Wang| The Scalable Langevin Exact Algorithm: Bayesian Inference for Big Data|https://arxiv.org/abs/1609.03436|
-|06/10/2016||Sebastian Vollmer see talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)| Measuring sample quality using Steins discrepancy ||
-
+|06/10/2016|Sebastian Vollmer |see talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)| Measuring sample quality using Steins discrepancy ||
+|16/10/2016|Leonard Hasenclever ||  ||
 Topics
 * More on Stein discrepancy
   * Link to estimating equations [https://projecteuclid.org/euclid.bj/1081282689](https://projecteuclid.org/euclid.bj/1081282689)
@@ -52,9 +56,6 @@ Topics
 * QMC
 * MLMC 
 * Variational Inference
-
-Talks
-* SCALE algorithm (Andi) [https://arxiv.org/abs/1609.03436](https://arxiv.org/abs/1609.03436)
 * Correlated Subsampling (Arnaud)
 
 ###14:30-15:30 Kernel Methods
