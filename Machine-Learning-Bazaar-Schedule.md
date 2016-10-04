@@ -11,6 +11,7 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |12:00-13:30 | Lunch talk | Tigran Nagapetyan| Regression-based MLMC | |
 |13:30-14:30 | Probabilistic Inference | see Sebastian Vollmers's talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)| Measuring sample quality using Steins discrepancy | |
 |14:30-15:30 | Kernel Methods |see Arthur Gretton's talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)|A Kernel Test of Goodness of Fit|[paper](https://arxiv.org/pdf/1602.02964v4.pdf)|
+|15:30-16:30|Deep Learning|Group Discussion|Show, Attend and Tell: Neural Image Caption Generation with Visual Attention|[pdf](https://arxiv.org/pdf/1502.03044v3.pdf)|
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:30**.
  
