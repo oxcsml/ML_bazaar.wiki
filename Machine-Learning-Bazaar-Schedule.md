@@ -94,5 +94,6 @@ Tsar: Hyunjik
 |10/11/2016|Tammo|||
 |17/11/2016|Qinyi|||
 |24/11/2016|Jovana|||
+|01/12/2016|Konstantina|||
 
 List of references: [ML Bazaar : Deep Learning meetings material](https://github.com/oxmlcs/ML_bazaar/wiki/ML-Bazaar-:-Deep-Learning-meetings-material)
