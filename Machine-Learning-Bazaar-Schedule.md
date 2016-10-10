@@ -34,7 +34,7 @@ Tsarinas: Frauke and Konstantina
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |15/09/2016||Organisational Meeting||
-|22/09/2016| François | "Edge exchangeable models for network data" by Harry Crane and Walter Dempsey | https://arxiv.org/abs/1603.04571|
+|22/09/2016| François | "Edge exchangeable models for network data" by Harry Crane and Walter Dempsey | [Paper](https://arxiv.org/abs/1603.04571)|
 |29/09/2016|  |No Meeting | |  
 |06/10/2016| Everyone | Bring A Question Session | |  
 |13/10/2016|Tamara & Giuseppe | Asymptotics & Posterior Consistency| [Notes](http://www.math.leidenuniv.nl/%7Eavdvaart/BNP/BNP.pdf) |
