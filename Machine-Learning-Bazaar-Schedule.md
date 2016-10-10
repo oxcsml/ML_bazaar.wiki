@@ -88,8 +88,8 @@ Tsar: Hyunjik
 |29/09/2016|Hyunjik|Introduction to RNNs|[notes](https://github.com/oxmlcs/ML_bazaar/blob/master/rnn_summary.pdf)|
 |06/10/2016|Group Discussion|Show, Attend and Tell: Neural Image Caption Generation with Visual Attention|[pdf](https://arxiv.org/pdf/1502.03044v3.pdf)|
 |13/10/2016|Stefan|||
-|20/10/2016|Leon|||
-|27/10/2016|Kaspar|||
+|20/10/2016|Kaspar|||
+|27/10/2016|Leon|||
 |03/11/2016|Group Discussion|||
 |10/11/2016|Tammo|||
 |17/11/2016|Qinyi|||
