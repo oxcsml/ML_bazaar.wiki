@@ -68,7 +68,7 @@ Tsarina: Qinyi
 |22/09/2016||Ch. 1 of Wahba 1990|[book](http://epubs.siam.org/doi/book/10.1137/1.9781611970128)|
 |29/09/2016||**no meeting**||
 |06/10/2016||see Arthur Gretton's talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)|[paper](https://arxiv.org/pdf/1602.02964v4.pdf)|
-|13/10/2016|Tamara|||
+|13/10/2016|Tamara| Bayesian Nonparametric Kernel Learning | [paper](http://jmlr.org/proceedings/papers/v51/oliva16.pdf)  |
 |20/10/2016|Hyunjik|||
 |27/10/2016|Qinyi|||
 |03/11/2016|Seth|||
@@ -76,6 +76,7 @@ Tsarina: Qinyi
 |17/11/2016|Dino|||
 |24/11/2016|Jovana|||
 
+[Meeting Archive](https://github.com/BigBayes/kernels_reading_group/wiki/Meetings-Archive)
 
 ###15:30-16:30 Deep Learning
 Tsar: Hyunjik
