@@ -19,11 +19,11 @@ Tsar: Tigran.
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-|15/09/2016|Dr. Seth Flaxman|Stein Variational Gradient Descent: A General Purpose Bayesian Inference Algorithm|https://arxiv.org/abs/1608.04471|
+|15/09/2016|Dr. Seth Flaxman|Stein Variational Gradient Descent: A General Purpose Bayesian Inference Algorithm|[Paper](https://arxiv.org/abs/1608.04471)|
 |22/09/2016|Dr. Dmitry Chistikov|Nonnegative matrix factorization||
-|29/09/2016|Dr. Konstantina Palla |Scene Labeling with LSTM Recurrent Neural Networks|goo.gl/B4A41G|
+|29/09/2016|Dr. Konstantina Palla |Scene Labeling with LSTM Recurrent Neural Networks|[Paper](https://goo.gl/B4A41G)|
 |06/10/2016|Dr. Tigran Nagapetyan |Regression Based Multilevel Monte Carlo||
-|13/10/2016| Hyuinjik Kim | Rényi Divergence Variational Inference |[Article](https://arxiv.org/pdf/1602.02311v2) |
+|13/10/2016| Hyuinjik Kim | Rényi Divergence Variational Inference |[Paper](https://arxiv.org/pdf/1602.02311v2) |
 
 
 #Topical meetings
