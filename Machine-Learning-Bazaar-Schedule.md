@@ -24,8 +24,13 @@ Tsar: Tigran.
 |29/09/2016|Dr. Konstantina Palla |Scene Labeling with LSTM Recurrent Neural Networks|[Paper](https://goo.gl/B4A41G)|
 |06/10/2016|Dr. Tigran Nagapetyan |Regression Based Multilevel Monte Carlo||
 |13/10/2016| Hyuinjik Kim | Rényi Divergence Variational Inference |[Paper](https://arxiv.org/pdf/1602.02311v2) |
-
-
+|20/10/2016| | ||
+|27/10/2016| | ||
+|03/11/2016| | ||
+|10/11/2016| Dino | ||
+|17/11/2016| | ||
+|24/11/2016| | ||
+|01/12/2016| | ||
 #Topical meetings
 The informal topical meetings are in the **1st floor meeting room**.  
 
