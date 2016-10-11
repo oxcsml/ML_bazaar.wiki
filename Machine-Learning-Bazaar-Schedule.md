@@ -8,8 +8,8 @@ Meetings take place on **Thursdays** at the Department of Statistics [St Giles' 
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
 |11:00-12:00 | Bayesian Nonparametrics | Tamara & Giuseppe | Asymptotics & Posterior Consistency| [Notes](http://www.math.leidenuniv.nl/%7Eavdvaart/BNP/BNP.pdf) |
-|12:00-13:30 | Lunch talk | Hyuinjik | Rényi Divergence Variational Inference |[Article](https://arxiv.org/pdf/1602.02311v2) |
-|13:30-14:30 | Probabilistic Inference | see Sebastian Vollmers's talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)| Measuring sample quality using Steins discrepancy | |
+|12:00-13:30 | Lunch talk | Hyuinjik Kim | Rényi Divergence Variational Inference |[Article](https://arxiv.org/pdf/1602.02311v2) |
+|13:30-14:30 | Probabilistic Inference | Leonard Hasenclever| Variational Inference with Normalizing Flows, ICML 2015| [Article](http://jmlr.org/proceedings/papers/v37/rezende15.pdf) |
 |14:30-15:30 | Kernel Methods |see Arthur Gretton's talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)|A Kernel Test of Goodness of Fit|[paper](https://arxiv.org/pdf/1602.02964v4.pdf)|
 |15:30-16:30|Deep Learning|Group Discussion|Show, Attend and Tell: Neural Image Caption Generation with Visual Attention|[pdf](https://arxiv.org/pdf/1502.03044v3.pdf)|
 # Lunch talks
@@ -23,6 +23,7 @@ Tsar: Tigran.
 |22/09/2016|Dr. Dmitry Chistikov|Nonnegative matrix factorization||
 |29/09/2016|Dr. Konstantina Palla |Scene Labeling with LSTM Recurrent Neural Networks|goo.gl/B4A41G|
 |06/10/2016|Dr. Tigran Nagapetyan |Regression Based Multilevel Monte Carlo||
+|13/10/2016| Hyuinjik Kim | Rényi Divergence Variational Inference |[Article](https://arxiv.org/pdf/1602.02311v2) |
 
 
 #Topical meetings
@@ -48,7 +49,7 @@ Tsars: Sebastian and Tigran
 |22/09/2016|Tigran Nagapetyan| Introduction to QMC|dsec.pku.edu.cn/~tieli/notes/numer_anal/MCQMC_Caflisch.pdf|
 |29/09/2016|Andi Wang| The Scalable Langevin Exact Algorithm: Bayesian Inference for Big Data|https://arxiv.org/abs/1609.03436|
 |06/10/2016|Sebastian Vollmer |see talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)| Measuring sample quality using Steins discrepancy ||
-|16/10/2016|Leonard Hasenclever ||  ||
+|16/10/2016| Leonard Hasenclever| Variational Inference with Normalizing Flows, ICML 2015| [Article](http://jmlr.org/proceedings/papers/v37/rezende15.pdf) |
 Topics
 * More on Stein discrepancy
   * Link to estimating equations [https://projecteuclid.org/euclid.bj/1081282689](https://projecteuclid.org/euclid.bj/1081282689)
