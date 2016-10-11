@@ -10,8 +10,8 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |11:00-12:00 | Bayesian Nonparametrics | Tamara & Giuseppe | Asymptotics & Posterior Consistency| [Notes](http://www.math.leidenuniv.nl/%7Eavdvaart/BNP/BNP.pdf) |
 |12:00-13:30 | Lunch talk | Hyuinjik Kim | Rényi Divergence Variational Inference |[Article](https://arxiv.org/pdf/1602.02311v2) |
 |13:30-14:30 | Probabilistic Inference | Leonard Hasenclever| Variational Inference with Normalizing Flows, ICML 2015| [Article](http://jmlr.org/proceedings/papers/v37/rezende15.pdf) |
-|14:30-15:30 | Kernel Methods |see Arthur Gretton's talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)|A Kernel Test of Goodness of Fit|[paper](https://arxiv.org/pdf/1602.02964v4.pdf)|
-|15:30-16:30|Deep Learning||||
+|14:30-15:30 | Kernel Methods |Tamara Fernandez| Bayesian Nonparametric Kernel Learning | [paper](http://jmlr.org/proceedings/papers/v51/oliva16.pdf)  |
+|15:30-16:30|Deep Learning|Stefan|||
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:30**.
  
@@ -50,15 +50,7 @@ Tsars: Sebastian and Tigran
 |29/09/2016|Andi Wang| The Scalable Langevin Exact Algorithm: Bayesian Inference for Big Data|https://arxiv.org/abs/1609.03436|
 |06/10/2016|Sebastian Vollmer |see talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)| Measuring sample quality using Steins discrepancy ||
 |16/10/2016| Leonard Hasenclever| Variational Inference with Normalizing Flows, ICML 2015| [Article](http://jmlr.org/proceedings/papers/v37/rezende15.pdf) |
-Topics
-* More on Stein discrepancy
-  * Link to estimating equations [https://projecteuclid.org/euclid.bj/1081282689](https://projecteuclid.org/euclid.bj/1081282689)
-* MCMC in general
- * HMC
-* QMC
-* MLMC 
-* Variational Inference
-* Correlated Subsampling (Arnaud)
+
 
 ###14:30-15:30 Kernel Methods
 Tsarina: Qinyi
