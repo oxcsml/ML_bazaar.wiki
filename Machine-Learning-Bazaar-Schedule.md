@@ -8,9 +8,9 @@ Meetings take place on **Thursdays** at the Department of Statistics [St Giles' 
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
 |11:00-12:00 | Bayesian Nonparametrics | Tamara & Giuseppe | Asymptotics & Posterior Consistency| [Notes](http://www.math.leidenuniv.nl/%7Eavdvaart/BNP/BNP.pdf) |
-|12:00-13:30 | Lunch talk | Hyuinjik Kim | Rényi Divergence Variational Inference |[Article](https://arxiv.org/pdf/1602.02311v2) |
-|13:30-14:30 | Probabilistic Inference | Leonard Hasenclever| Variational Inference with Normalizing Flows, ICML 2015| [Article](http://jmlr.org/proceedings/papers/v37/rezende15.pdf) |
-|14:30-15:30 | Kernel Methods |Tamara Fernandez| Bayesian Nonparametric Kernel Learning | [paper](http://jmlr.org/proceedings/papers/v51/oliva16.pdf)  |
+|12:00-13:30 | Lunch talk | Hyuinjik Kim | Rényi Divergence Variational Inference |[Paper](https://arxiv.org/pdf/1602.02311v2) |
+|13:30-14:30 | Probabilistic Inference | Leonard Hasenclever| Variational Inference with Normalizing Flows, ICML 2015| [Paper](http://jmlr.org/proceedings/papers/v37/rezende15.pdf) |
+|14:30-15:30 | Kernel Methods |Tamara Fernandez| Bayesian Nonparametric Kernel Learning | [Paper](http://jmlr.org/proceedings/papers/v51/oliva16.pdf)  |
 |15:30-16:30|Deep Learning|Stefan|||
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:30**.
@@ -45,9 +45,9 @@ Tsars: Sebastian and Tigran
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-|15/09/2016|Sebastian|Measuring Sample Quality with Stein’s Method by Gotham and Mackey |[https://arxiv.org/abs/1506.03039v3](https://arxiv.org/abs/1506.03039v3) this version is more self contained|
-|22/09/2016|Tigran Nagapetyan| Introduction to QMC|dsec.pku.edu.cn/~tieli/notes/numer_anal/MCQMC_Caflisch.pdf|
-|29/09/2016|Andi Wang| The Scalable Langevin Exact Algorithm: Bayesian Inference for Big Data|https://arxiv.org/abs/1609.03436|
+|15/09/2016|Sebastian|Measuring Sample Quality with Stein’s Method by Gotham and Mackey |[Paper](https://arxiv.org/abs/1506.03039v3) this version is more self contained|
+|22/09/2016|Tigran Nagapetyan| Introduction to QMC|[Notes](dsec.pku.edu.cn/~tieli/notes/numer_anal/MCQMC_Caflisch.pdf)|
+|29/09/2016|Andi Wang| The Scalable Langevin Exact Algorithm: Bayesian Inference for Big Data|[Paper](https://arxiv.org/abs/1609.03436)|
 |06/10/2016|Sebastian Vollmer |see talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)| Measuring sample quality using Steins discrepancy ||
 |16/10/2016| Leonard Hasenclever| Variational Inference with Normalizing Flows, ICML 2015| [Article](http://jmlr.org/proceedings/papers/v37/rezende15.pdf) |
 
@@ -60,8 +60,8 @@ Tsarina: Qinyi
 |15/09/2016||Organisational Meeting||
 |22/09/2016||Ch. 1 of Wahba 1990|[book](http://epubs.siam.org/doi/book/10.1137/1.9781611970128)|
 |29/09/2016||**no meeting**||
-|06/10/2016||see Arthur Gretton's talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)|[paper](https://arxiv.org/pdf/1602.02964v4.pdf)|
-|13/10/2016|Tamara| Bayesian Nonparametric Kernel Learning | [paper](http://jmlr.org/proceedings/papers/v51/oliva16.pdf)  |
+|06/10/2016||see Arthur Gretton's talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)|[Paper](https://arxiv.org/pdf/1602.02964v4.pdf)|
+|13/10/2016|Tamara| Bayesian Nonparametric Kernel Learning | [Paper](http://jmlr.org/proceedings/papers/v51/oliva16.pdf)  |
 |20/10/2016|Hyunjik|||
 |27/10/2016|Qinyi|||
 |03/11/2016|Seth|||
