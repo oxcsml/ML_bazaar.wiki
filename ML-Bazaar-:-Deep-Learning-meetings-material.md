@@ -33,6 +33,11 @@ for structured representations and fast inference [[arxiv](http://arxiv.org/abs/
  * Improved Techniques for Training GANs [[arxiv](https://arxiv.org/abs/1606.03498)]
  * A Note on the Evaluation of Generative Models [[arxiv](https://arxiv.org/abs/1511.01844)]
  * A Test of Relative Similarity for Model Selection in Generative Models [[arxiv](http://arxiv.org/abs/1511.04581)]
+ * Towards Conceptual Compression [[arxiv](https://arxiv.org/abs/1604.08772)]
+ * Conditional Image Generation with PixelCNN Decoders [[arxiv](https://arxiv.org/abs/1606.05328)]
+ * Sequential Neural Models with Stochastic Layers [[arxiv](https://arxiv.org/abs/1605.07571)]
+ * Unsupervised Learning of 3D Structure from Images [[arxiv](https://arxiv.org/abs/1607.00662)]
+ * Variational Autoencoder for Deep Learning of Images, Labels and Captions [[arxiv](https://arxiv.org/abs/1609.08976)]
 
 * Bayesian Deep Neural Networks
  * ~~Bayesian Dark Knowledge~~ [[arxiv](https://arxiv.org/abs/1506.04416)]
@@ -49,13 +54,14 @@ for structured representations and fast inference [[arxiv](http://arxiv.org/abs/
  * Batch normalization: Accelerating deep network training by reducing internal covariate shift [[arxiv](https://arxiv.org/abs/1502.03167)]
  * Layer normalization [[arxiv](https://arxiv.org/abs/1607.06450)]
  * ~~Adam: A Method for Stochastic Optimization~~ [[arxiv](https://arxiv.org/abs/1412.6980)]
+ * A Theoretically Grounded Application of Dropout in Recurrent Neural Networks [[arxiv](https://arxiv.org/abs/1512.05287)]
 
 * Notable Applications & Models
  * Image Classification : ImageNet Classification with Deep CNNs [[pdf](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf)]
  * Video Classification: Large-scale Video Classification with CNNs [[pdf](http://vision.stanford.edu/pdf/karpathy14.pdf)]
  * Speech Recognition : DNNs for Acoustic Modeling in Speech Recognition [[pdf](http://static.googleusercontent.com/media/research.google.com/ko//pubs/archive/38131.pdf)]
- * Image Captioning: Show, Attend and Tell: Neural Image Caption
-Generation with Visual Attention [[arxiv](https://arxiv.org/abs/1502.03044)]
+ * ~~Image Captioning: Show, Attend and Tell: Neural Image Caption
+Generation with Visual Attention~~ [[arxiv](https://arxiv.org/abs/1502.03044)]
  * Question Answering: Teaching Machines to Read and Comprehend [[arxiv](https://arxiv.org/abs/1506.03340)]
  * Visual Question Answering: Ask Your Neurons: A Neural-based Approach to Answering Questions about Images [[arxiv](https://arxiv.org/abs/1505.01121)]
  * Machine Translation: Neural Machine Translation by Jointly Learning to Align and Translate [[arxiv](https://arxiv.org/abs/1409.0473)]
