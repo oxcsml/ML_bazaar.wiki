@@ -27,6 +27,7 @@ Papers
  * Generative Adversarial Nets [[arxiv](https://arxiv.org/abs/1406.2661)]
  * ~~Training Generative Neural Networks via Maximum Mean Discrepancy optimization~~ [[arxiv](https://arxiv.org/abs/1505.03906)]
  * Adversarial Autoencoders [[arxiv](http://arxiv.org/abs/1511.05644)]
+ * f-GAN: Training Generative Neural Samplers using Variational Divergence Minimization [[arxiv](https://arxiv.org/abs/1606.00709)]
  * Bidirectional Helmholtz Machines [[arxiv](https://arxiv.org/abs/1506.03877)]
  * Composing graphical models with neural networks
 for structured representations and fast inference [[arxiv](http://arxiv.org/abs/1603.06277)]
@@ -38,6 +39,7 @@ for structured representations and fast inference [[arxiv](http://arxiv.org/abs/
  * Sequential Neural Models with Stochastic Layers [[arxiv](https://arxiv.org/abs/1605.07571)]
  * Unsupervised Learning of 3D Structure from Images [[arxiv](https://arxiv.org/abs/1607.00662)]
  * Variational Autoencoder for Deep Learning of Images, Labels and Captions [[arxiv](https://arxiv.org/abs/1609.08976)]
+ * Learning in Implicit Generative Models [[arxiv](https://arxiv.org/abs/1610.03483)]
 
 * Bayesian Deep Neural Networks
  * ~~Bayesian Dark Knowledge~~ [[arxiv](https://arxiv.org/abs/1506.04416)]
