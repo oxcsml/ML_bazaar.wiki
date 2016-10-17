@@ -73,3 +73,4 @@ Generation with Visual Attention~~ [[arxiv](https://arxiv.org/abs/1502.03044)]
 * Others
  * Do Deep Nets Really Need to be Deep? [[arxiv](http://arxiv.org/abs/1312.6184)]
  * The Loss Surfaces of Multilayer Networks [[arxiv](http://arxiv.org/abs/1412.0233)]
+ * Avoiding Pathologies in Very Deep Networks [[arxiv](https://arxiv.org/abs/1402.5836)]
