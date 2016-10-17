@@ -11,7 +11,7 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |12:00-13:30 | Lunch talk | Hyunjik Kim | Rényi Divergence Variational Inference |[Paper](https://arxiv.org/pdf/1602.02311v2) |
 |13:30-14:30 | Probabilistic Inference | Leonard Hasenclever| Variational Inference with Normalizing Flows, ICML 2015| [Paper](http://jmlr.org/proceedings/papers/v37/rezende15.pdf) |
 |14:30-15:30 | Kernel Methods |Tamara Fernandez| Bayesian Nonparametric Kernel Learning | [Paper](http://jmlr.org/proceedings/papers/v51/oliva16.pdf)  |
-|15:30-16:30|Deep Learning|Stefan|||
+|15:30-16:30|Deep Learning|Kaspar|Introduction to Deep Generative Models||
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:30**.
  
@@ -86,9 +86,7 @@ Tsar: Hyunjik
 |29/09/2016|Leonard|Introduction to CNNs|[notes - module 2 of Stanford CS231n course](http://cs231n.github.io/)|
 |29/09/2016|Hyunjik|Introduction to RNNs|[notes](https://github.com/oxmlcs/ML_bazaar/blob/master/rnn_summary.pdf)|
 |06/10/2016|Group Discussion|Show, Attend and Tell: Neural Image Caption Generation with Visual Attention|[pdf](https://arxiv.org/pdf/1502.03044v3.pdf)|
-|13/10/2016|Kaspar|Introduction to Deep Generative Models|[OpenAI blog](https://openai.com/blog/generative-models/) 
-[R.Salakhutdinov's talk @ DLSS](http://videolectures.net/deeplearning2016_salakhutdinov_generative_models/)
-[S.Mohamed's talk @ DLSS](http://videolectures.net/deeplearning2016_mohamed_generative_models/)
+|13/10/2016|Kaspar|Introduction to Deep Generative Models|[OpenAI blog](https://openai.com/blog/generative-models/) [R.Salakhutdinov's talk @ DLSS](http://videolectures.net/deeplearning2016_salakhutdinov_generative_models/) [S.Mohamed's talk @ DLSS](http://videolectures.net/deeplearning2016_mohamed_generative_models/)
 [Ch.20-DL Book](http://www.deeplearningbook.org/contents/generative_models.html)|
 |20/10/2016|Stefan|Batch Normalization & Layer Normalization|[BN](https://arxiv.org/abs/1502.03167) [LN](https://arxiv.org/abs/1607.06450)|
 |27/10/2016|Leon|||
