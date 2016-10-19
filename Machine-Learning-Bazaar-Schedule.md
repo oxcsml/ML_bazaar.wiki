@@ -11,7 +11,7 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |12:00-13:30 | Lunch talk | Hyunjik Kim | Rényi Divergence Variational Inference |[Paper](https://arxiv.org/pdf/1602.02311v2) |
 |13:30-14:30 | Probabilistic Inference | Leonard Hasenclever| Variational Inference with Normalizing Flows, ICML 2015| [Paper](http://jmlr.org/proceedings/papers/v37/rezende15.pdf) |
 |14:30-15:30 | Kernel Methods |Tamara Fernandez| Bayesian Nonparametric Kernel Learning | [Paper](http://jmlr.org/proceedings/papers/v51/oliva16.pdf)  |
-|15:30-16:30|Deep Learning|Kaspar|Introduction to Deep Generative Models||
+|15:30-16:30|Deep Learning|Stefan|Batch Normalization & Layer Normalization|[BN](https://arxiv.org/abs/1502.03167), [LN](https://arxiv.org/abs/1607.06450)|
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:30**.
  
