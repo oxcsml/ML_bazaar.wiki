@@ -55,7 +55,7 @@ Tsars: Sebastian and Tigran
 |22/09/2016|Tigran Nagapetyan| Introduction to QMC|[Notes](dsec.pku.edu.cn/~tieli/notes/numer_anal/MCQMC_Caflisch.pdf)|
 |29/09/2016|Andi Wang| The Scalable Langevin Exact Algorithm: Bayesian Inference for Big Data|[Paper](https://arxiv.org/abs/1609.03436)|
 |06/10/2016|Sebastian Vollmer |see talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)| Measuring sample quality using Steins discrepancy ||
-|16/10/2016| Leonard Hasenclever| Variational Inference with Normalizing Flows, ICML 2015| [Article](http://jmlr.org/proceedings/papers/v37/rezende15.pdf) |
+|13/10/2016| Leonard Hasenclever| Variational Inference with Normalizing Flows, ICML 2015| [Article](http://jmlr.org/proceedings/papers/v37/rezende15.pdf) |
 
 
 ###14:30-15:30 Kernel Methods
