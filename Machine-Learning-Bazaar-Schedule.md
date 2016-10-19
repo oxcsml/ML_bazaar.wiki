@@ -26,7 +26,7 @@ Tsar: Tigran.
 |13/10/2016| Hyunjik Kim | Rényi Divergence Variational Inference |[Paper](https://arxiv.org/pdf/1602.02311v2) |
 |20/10/2016| Jeremy Heng | Gibbs flow transport for Bayesian inference  |[Paper](https://arxiv.org/pdf/1602.02311v2) |
 |27/10/2016| | ||
-|03/11/2016| | ||
+|03/11/2016| Frauke Harms| ||
 |10/11/2016| Dino | ||
 |17/11/2016| | ||
 |24/11/2016| | ||
