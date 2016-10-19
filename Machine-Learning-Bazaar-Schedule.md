@@ -24,7 +24,7 @@ Tsar: Tigran.
 |29/09/2016|Dr. Konstantina Palla |Scene Labeling with LSTM Recurrent Neural Networks|[Paper](https://goo.gl/B4A41G)|
 |06/10/2016|Dr. Tigran Nagapetyan |Regression Based Multilevel Monte Carlo||
 |13/10/2016| Hyunjik Kim | Rényi Divergence Variational Inference |[Paper](https://arxiv.org/pdf/1602.02311v2) |
-|20/10/2016| | ||
+|20/10/2016| Jeremy Heng | Gibbs flow transport for Bayesian inference  |[Paper](https://arxiv.org/pdf/1602.02311v2) |
 |27/10/2016| | ||
 |03/11/2016| | ||
 |10/11/2016| Dino | ||
@@ -56,6 +56,7 @@ Tsars: Sebastian and Tigran
 |29/09/2016|Andi Wang| The Scalable Langevin Exact Algorithm: Bayesian Inference for Big Data|[Paper](https://arxiv.org/abs/1609.03436)|
 |06/10/2016|Sebastian Vollmer |see talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)| Measuring sample quality using Steins discrepancy ||
 |13/10/2016| Leonard Hasenclever| Variational Inference with Normalizing Flows, ICML 2015| [Article](http://jmlr.org/proceedings/papers/v37/rezende15.pdf) |
+|20/10/2016|Tigran Nagapetyan| Nonparametric estimation of diffusions: a differential equations approach | [Paper](http://dx.doi.org/10.1093/biomet/ass034) |
 
 
 ###14:30-15:30 Kernel Methods
