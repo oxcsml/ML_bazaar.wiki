@@ -8,9 +8,9 @@ Meetings take place on **Thursdays** at the Department of Statistics [St Giles' 
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
 |11:00-12:00 | Bayesian Nonparametrics |  Everyone | Bring A Question Session | |  
-|12:00-13:30 | Lunch talk | Jeremy Heng | Gibbs flow transport for Bayesian inference  |[Paper](https://arxiv.org/pdf/1602.02311v2) |
+|12:00-13:30 | Lunch talk | Jeremy Heng | Gibbs flow transport for Bayesian inference  |[Paper](https://arxiv.org/pdf/1509.08787) |
 |13:30-14:30 |Probabilistic inference|Tigran Nagapetyan| Nonparametric estimation of diffusions: a differential equations approach | [Paper](http://dx.doi.org/10.1093/biomet/ass034) |
-|14:30-15:30 | Kernel Methods |Tamara Fernandez| Bayesian Nonparametric Kernel Learning | [Paper](http://jmlr.org/proceedings/papers/v51/oliva16.pdf)  |
+|14:30-15:30 | Kernel Methods ||  | |
 |15:30-16:30|Deep Learning|Stefan|Batch Normalization & Layer Normalization|[BN](https://arxiv.org/abs/1502.03167), [LN](https://arxiv.org/abs/1607.06450)|
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:30**.
@@ -24,7 +24,7 @@ Tsar: Tigran.
 |29/09/2016|Dr. Konstantina Palla |Scene Labeling with LSTM Recurrent Neural Networks|[Paper](https://goo.gl/B4A41G)|
 |06/10/2016|Dr. Tigran Nagapetyan |Regression Based Multilevel Monte Carlo||
 |13/10/2016| Hyunjik Kim | Rényi Divergence Variational Inference |[Paper](https://arxiv.org/pdf/1602.02311v2) |
-|20/10/2016| Jeremy Heng | Gibbs flow transport for Bayesian inference  |[Paper](https://arxiv.org/pdf/1602.02311v2) |
+|20/10/2016| Jeremy Heng | Gibbs flow transport for Bayesian inference  |[Paper](https://arxiv.org/pdf/1509.08787) |
 |27/10/2016| | ||
 |03/11/2016| Frauke Harms| ||
 |10/11/2016| Dino | ||
