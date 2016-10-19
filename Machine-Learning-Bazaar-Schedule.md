@@ -10,8 +10,7 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |11:00-12:00 | Bayesian Nonparametrics |  Everyone | Bring A Question Session | |  
 |12:00-13:30 | Lunch talk | Jeremy Heng | Gibbs flow transport for Bayesian inference  |[Paper](https://arxiv.org/pdf/1509.08787) |
 |13:30-14:30 |Probabilistic inference|Tigran Nagapetyan| Nonparametric estimation of diffusions: a differential equations approach | [Paper](http://dx.doi.org/10.1093/biomet/ass034) |
-|14:30-15:30 | Kernel Methods |Hyunjik Kim| 
-Variational Learning of Inducing Variables in Sparse Gaussian Processes|[Paper](http://www.jmlr.org/proceedings/papers/v5/titsias09a/titsias09a.pdf) |
+|14:30-15:30 | Kernel Methods |Hyunjik Kim| Variational Learning of Inducing Variables in Sparse Gaussian Processes|[Paper](http://www.jmlr.org/proceedings/papers/v5/titsias09a/titsias09a.pdf) |
 |15:30-16:30|Deep Learning|Stefan Webb|Batch Normalization & Layer Normalization|[BN](https://arxiv.org/abs/1502.03167), [LN](https://arxiv.org/abs/1607.06450)|
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:30**.
