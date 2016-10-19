@@ -10,7 +10,8 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |11:00-12:00 | Bayesian Nonparametrics |  Everyone | Bring A Question Session | |  
 |12:00-13:30 | Lunch talk | Jeremy Heng | Gibbs flow transport for Bayesian inference  |[Paper](https://arxiv.org/pdf/1509.08787) |
 |13:30-14:30 |Probabilistic inference|Tigran Nagapetyan| Nonparametric estimation of diffusions: a differential equations approach | [Paper](http://dx.doi.org/10.1093/biomet/ass034) |
-|14:30-15:30 | Kernel Methods |Hyunjik Kim|  | |
+|14:30-15:30 | Kernel Methods |Hyunjik Kim| 
+Variational Learning of Inducing Variables in Sparse Gaussian Processes|[Paper](http://www.jmlr.org/proceedings/papers/v5/titsias09a/titsias09a.pdf) |
 |15:30-16:30|Deep Learning|Stefan Webb|Batch Normalization & Layer Normalization|[BN](https://arxiv.org/abs/1502.03167), [LN](https://arxiv.org/abs/1607.06450)|
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:30**.
@@ -69,7 +70,7 @@ Tsarina: Qinyi
 |29/09/2016||**no meeting**||
 |06/10/2016||see Arthur Gretton's talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)|[Paper](https://arxiv.org/pdf/1602.02964v4.pdf)|
 |13/10/2016|Tamara| Bayesian Nonparametric Kernel Learning | [Paper](http://jmlr.org/proceedings/papers/v51/oliva16.pdf)  |
-|20/10/2016|Hyunjik|||
+|20/10/2016|Hyunjik|Variational Learning of Inducing Variables in Sparse Gaussian Processes|[Paper](http://www.jmlr.org/proceedings/papers/v5/titsias09a/titsias09a.pdf)|
 |27/10/2016|Qinyi|||
 |03/11/2016|Seth|||
 |10/11/2016|Leon|||
