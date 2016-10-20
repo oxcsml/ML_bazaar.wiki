@@ -37,6 +37,8 @@ The informal topical meetings are in the **1st floor meeting room**.
 ###11:00-12:00 Bayesian Nonparametrics
 Tsarinas: Frauke and Konstantina
 
+[Internal wiki](https://github.com/BigBayes/oxsml/wiki/BNP-Meetings)
+
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |15/09/2016||Organisational Meeting||
