@@ -51,6 +51,8 @@ Tsarinas: Frauke and Konstantina
 ###13:30-14:30 Probabilistic Inference
 Tsars: Sebastian and Tigran
 
+[Internal wiki](https://github.com/BigBayes/oxsml/wiki/probabilistic-inference-meetings)
+
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |15/09/2016|Sebastian|Measuring Sample Quality with Stein’s Method by Gotham and Mackey |[Paper](https://arxiv.org/abs/1506.03039v3) this version is more self contained|
