@@ -85,6 +85,8 @@ Tsarina: Qinyi
 ###15:30-16:30 Deep Learning
 Tsar: Hyunjik
 
+[Deep Learning meetings material](https://github.com/oxmlcs/ML_bazaar/wiki/ML-Bazaar-:-Deep-Learning-meetings-material)
+
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |15/09/2016||Organisational Meeting|
@@ -101,4 +103,3 @@ Tsar: Hyunjik
 |24/11/2016|Jovana|||
 |01/12/2016|Konstantina|||
 
-List of references: [ML Bazaar : Deep Learning meetings material](https://github.com/oxmlcs/ML_bazaar/wiki/ML-Bazaar-:-Deep-Learning-meetings-material)
