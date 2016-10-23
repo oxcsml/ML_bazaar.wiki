@@ -28,7 +28,7 @@ Tsar: Tigran.
 |27/10/2016| | ||
 |03/11/2016| Frauke Harms| ||
 |10/11/2016| Dino | Sketching for Large-Scale Learning of Mixture Models|[Paper](https://arxiv.org/abs/1606.02838)|
-|17/11/2016| | ||
+|17/11/2016| Xiaoyu Lu| ||
 |24/11/2016| | ||
 |01/12/2016| | ||
 #Topical meetings
