@@ -66,6 +66,8 @@ Tsars: Sebastian and Tigran
 ###14:30-15:30 Kernel Methods
 Tsarina: Qinyi
 
+[Meeting Archive & Topic suggestions](https://github.com/BigBayes/kernels_reading_group/wiki/Meetings-Archive)
+
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |15/09/2016||Organisational Meeting||
@@ -74,13 +76,13 @@ Tsarina: Qinyi
 |06/10/2016||see Arthur Gretton's talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)|[Paper](https://arxiv.org/pdf/1602.02964v4.pdf)|
 |13/10/2016|Tamara| Bayesian Nonparametric Kernel Learning | [Paper](http://jmlr.org/proceedings/papers/v51/oliva16.pdf)  |
 |20/10/2016|Hyunjik|Variational Learning of Inducing Variables in Sparse Gaussian Processes|[Paper](http://www.jmlr.org/proceedings/papers/v5/titsias09a/titsias09a.pdf)|
-|27/10/2016|Qinyi|||
-|03/11/2016|Seth|||
+|27/10/2016|Seth|||
+|03/11/2016|Qinyi|||
 |10/11/2016|Leon|||
 |17/11/2016|Dino|||
 |24/11/2016|Jovana|||
 
-[Meeting Archive](https://github.com/BigBayes/kernels_reading_group/wiki/Meetings-Archive)
+
 
 ###15:30-16:30 Deep Learning
 Tsar: Hyunjik
@@ -102,4 +104,3 @@ Tsar: Hyunjik
 |17/11/2016|Qinyi|||
 |24/11/2016|Jovana|||
 |01/12/2016|Konstantina|||
-
