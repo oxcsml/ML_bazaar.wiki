@@ -47,6 +47,7 @@ Tsarinas: Frauke and Konstantina
 |06/10/2016| Everyone | Bring A Question Session | |  
 |13/10/2016|Tamara & Giuseppe | Asymptotics & Posterior Consistency| [Notes](http://www.math.leidenuniv.nl/%7Eavdvaart/BNP/BNP.pdf) |
 |20/10/2016| Everyone | Bring A Question Session | |  
+|27/10/2016| Frauke & Marco | Stochastic Geometry | |  
   
 ###13:30-14:30 Probabilistic Inference
 Tsars: Sebastian and Tigran
