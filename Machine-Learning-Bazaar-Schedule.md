@@ -66,7 +66,7 @@ Tsars: Sebastian and Tigran
 ###14:30-15:30 Kernel Methods
 Tsarina: Qinyi
 
-[Meeting Archive & Topic suggestions](https://github.com/BigBayes/kernels_reading_group/wiki/Meetings-Archive)
+[Meeting Archive & Topic Suggestions](https://github.com/BigBayes/kernels_reading_group/wiki/Meetings-Archive)
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
