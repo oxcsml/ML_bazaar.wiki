@@ -77,7 +77,7 @@ Tsarina: Qinyi
 |06/10/2016||see Arthur Gretton's talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)|[Paper](https://arxiv.org/pdf/1602.02964v4.pdf)|
 |13/10/2016|Tamara| Bayesian Nonparametric Kernel Learning | [Paper](http://jmlr.org/proceedings/papers/v51/oliva16.pdf)  |
 |20/10/2016|Hyunjik|Variational Learning of Inducing Variables in Sparse Gaussian Processes|[Paper](http://www.jmlr.org/proceedings/papers/v5/titsias09a/titsias09a.pdf)|
-|27/10/2016|Seth|||
+|27/10/2016|Seth|Scalable spatiotemporal point process modeling with Gaussian Processes|[Paper]( http://jmlr.org/proceedings/papers/v37/flaxman15.pdf)|
 |03/11/2016|Qinyi|||
 |10/11/2016|Leon|||
 |17/11/2016|Dino|||
