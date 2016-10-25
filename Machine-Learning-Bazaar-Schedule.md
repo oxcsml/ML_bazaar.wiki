@@ -4,10 +4,10 @@ Below is the schedule for the Thursday meetings of the Oxford Machine Learning a
 
 Meetings take place on **Thursdays** at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB). 
   
-# Scheduled talks for October 20.
+# Scheduled talks for October 27.
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
-|11:00-12:00 | [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) |  Everyone | Bring A Question Session | |  
+|11:00-12:00 | [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Frauke & Marco | Stochastic Geometry | p. 73-77 in "Poisson Processes" by Kingman; p. 471-475 in "An Introduction to the Theory of Point Processes (Vol II)" by Daley and Vere-Jones|  
 |12:00-13:30 | [Lunch talk](#lunch-talks) | Jeremy Heng | Gibbs flow transport for Bayesian inference  |[Paper](https://arxiv.org/pdf/1509.08787) |
 |13:30-14:30 |[Probabilistic inference](#1330-1430-probabilistic-inference)|Tigran Nagapetyan| Nonparametric estimation of diffusions: a differential equations approach | [Paper](http://dx.doi.org/10.1093/biomet/ass034) |
 |14:30-15:30 | [Kernel Methods](#1430-1530-kernel-methods) |Hyunjik Kim| Variational Learning of Inducing Variables in Sparse Gaussian Processes|[Paper](http://www.jmlr.org/proceedings/papers/v5/titsias09a/titsias09a.pdf) |
