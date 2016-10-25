@@ -11,7 +11,7 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |12:00-13:30 | [Lunch talk](#lunch-talks) | Jeremy Heng | Gibbs flow transport for Bayesian inference  |[Paper](https://arxiv.org/pdf/1509.08787) |
 |13:30-14:30 |[Probabilistic inference](#1330-1430-probabilistic-inference)|Tigran Nagapetyan| Nonparametric estimation of diffusions: a differential equations approach | [Paper](http://dx.doi.org/10.1093/biomet/ass034) |
 |14:30-15:30 | [Kernel Methods](#1430-1530-kernel-methods) |Seth|Scalable spatiotemporal point process modeling with Gaussian Processes|[Paper]( http://jmlr.org/proceedings/papers/v37/flaxman15.pdf)|
-|15:30-16:30|[Deep Learning](#1530-1630-deep-learning) |Leon|A Theoretically Grounded Application of Dropout in Recurrent Neural Networks https://arxiv.org/pdf/1512.05287v2.pdf |
+|15:30-16:30|[Deep Learning](#1530-1630-deep-learning) |Leon|A Theoretically Grounded Application of Dropout in Recurrent Neural Networks | https://arxiv.org/pdf/1512.05287v2.pdf |
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:30**.
  
@@ -99,7 +99,7 @@ Tsar: Hyunjik
 |06/10/2016|Group Discussion|Show, Attend and Tell: Neural Image Caption Generation with Visual Attention|[pdf](https://arxiv.org/pdf/1502.03044v3.pdf)|
 |13/10/2016|Kaspar|Introduction to Deep Generative Models|[OpenAI blog](https://openai.com/blog/generative-models/), [R.Salakhutdinov's talk @ DLSS](http://videolectures.net/deeplearning2016_salakhutdinov_generative_models/),[S.Mohamed's talk @ DLSS](http://videolectures.net/deeplearning2016_mohamed_generative_models/), [Ch.20-DL Book](http://www.deeplearningbook.org/contents/generative_models.html)|
 |20/10/2016|Stefan|Batch Normalization & Layer Normalization|[BN](https://arxiv.org/abs/1502.03167), [LN](https://arxiv.org/abs/1607.06450)|
-|27/10/2016|Leon|||
+|27/10/2016|Leon|A Theoretically Grounded Application of Dropout in Recurrent Neural Networks | https://arxiv.org/pdf/1512.05287v2.pdf |
 |03/11/2016|Group Discussion|||
 |10/11/2016|Tammo|||
 |17/11/2016|Qinyi|||
