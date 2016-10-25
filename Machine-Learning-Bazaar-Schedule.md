@@ -10,8 +10,8 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |11:00-12:00 | [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Frauke & Marco | Stochastic Geometry | p. 73-77 in "Poisson Processes" by Kingman; p. 471-475 in "An Introduction to the Theory of Point Processes (Vol II)" by Daley and Vere-Jones|  
 |12:00-13:30 | [Lunch talk](#lunch-talks) | Jeremy Heng | Gibbs flow transport for Bayesian inference  |[Paper](https://arxiv.org/pdf/1509.08787) |
 |13:30-14:30 |[Probabilistic inference](#1330-1430-probabilistic-inference)|Tigran Nagapetyan| Nonparametric estimation of diffusions: a differential equations approach | [Paper](http://dx.doi.org/10.1093/biomet/ass034) |
-|14:30-15:30 | [Kernel Methods](#1430-1530-kernel-methods) |Hyunjik Kim| Variational Learning of Inducing Variables in Sparse Gaussian Processes|[Paper](http://www.jmlr.org/proceedings/papers/v5/titsias09a/titsias09a.pdf) |
-|15:30-16:30|[Deep Learning](#1530-1630-deep-learning) |Stefan Webb|Batch Normalization & Layer Normalization|[BN](https://arxiv.org/abs/1502.03167), [LN](https://arxiv.org/abs/1607.06450)|
+|14:30-15:30 | [Kernel Methods](#1430-1530-kernel-methods) |Seth|Scalable spatiotemporal point process modeling with Gaussian Processes|[Paper]( http://jmlr.org/proceedings/papers/v37/flaxman15.pdf)|
+|15:30-16:30|[Deep Learning](#1530-1630-deep-learning) |Leon|A Theoretically Grounded Application of Dropout in Recurrent Neural Networks https://arxiv.org/pdf/1512.05287v2.pdf |
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:30**.
  
