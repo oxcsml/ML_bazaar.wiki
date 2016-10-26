@@ -71,6 +71,10 @@ Tsars: Sebastian and Tigran
 
 Papers to present
 * Neurally-Guided Procedural Models: Amortized Inference for Procedural Graphics Programs using Neural Networks [Link](https://arxiv.org/abs/1603.06143)
+* Fast $\varepsilon$-free Inference of Simulation Models with Bayesian Conditional Density Estimation [Link](https://arxiv.org/abs/1605.06376) [Code](https://github.com/gpapamak/epsilon_free_inference)
+
+
+
 ###14:30-15:30 Kernel Methods
 Tsarina: Qinyi
 
