@@ -77,7 +77,11 @@ Suggested papers
 * PAC-Bayesian Theory Meets Bayesian Inference [Paper](https://arxiv.org/abs/1605.08636)
 * Inference by Reparameterization in Neural Population Codes [Paper](https://arxiv.org/abs/1605.06544)
 * Stochastic Gradient MCMC with Stale Gradients [Paper](https://ece.duke.edu/~lcarin/Changyou_nips_2016.pdf)
-
+*  A Comprehensive Linear Speedup Analysis for Asynchronous Stochastic Parallel Optimization from Zeroth-Order to First-Order [Paper](https://arxiv.org/abs/1606.00498)
+* NESTT: A Nonconvex Primal-Dual Splitting Method for Distributed and Stochastic Optimization [Paper](https://arxiv.org/abs/1605.07747)
+*  Generalization of ERM in Stochastic Convex Optimization: The Dimension Strikes Back [Paper](https://arxiv.org/abs/1608.04414)
+*  Scaling Factorial Hidden Markov Models: Stochastic Variational Inference without Messages [Paper](https://arxiv.org/abs/1608.03817)
+*  Measuring the reliability of MCMC inference with bidirectional Monte Carlo [Paper](https://arxiv.org/abs/1606.02275)
 
 
 ###14:30-15:30 Kernel Methods
