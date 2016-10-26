@@ -64,7 +64,7 @@ Tsars: Sebastian and Tigran
 |20/10/2016|Tigran Nagapetyan| Nonparametric estimation of diffusions: a differential equations approach | [Paper](http://dx.doi.org/10.1093/biomet/ass034) |
 |27/10/2016| Tamara Fernandez|Gaussian Processes for Survival Analysis | |
 |03/11/2016||||
-|10/11/2016||||
+|10/11/2016|Giuseppe|||
 |17/11/2016||||
 |24/11/2016||||
 |01/12/2016||||
