@@ -69,9 +69,14 @@ Tsars: Sebastian and Tigran
 |24/11/2016||||
 |01/12/2016||||
 
-Papers to present
-* Neurally-Guided Procedural Models: Amortized Inference for Procedural Graphics Programs using Neural Networks [Link](https://arxiv.org/abs/1603.06143)
-* Fast $\varepsilon$-free Inference of Simulation Models with Bayesian Conditional Density Estimation [Link](https://arxiv.org/abs/1605.06376) [Code](https://github.com/gpapamak/epsilon_free_inference)
+Suggested papers
+* Neurally-Guided Procedural Models: Amortized Inference for Procedural Graphics Programs using Neural Networks [Paper](https://arxiv.org/abs/1603.06143)
+* Fast $\varepsilon$-free Inference of Simulation Models with Bayesian Conditional Density Estimation [Paper](https://arxiv.org/abs/1605.06376) [Code](https://github.com/gpapamak/epsilon_free_inference)
+* Causal Bandits: Learning Good Interventions via Causal Inference [Paper](https://arxiv.org/abs/1606.03203)
+* Statistical Inference for Cluster Trees [Paper](https://arxiv.org/abs/1605.06416)
+* PAC-Bayesian Theory Meets Bayesian Inference [Paper](https://arxiv.org/abs/1605.08636)
+* Inference by Reparameterization in Neural Population Codes [Paper](https://arxiv.org/abs/1605.06544)
+* Stochastic Gradient MCMC with Stale Gradients [Paper](ece.duke.edu/~lcarin/Changyou_nips_2016.pdf)
 
 
 
