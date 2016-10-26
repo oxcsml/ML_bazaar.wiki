@@ -69,6 +69,8 @@ Tsars: Sebastian and Tigran
 |24/11/2016||||
 |01/12/2016||||
 
+Papers to present
+* Neurally-Guided Procedural Models: Amortized Inference for Procedural Graphics Programs using Neural Networks [Link](https://arxiv.org/abs/1603.06143)
 ###14:30-15:30 Kernel Methods
 Tsarina: Qinyi
 
