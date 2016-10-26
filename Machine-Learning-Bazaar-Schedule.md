@@ -9,7 +9,7 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
 |11:00-12:00 | [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Frauke & Marco | Stochastic Geometry | p. 73-77 in "Poisson Processes" by Kingman; p. 471-475 in "An Introduction to the Theory of Point Processes (Vol II)" by Daley and Vere-Jones|  
 |12:00-13:30 | [Lunch talk](#lunch-talks) | Andi Wang | Maximum likelihood estimation of a multi-dimensional log-concave density|[Paper](http://onlinelibrary.wiley.com/doi/10.1111/j.1467-9868.2010.00753.x/full)|
-|13:30-14:30 |[Probabilistic inference](#1330-1430-probabilistic-inference)|Tamara Fernandez| Nonparametric estimation of diffusions: a differential equations approach | [Paper](http://dx.doi.org/10.1093/biomet/ass034) |
+|13:30-14:30 |[Probabilistic inference](#1330-1430-probabilistic-inference)|Tamara Fernandez|Gaussian Processes for Survival Analysis | |
 |14:30-15:30 | [Kernel Methods](#1430-1530-kernel-methods) |Seth|Scalable spatiotemporal point process modeling with Gaussian Processes|[Paper]( http://jmlr.org/proceedings/papers/v37/flaxman15.pdf)|
 |15:30-16:30|[Deep Learning](#1530-1630-deep-learning) |Leon|A Theoretically Grounded Application of Dropout in Recurrent Neural Networks | https://arxiv.org/pdf/1512.05287v2.pdf |
 # Lunch talks
@@ -62,7 +62,7 @@ Tsars: Sebastian and Tigran
 |06/10/2016|Sebastian Vollmer |see talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)| Measuring sample quality using Steins discrepancy ||
 |13/10/2016| Leonard Hasenclever| Variational Inference with Normalizing Flows, ICML 2015| [Article](http://jmlr.org/proceedings/papers/v37/rezende15.pdf) |
 |20/10/2016|Tigran Nagapetyan| Nonparametric estimation of diffusions: a differential equations approach | [Paper](http://dx.doi.org/10.1093/biomet/ass034) |
-|27/10/2016| Tamara Fernandez||
+|27/10/2016| Tamara Fernandez|Gaussian Processes for Survival Analysis | |
 
 
 ###14:30-15:30 Kernel Methods
