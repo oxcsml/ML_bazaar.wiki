@@ -25,11 +25,11 @@ Tsar: Tigran.
 |06/10/2016|Dr. Tigran Nagapetyan |Regression Based Multilevel Monte Carlo||
 |13/10/2016| Hyunjik Kim | Rényi Divergence Variational Inference |[Paper](https://arxiv.org/pdf/1602.02311v2) |
 |20/10/2016| Jeremy Heng | Gibbs flow transport for Bayesian inference  |[Paper](https://arxiv.org/pdf/1509.08787) |
-|27/10/2016| | ||
+|27/10/2016| Andi Wang | Maximum likelihood estimation of a multi-dimensional log-concave density||
 |03/11/2016| Frauke Harms| The Ostomachion Process |[Paper](http://www.aaai.org/Conferences/AAAI/2016/Papers/12Fan12118.pdf)|
 |10/11/2016| Dino | Sketching for Large-Scale Learning of Mixture Models|[Paper](https://arxiv.org/abs/1606.02838)|
 |17/11/2016| Xiaoyu Lu| ||
-|24/11/2016| | ||
+|24/11/2016| Chris J. Maddison| ||
 |01/12/2016| | ||
 #Topical meetings
 The informal topical meetings are in the **1st floor meeting room**.  
