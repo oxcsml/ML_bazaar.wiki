@@ -76,7 +76,7 @@ Suggested papers
 * Statistical Inference for Cluster Trees [Paper](https://arxiv.org/abs/1605.06416)
 * PAC-Bayesian Theory Meets Bayesian Inference [Paper](https://arxiv.org/abs/1605.08636)
 * Inference by Reparameterization in Neural Population Codes [Paper](https://arxiv.org/abs/1605.06544)
-* Stochastic Gradient MCMC with Stale Gradients [Paper](www.ece.duke.edu/~lcarin/Changyou_nips_2016.pdf)
+* Stochastic Gradient MCMC with Stale Gradients [Paper](https://ece.duke.edu/~lcarin/Changyou_nips_2016.pdf)
 
 
 
