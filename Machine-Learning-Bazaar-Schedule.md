@@ -63,11 +63,11 @@ Tsars: Sebastian and Tigran
 |13/10/2016| Leonard Hasenclever| Variational Inference with Normalizing Flows, ICML 2015| [Article](http://jmlr.org/proceedings/papers/v37/rezende15.pdf) |
 |20/10/2016|Tigran Nagapetyan| Nonparametric estimation of diffusions: a differential equations approach | [Paper](http://dx.doi.org/10.1093/biomet/ass034) |
 |27/10/2016| Tamara Fernandez|Gaussian Processes for Survival Analysis | |
-|03/11/2016||||
+|03/11/2016|Tammo & Tigran|||
 |10/11/2016|Giuseppe|||
-|17/11/2016||||
-|24/11/2016||||
-|01/12/2016||||
+|17/11/2016|Chris|||
+|24/11/2016|Seth|||
+|01/12/2016|Hyunjik Kim|||
 
 Suggested papers
 * Neurally-Guided Procedural Models: Amortized Inference for Procedural Graphics Programs using Neural Networks [Paper](https://arxiv.org/abs/1603.06143)
