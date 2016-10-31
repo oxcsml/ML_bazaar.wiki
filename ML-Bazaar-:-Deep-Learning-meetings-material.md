@@ -53,10 +53,10 @@ for structured representations and fast inference [[arxiv](http://arxiv.org/abs/
  * ~~MuProp: Unbiased Backpropagation for Stochastic Neural Networks~~ [[arxiv](http://arxiv.org/abs/1511.05176)]
 
 * Optimization
- * Batch normalization: Accelerating deep network training by reducing internal covariate shift [[arxiv](https://arxiv.org/abs/1502.03167)]
- * Layer normalization [[arxiv](https://arxiv.org/abs/1607.06450)]
+ * ~~Batch normalization: Accelerating deep network training by reducing internal covariate shift~~ [[arxiv](https://arxiv.org/abs/1502.03167)]
+ * ~~Layer normalization~~ [[arxiv](https://arxiv.org/abs/1607.06450)]
  * ~~Adam: A Method for Stochastic Optimization~~ [[arxiv](https://arxiv.org/abs/1412.6980)]
- * A Theoretically Grounded Application of Dropout in Recurrent Neural Networks [[arxiv](https://arxiv.org/abs/1512.05287)]
+ * ~~A Theoretically Grounded Application of Dropout in Recurrent Neural Networks~~ [[arxiv](https://arxiv.org/abs/1512.05287)]
 
 * Notable Applications & Models
  * Image Classification : ImageNet Classification with Deep CNNs [[pdf](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf)]
