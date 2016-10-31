@@ -120,8 +120,9 @@ Tsar: Hyunjik
 |13/10/2016|Kaspar|Introduction to Deep Generative Models|[OpenAI blog](https://openai.com/blog/generative-models/), [R.Salakhutdinov's talk @ DLSS](http://videolectures.net/deeplearning2016_salakhutdinov_generative_models/),[S.Mohamed's talk @ DLSS](http://videolectures.net/deeplearning2016_mohamed_generative_models/), [Ch.20-DL Book](http://www.deeplearningbook.org/contents/generative_models.html)|
 |20/10/2016|Stefan|Batch Normalization & Layer Normalization|[BN](https://arxiv.org/abs/1502.03167), [LN](https://arxiv.org/abs/1607.06450)|
 |27/10/2016|Leon|A Theoretically Grounded Application of Dropout in Recurrent Neural Networks | https://arxiv.org/pdf/1512.05287v2.pdf |
-|03/11/2016|Group Discussion|||
+|03/11/2016|Group Discussion|Composing graphical models with neural networks
+for structured representations and fast inference|[arxiv](http://arxiv.org/abs/1603.06277)|
 |10/11/2016|Tammo|||
 |17/11/2016|Qinyi|||
-|24/11/2016|Jovana|||
+|24/11/2016|Jovana|Stories from the MILA Lab||
 |01/12/2016|Konstantina|||
