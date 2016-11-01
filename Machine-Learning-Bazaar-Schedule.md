@@ -4,14 +4,14 @@ Below is the schedule for the Thursday meetings of the Oxford Machine Learning a
 
 Meetings take place on **Thursdays** at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB). 
   
-# Scheduled talks for October 27.
+# Scheduled talks for November 3.
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
-|11:00-12:00 | [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Frauke & Marco | Stochastic Geometry | p. 73-77 in "Poisson Processes" by Kingman; p. 471-475 in "An Introduction to the Theory of Point Processes (Vol II)" by Daley and Vere-Jones|  
-|12:00-13:30 | [Lunch talk](#lunch-talks) | Andi Wang | Maximum likelihood estimation of a multi-dimensional log-concave density|[Paper](http://onlinelibrary.wiley.com/doi/10.1111/j.1467-9868.2010.00753.x/full)|
-|13:30-14:30 |[Probabilistic inference](#1330-1430-probabilistic-inference)|Tamara Fernandez|Gaussian Processes for Survival Analysis | |
-|14:30-15:30 | [Kernel Methods](#1430-1530-kernel-methods) |Seth|Scalable spatiotemporal point process modeling with Gaussian Processes|[Paper]( http://jmlr.org/proceedings/papers/v37/flaxman15.pdf)|
-|15:30-16:30|[Deep Learning](#1530-1630-deep-learning) |Leon|A Theoretically Grounded Application of Dropout in Recurrent Neural Networks | [Paper](https://arxiv.org/pdf/1512.05287v2.pdf)|
+|11:00-12:00 | [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Everyone | Bring A Question Session | |
+|12:00-13:30 | [Lunch talk](#lunch-talks) | Frauke Harms| The Ostomachion Process |[Paper](http://www.aaai.org/Conferences/AAAI/2016/Papers/12Fan12118.pdf)|
+|13:30-14:30 |[Probabilistic inference](#1330-1430-probabilistic-inference)|Tammo Rukat & Tigran Nagapetyan|Peskun's theorem and a modified discrete-state Gibbs sampler.(Tammo) SME for SGD (Tigran) |[Paper](goo.gl/3cmW2x) |
+|14:30-15:30 | [Kernel Methods](#1430-1530-kernel-methods) |Qinyi Zhang| Preconditioning Kernel Matrices|[paper](https://arxiv.org/pdf/1602.06693v2.pdf)|
+|15:30-16:30|[Deep Learning](#1530-1630-deep-learning) |Group Discussion|Composing graphical models with neural networks for structured representations and fast inference|[pdf](https://arxiv.org/pdf/1603.06277v3.pdf)|
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:30**.
  
@@ -64,7 +64,7 @@ Tsars: Sebastian and Tigran
 |13/10/2016| Leonard Hasenclever| Variational Inference with Normalizing Flows, ICML 2015| [Article](http://jmlr.org/proceedings/papers/v37/rezende15.pdf) |
 |20/10/2016|Tigran Nagapetyan| Nonparametric estimation of diffusions: a differential equations approach | [Paper](http://dx.doi.org/10.1093/biomet/ass034) |
 |27/10/2016| Tamara Fernandez|Gaussian Processes for Survival Analysis | |
-|03/11/2016|Tammo & Tigran|||
+|03/11/2016|Tammo Rukat & Tigran Nagapetyan|Peskun's theorem and a modified discrete-state Gibbs sampler.(Tammo) SME for SGD (Tigran) |[Paper](goo.gl/3cmW2x) |
 |10/11/2016|Giuseppe|||
 |17/11/2016|Chris|||
 |24/11/2016|Seth|||
