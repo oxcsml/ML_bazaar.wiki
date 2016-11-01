@@ -9,7 +9,7 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
 |11:00-12:00 | [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Everyone | Bring A Question Session | |
 |12:00-13:30 | [Lunch talk](#lunch-talks) | Frauke Harms| The Ostomachion Process |[Paper](http://www.aaai.org/Conferences/AAAI/2016/Papers/12Fan12118.pdf)|
-|13:30-14:30 |[Probabilistic inference](#1330-1430-probabilistic-inference)|Tammo Rukat & Tigran Nagapetyan|Peskun's theorem and a modified discrete-state Gibbs sampler.(Tammo) SME for SGD (Tigran) |[Paper](goo.gl/3cmW2x) |
+|13:30-14:30 |[Probabilistic inference](#1330-1430-probabilistic-inference)|Tammo Rukat & Tigran Nagapetyan|Peskun's theorem and a modified discrete-state Gibbs sampler.(Tammo) SME for SGD (Tigran) |[Paper](http://www.fas.harvard.edu/~junliu/TechRept/96folder/liu96_biom.pdf) |
 |14:30-15:30 | [Kernel Methods](#1430-1530-kernel-methods) |Qinyi Zhang| Preconditioning Kernel Matrices|[paper](https://arxiv.org/pdf/1602.06693v2.pdf)|
 |15:30-16:30|[Deep Learning](#1530-1630-deep-learning) |Group Discussion|Composing graphical models with neural networks for structured representations and fast inference|[pdf](https://arxiv.org/pdf/1603.06277v3.pdf)|
 # Lunch talks
@@ -64,7 +64,7 @@ Tsars: Sebastian and Tigran
 |13/10/2016| Leonard Hasenclever| Variational Inference with Normalizing Flows, ICML 2015| [Article](http://jmlr.org/proceedings/papers/v37/rezende15.pdf) |
 |20/10/2016|Tigran Nagapetyan| Nonparametric estimation of diffusions: a differential equations approach | [Paper](http://dx.doi.org/10.1093/biomet/ass034) |
 |27/10/2016| Tamara Fernandez|Gaussian Processes for Survival Analysis | |
-|03/11/2016|Tammo Rukat & Tigran Nagapetyan|Peskun's theorem and a modified discrete-state Gibbs sampler.(Tammo) SME for SGD (Tigran) |[Paper](goo.gl/3cmW2x) |
+|03/11/2016|Tammo Rukat & Tigran Nagapetyan|Peskun's theorem and a modified discrete-state Gibbs sampler.(Tammo) SME for SGD (Tigran) |[Paper](http://www.fas.harvard.edu/~junliu/TechRept/96folder/liu96_biom.pdf) |
 |10/11/2016|Giuseppe|||
 |17/11/2016|Chris|||
 |24/11/2016|Seth|||
