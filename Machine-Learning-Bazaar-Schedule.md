@@ -99,7 +99,7 @@ Tsarina: Qinyi
 |13/10/2016|Tamara| Bayesian Nonparametric Kernel Learning | [Paper](http://jmlr.org/proceedings/papers/v51/oliva16.pdf)  |
 |20/10/2016|Hyunjik|Variational Learning of Inducing Variables in Sparse Gaussian Processes|[Paper](http://www.jmlr.org/proceedings/papers/v5/titsias09a/titsias09a.pdf)|
 |27/10/2016|Seth|Scalable spatiotemporal point process modeling with Gaussian Processes|[Paper]( http://jmlr.org/proceedings/papers/v37/flaxman15.pdf)|
-|03/11/2016||**No Meeting **||
+|03/11/2016||**No Meeting**||
 |10/11/2016|Leon|||
 |17/11/2016|Dino|||
 |24/11/2016|Jovana|||
