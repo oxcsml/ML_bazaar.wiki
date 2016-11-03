@@ -10,7 +10,7 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |11:00-12:00 | [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Everyone | Bring A Question Session | |
 |12:00-13:30 | [Lunch talk](#lunch-talks) | Frauke Harms| The Ostomachion Process |[Paper](http://www.aaai.org/Conferences/AAAI/2016/Papers/12Fan12118.pdf)|
 |13:30-14:30 |[Probabilistic inference](#1330-1430-probabilistic-inference)|Tammo Rukat & Tigran Nagapetyan|Peskun's theorem and a modified discrete-state Gibbs sampler.(Tammo) SME for SGD (Tigran) |[Paper](http://www.fas.harvard.edu/~junliu/TechRept/96folder/liu96_biom.pdf) |
-|14:30-15:30 | [Kernel Methods](#1430-1530-kernel-methods) |Qinyi Zhang| Preconditioning Kernel Matrices|[paper](https://arxiv.org/pdf/1602.06693v2.pdf)|
+|14:30-15:30 | [Kernel Methods](#1430-1530-kernel-methods) || Meeting Cancelled||
 |15:30-16:30|[Deep Learning](#1530-1630-deep-learning) |Group Discussion|Composing graphical models with neural networks for structured representations and fast inference|[pdf](https://arxiv.org/pdf/1603.06277v3.pdf)|
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:30**.
@@ -94,12 +94,12 @@ Tsarina: Qinyi
 |----------------|-------------|------------------------|-----------|
 |15/09/2016||Organisational Meeting||
 |22/09/2016||Ch. 1 of Wahba 1990|[book](http://epubs.siam.org/doi/book/10.1137/1.9781611970128)|
-|29/09/2016||**no meeting**||
+|29/09/2016||**No Meeting**||
 |06/10/2016||see Arthur Gretton's talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)|[Paper](https://arxiv.org/pdf/1602.02964v4.pdf)|
 |13/10/2016|Tamara| Bayesian Nonparametric Kernel Learning | [Paper](http://jmlr.org/proceedings/papers/v51/oliva16.pdf)  |
 |20/10/2016|Hyunjik|Variational Learning of Inducing Variables in Sparse Gaussian Processes|[Paper](http://www.jmlr.org/proceedings/papers/v5/titsias09a/titsias09a.pdf)|
 |27/10/2016|Seth|Scalable spatiotemporal point process modeling with Gaussian Processes|[Paper]( http://jmlr.org/proceedings/papers/v37/flaxman15.pdf)|
-|03/11/2016|Qinyi| Preconditioning Kernel Matrices|[paper](https://arxiv.org/pdf/1602.06693v2.pdf)|
+|03/11/2016||**No Meeting **||
 |10/11/2016|Leon|||
 |17/11/2016|Dino|||
 |24/11/2016|Jovana|||
