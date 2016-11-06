@@ -29,8 +29,8 @@ Papers
  * Adversarial Autoencoders [[arxiv](http://arxiv.org/abs/1511.05644)]
  * f-GAN: Training Generative Neural Samplers using Variational Divergence Minimization [[arxiv](https://arxiv.org/abs/1606.00709)]
  * Bidirectional Helmholtz Machines [[arxiv](https://arxiv.org/abs/1506.03877)]
- * Composing graphical models with neural networks
-for structured representations and fast inference [[arxiv](http://arxiv.org/abs/1603.06277)]
+ * ~~Composing graphical models with neural networks
+for structured representations and fast inference~~ [[arxiv](http://arxiv.org/abs/1603.06277)]
  * Improved Techniques for Training GANs [[arxiv](https://arxiv.org/abs/1606.03498)]
  * A Note on the Evaluation of Generative Models [[arxiv](https://arxiv.org/abs/1511.01844)]
  * A Test of Relative Similarity for Model Selection in Generative Models [[arxiv](http://arxiv.org/abs/1511.04581)]
