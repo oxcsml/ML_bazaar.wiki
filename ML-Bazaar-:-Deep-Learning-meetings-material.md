@@ -40,6 +40,8 @@ for structured representations and fast inference [[arxiv](http://arxiv.org/abs/
  * Unsupervised Learning of 3D Structure from Images [[arxiv](https://arxiv.org/abs/1607.00662)]
  * Variational Autoencoder for Deep Learning of Images, Labels and Captions [[arxiv](https://arxiv.org/abs/1609.08976)]
  * Learning in Implicit Generative Models [[arxiv](https://arxiv.org/abs/1610.03483)]
+ * Attend, Infer, Repeat: Fast Scene Understanding with Generative Models [[arxiv](https://arxiv.org/abs/1603.08575)]
+ * Early Visual Concept Learning with Unsupervised Deep Learning [[arxiv](https://arxiv.org/abs/1606.05579)]
 
 * Bayesian Deep Neural Networks
  * ~~Bayesian Dark Knowledge~~ [[arxiv](https://arxiv.org/abs/1506.04416)]
