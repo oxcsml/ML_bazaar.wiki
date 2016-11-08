@@ -4,14 +4,14 @@ Below is the schedule for the Thursday meetings of the Oxford Machine Learning a
 
 Meetings take place on **Thursdays** at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB). 
   
-# Scheduled talks for November 3.
+# Scheduled talks for November 10.
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
 |11:00-12:00 | [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Everyone | Bring A Question Session | |
-|12:00-13:30 | [Lunch talk](#lunch-talks) | Frauke Harms| The Ostomachion Process |[Paper](http://www.aaai.org/Conferences/AAAI/2016/Papers/12Fan12118.pdf)|
-|13:30-14:30 |[Probabilistic inference](#1330-1430-probabilistic-inference)|Tammo Rukat & Tigran Nagapetyan|Peskun's theorem and a modified discrete-state Gibbs sampler.(Tammo) SME for SGD (Tigran) |[Paper](http://www.fas.harvard.edu/~junliu/TechRept/96folder/liu96_biom.pdf) |
-|14:30-15:30 | [Kernel Methods](#1430-1530-kernel-methods) || Meeting Cancelled||
-|15:30-16:30|[Deep Learning](#1530-1630-deep-learning) |Group Discussion|Composing graphical models with neural networks for structured representations and fast inference|[pdf](https://arxiv.org/pdf/1603.06277v3.pdf)|
+|12:00-13:30 | [Lunch talk](#lunch-talks) | Dino | Sketching for Large-Scale Learning of Mixture Models|[Paper](https://arxiv.org/abs/1606.02838)|
+|13:30-14:30 |[Probabilistic inference](#1330-1430-probabilistic-inference)|Tammo Rukat & Tigran Nagapetyan|Measuring the reliability of MCMC inference with bidirectional Monte Carlo |[Paper](http://www.fas.harvard.edu/~junliu/TechRept/96folder/liu96_biom.pdf) |
+|14:30-15:30 | [Kernel Methods](#1430-1530-kernel-methods) |Qinyi|Preconditioning Kernel Matrices|[Paper](https://arxiv.org/pdf/1602.06693v2.pdf)|
+|15:30-16:30|[Deep Learning](#1530-1630-deep-learning) |Tammo Rukat|Hierarchical Compositional Feature Learning|[arxiv](https://arxiv.org/abs/1611.02252)|
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:30**.
  
@@ -69,8 +69,8 @@ Tsars: Sebastian and Tigran
 |20/10/2016|Tigran Nagapetyan| Nonparametric estimation of diffusions: a differential equations approach | [Paper](http://dx.doi.org/10.1093/biomet/ass034) |
 |27/10/2016| Tamara Fernandez|Gaussian Processes for Survival Analysis | |
 |03/11/2016|Tammo Rukat & Tigran Nagapetyan|Peskun's theorem and a modified discrete-state Gibbs sampler.(Tammo) SME for SGD (Tigran) |[Paper](http://www.fas.harvard.edu/~junliu/TechRept/96folder/liu96_biom.pdf) |
-|10/11/2016|Giuseppe|||
-|17/11/2016|Chris|||
+|10/11/2016|Chris|||
+|17/11/2016|Giuseppe|||
 |24/11/2016|Seth|||
 |01/12/2016|Hyunjik Kim|||
 
@@ -126,7 +126,7 @@ Tsar: Hyunjik
 |20/10/2016|Stefan|Batch Normalization & Layer Normalization|[BN](https://arxiv.org/abs/1502.03167), [LN](https://arxiv.org/abs/1607.06450)|
 |27/10/2016|Leon|A Theoretically Grounded Application of Dropout in Recurrent Neural Networks | https://arxiv.org/pdf/1512.05287v2.pdf |
 |03/11/2016|Group Discussion|Composing graphical models with neural networks for structured representations and fast inference|[pdf](https://arxiv.org/pdf/1603.06277v3.pdf)|
-|10/11/2016|Tammo|Hierarchical Compositional Feature Learning|[arxiv](https://arxiv.org/abs/1611.02252)|
+|10/11/2016|Tammo Rukat|Hierarchical Compositional Feature Learning|[arxiv](https://arxiv.org/abs/1611.02252)|
 |17/11/2016|Qinyi|||
 |24/11/2016|Jovana|Stories from the MILA Lab||
 |01/12/2016|Xiaoyu|||
