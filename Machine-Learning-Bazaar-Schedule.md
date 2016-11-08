@@ -69,7 +69,7 @@ Tsars: Sebastian and Tigran
 |20/10/2016|Tigran Nagapetyan| Nonparametric estimation of diffusions: a differential equations approach | [Paper](http://dx.doi.org/10.1093/biomet/ass034) |
 |27/10/2016| Tamara Fernandez|Gaussian Processes for Survival Analysis | |
 |03/11/2016|Tammo Rukat & Tigran Nagapetyan|Peskun's theorem and a modified discrete-state Gibbs sampler.(Tammo) SME for SGD (Tigran) |[Paper](http://www.fas.harvard.edu/~junliu/TechRept/96folder/liu96_biom.pdf) |
-|10/11/2016|Chris|||
+|10/11/2016|Chris|Measuring the reliability of MCMC inference with bidirectional Monte Carlo |[Paper](https://arxiv.org/pdf/1606.02275v1.pdf)|
 |17/11/2016|Giuseppe|||
 |24/11/2016|Seth|||
 |01/12/2016|Hyunjik Kim|||
