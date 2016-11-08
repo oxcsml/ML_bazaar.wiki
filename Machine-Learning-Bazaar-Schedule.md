@@ -86,8 +86,6 @@ Suggested papers
 * NESTT: A Nonconvex Primal-Dual Splitting Method for Distributed and Stochastic Optimization [Paper](https://arxiv.org/abs/1605.07747)
 *  Generalization of ERM in Stochastic Convex Optimization: The Dimension Strikes Back [Paper](https://arxiv.org/abs/1608.04414)
 *  Scaling Factorial Hidden Markov Models: Stochastic Variational Inference without Messages [Paper](https://arxiv.org/abs/1608.03817)
-*  Measuring the reliability of MCMC inference with bidirectional Monte Carlo [Paper](https://arxiv.org/abs/1606.02275)
-
 
 ###14:30-15:30 Kernel Methods
 Tsarina: Qinyi
