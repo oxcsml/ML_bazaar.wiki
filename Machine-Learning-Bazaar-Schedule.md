@@ -8,7 +8,7 @@ Meetings take place on **Thursdays** at the Department of Statistics [St Giles' 
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
 |11:00-12:00 | [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Konstantina and Xenia |  Exchangeable Trait Allocations (Konstantina) Multidimensional Levy measures (Xenia) | [Paper](https://arxiv.org/abs/1609.09147)|
-|12:00-13:30 | [Lunch talk](#lunch-talks) | Dino Sejdinovic| Sketching for Large-Scale Learning of Mixture Models|[Paper](https://arxiv.org/abs/1606.02838)|
+|12:45-13:30 | [Lunch talk](#lunch-talks) | Dino Sejdinovic| Sketching for Large-Scale Learning of Mixture Models|[Paper](https://arxiv.org/abs/1606.02838)|
 |13:30-14:30 |[Probabilistic inference](#1330-1430-probabilistic-inference)|Chris J. Maddison |Measuring the reliability of MCMC inference with bidirectional Monte Carlo |[Paper](https://arxiv.org/pdf/1606.02275v1.pdf) |
 |14:30-15:30 | [Kernel Methods](#1430-1530-kernel-methods) |Qinyi|Preconditioning Kernel Matrices|[Paper](https://arxiv.org/pdf/1602.06693v2.pdf)|
 |15:30-16:30|[Deep Learning](#1530-1630-deep-learning) |Tammo Rukat|Hierarchical Compositional Feature Learning|[arxiv](https://arxiv.org/abs/1611.02252)|
