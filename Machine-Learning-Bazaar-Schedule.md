@@ -8,7 +8,7 @@ Meetings take place on **Thursdays** at the Department of Statistics [St Giles' 
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
 |11:00-12:00 | [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Konstantina and Xenia |  Exchangeable Trait Allocations (Konstantina) Multidimensional Levy measures (Xenia) | [Paper](https://arxiv.org/abs/1609.09147)|
-|12:00-13:30 | [Lunch talk](#lunch-talks) | Dino | Sketching for Large-Scale Learning of Mixture Models|[Paper](https://arxiv.org/abs/1606.02838)|
+|12:00-13:30 | [Lunch talk](#lunch-talks) | Dino Sejdinovic| Sketching for Large-Scale Learning of Mixture Models|[Paper](https://arxiv.org/abs/1606.02838)|
 |13:30-14:30 |[Probabilistic inference](#1330-1430-probabilistic-inference)|Chris J. Maddison |Measuring the reliability of MCMC inference with bidirectional Monte Carlo |[Paper](https://arxiv.org/pdf/1606.02275v1.pdf) |
 |14:30-15:30 | [Kernel Methods](#1430-1530-kernel-methods) |Qinyi|Preconditioning Kernel Matrices|[Paper](https://arxiv.org/pdf/1602.06693v2.pdf)|
 |15:30-16:30|[Deep Learning](#1530-1630-deep-learning) |Tammo Rukat|Hierarchical Compositional Feature Learning|[arxiv](https://arxiv.org/abs/1611.02252)|
@@ -27,7 +27,7 @@ Tsar: Tigran.
 |20/10/2016| Jeremy Heng | Gibbs flow transport for Bayesian inference  |[Paper](https://arxiv.org/pdf/1509.08787) |
 |27/10/2016| Andi Wang | Maximum likelihood estimation of a multi-dimensional log-concave density|[Paper](http://onlinelibrary.wiley.com/doi/10.1111/j.1467-9868.2010.00753.x/full)|
 |03/11/2016| Frauke Harms| The Ostomachion Process |[Paper](http://www.aaai.org/Conferences/AAAI/2016/Papers/12Fan12118.pdf)|
-|10/11/2016| Dino | Sketching for Large-Scale Learning of Mixture Models|[Paper](https://arxiv.org/abs/1606.02838)|
+|10/11/2016| Dino Sejdinovic | Sketching for Large-Scale Learning of Mixture Models|[Paper](https://arxiv.org/abs/1606.02838)|
 |17/11/2016| Xiaoyu Lu| ||
 |24/11/2016| Chris J. Maddison| ||
 |01/12/2016| | ||
