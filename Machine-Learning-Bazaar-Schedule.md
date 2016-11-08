@@ -50,6 +50,9 @@ Tsarinas: Frauke and Konstantina
 |27/10/2016| Frauke & Marco | Stochastic Geometry | p. 73-77 in "Poisson Processes" by Kingman; p. 471-475 in "An Introduction to the Theory of Point Processes (Vol II)" by Daley and Vere-Jones|  
 |03/11/2016| Everyone | Bring A Question Session | |    
 |10/11/2016| Konstantina & Xenia | "Exchangeable Trait Allocations" | [Paper](https://arxiv.org/pdf/1609.09147v1.pdf)|
+|17/11/2016|  Everyone | Bring A Question Session| |
+|24/11/2016| Marco | "Estimation for (Sparse) Exchangeable Graphs" by Victor Veitch and Daniel M. Roy| [Paper](https://arxiv.org/abs/1611.00843v1)|
+|01/12/2016| Everyone | Bring A Question Session| |
 
 ###13:30-14:30 Probabilistic Inference
 Tsars: Sebastian and Tigran
