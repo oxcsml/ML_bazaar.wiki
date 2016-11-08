@@ -104,7 +104,7 @@ Tsarina: Qinyi
 |20/10/2016|Hyunjik|Variational Learning of Inducing Variables in Sparse Gaussian Processes|[Paper](http://www.jmlr.org/proceedings/papers/v5/titsias09a/titsias09a.pdf)|
 |27/10/2016|Seth|Scalable spatiotemporal point process modeling with Gaussian Processes|[Paper]( http://jmlr.org/proceedings/papers/v37/flaxman15.pdf)|
 |03/11/2016||**No Meeting**||
-|10/11/2016|Qinyi|||
+|10/11/2016|Qinyi|Preconditioning Kernel Matrices|[Paper](https://arxiv.org/pdf/1602.06693v2.pdf)|
 |17/11/2016|Leon|||
 |24/11/2016|Jovana|||
 
