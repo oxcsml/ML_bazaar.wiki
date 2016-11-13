@@ -103,7 +103,7 @@ Tsarina: Qinyi
 |27/10/2016|Seth|Scalable spatiotemporal point process modeling with Gaussian Processes|[Paper]( http://jmlr.org/proceedings/papers/v37/flaxman15.pdf)|
 |03/11/2016||**No Meeting**||
 |10/11/2016|Qinyi|Preconditioning Kernel Matrices|[Paper](https://arxiv.org/pdf/1602.06693v2.pdf)|
-|17/11/2016|Leon|||
+|17/11/2016|Leon| Interpretable Distribution Features with Maximum Testing Power |[Paper](https://arxiv.org/pdf/1605.06796v2.pdf)|
 |24/11/2016|Jovana|||
 
 
