@@ -1,3 +1,10 @@
+Join our mailing list by sending a blank email to ocsmlrg+subscribe@googlegroups.com.
+
+* Time: Fridays at 3:30 p.m.
+* Venue: Small Lecture Theatre, 24 St Giles
+* Organisers: Seth Flaxman, Lawrence Middleton
+* Contact: ocsmlrg+owner@googlegroups.com
+
 # Computation Statistics and Machine Learning group 
 ###  Scheduled talks for Michaelmas Term (Oct-Dec) 2016
 Date | Time |           Location   | Speaker |  Topic                  |
@@ -10,10 +17,3 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 25 November 2016 | 3:30pm | small lecture theatre | Chang-Han Rhee [CWI Amsterdam] | TBA |
 
 Previous seminars are listed on our old [old website](sites.google.com/site/ocsmlrg/). 
-
-Join our mailing list by sending a blank email to ocsmlrg+subscribe@googlegroups.com.
-
-* Time: Fridays at 3:30 p.m.
-* Venue: Small Lecture Theatre, 24 St Giles.
-* Organisers: Seth Flaxman, Lawrence Middleton.
-* Contact: ocsmlrg+owner@googlegroups.com.
