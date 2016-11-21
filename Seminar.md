@@ -23,4 +23,4 @@ Date | Time |           Location   | Speaker |  Topic                  |
 
 
 
-Previous seminars are listed on our old [old website](sites.google.com/site/ocsmlrg/). 
+Previous seminars are listed on our [old website](sites.google.com/site/ocsmlrg/). 
