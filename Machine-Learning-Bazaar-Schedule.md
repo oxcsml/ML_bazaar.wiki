@@ -4,14 +4,14 @@ Below is the schedule for the Thursday meetings of the Oxford Machine Learning a
 
 Meetings take place on **Thursdays** at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB). 
   
-# Scheduled talks for November 17.
+# Scheduled talks for December 1.
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
 |11:00-12:00 | [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) |  Everyone | Bring A Question Session| |
-|12:45-13:30 | [Lunch talk](#lunch-talks) | Xiaoyu Lu| Probabilistic inference for determining options in reinforcement learning|[Paper](http://link.springer.com/article/10.1007/s10994-016-5580-x)|
-|13:30-14:30 |[Probabilistic inference](#1330-1430-probabilistic-inference)|Giuseppe|Statistical Inference for Cluster Trees|[Paper](https://arxiv.org/pdf/1605.06416v2.pdf)|
-|14:30-15:30 | [Kernel Methods](#1430-1530-kernel-methods) |Leon| Interpretable Distribution Features with Maximum Testing Power |[Paper](https://arxiv.org/pdf/1605.06796v2.pdf)|
-|15:30-16:30|[Deep Learning](#1530-1630-deep-learning) |Qinyi|Kernel Analysis of Deep Networks|[Paper](http://jmlr.csail.mit.edu/papers/volume12/montavon11a/montavon11a.pdf)|
+|12:45-13:30 | [Lunch talk](#lunch-talks) | | |
+|13:30-14:30 |[Probabilistic inference](#1330-1430-probabilistic-inference)|Hyunjik| Variational Bayes on Monte Carlo Steroids |[Paper](http://cs.stanford.edu/~ermon/papers/variational_nips2016.pdf)|
+|14:30-15:30 | [Kernel Methods](#1430-1530-kernel-methods) || |
+|15:30-16:30|[Deep Learning](#1530-1630-deep-learning) ||||
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:30**.
  
@@ -71,8 +71,8 @@ Tsars: Sebastian and Tigran
 |03/11/2016|Tammo Rukat & Tigran Nagapetyan|Peskun's theorem and a modified discrete-state Gibbs sampler.(Tammo) SME for SGD (Tigran) |[Paper](http://www.fas.harvard.edu/~junliu/TechRept/96folder/liu96_biom.pdf) |
 |10/11/2016|Chris|Measuring the reliability of MCMC inference with bidirectional Monte Carlo |[Paper](https://arxiv.org/pdf/1606.02275v1.pdf)|
 |17/11/2016|Giuseppe|Statistical Inference for Cluster Trees|[Paper](https://arxiv.org/pdf/1605.06416v2.pdf)|
-|24/11/2016|Seth|||
-|01/12/2016|Hyunjik Kim|||
+|24/11/2016|Seth|cancelled||
+|01/12/2016|Hyunjik Kim|Hyunjik| Variational Bayes on Monte Carlo Steroids |[Paper](http://cs.stanford.edu/~ermon/papers/variational_nips2016.pdf)|
 
 Suggested papers
 * Neurally-Guided Procedural Models: Amortized Inference for Procedural Graphics Programs using Neural Networks [Paper](https://arxiv.org/abs/1603.06143)
