@@ -29,7 +29,7 @@ Tsar: Tigran.
 |03/11/2016| Frauke Harms| The Ostomachion Process |[Paper](http://www.aaai.org/Conferences/AAAI/2016/Papers/12Fan12118.pdf)|
 |10/11/2016| Dino Sejdinovic | Sketching for Large-Scale Learning of Mixture Models|[Paper](https://arxiv.org/abs/1606.02838)|
 |17/11/2016| Xiaoyu Lu| Probabilistic inference for determining options in reinforcement learning|[Paper](http://link.springer.com/article/10.1007/s10994-016-5580-x)|
-|24/11/2016| Chris J. Maddison| ||
+|24/11/2016|Leonard, Hyunjik, Leon, Xiaoyu |Introduction to the ZIZ server ||
 |01/12/2016| | ||
 #Topical meetings
 The informal topical meetings are in the **1st floor meeting room**.  
