@@ -105,6 +105,7 @@ Tsarina: Qinyi
 |10/11/2016|Qinyi|Preconditioning Kernel Matrices|[Paper](https://arxiv.org/pdf/1602.06693v2.pdf)|
 |17/11/2016|Leon| Interpretable Distribution Features with Maximum Testing Power |[Paper](https://arxiv.org/pdf/1605.06796v2.pdf)|
 |24/11/2016|Jovana|Kernel Bayesian Inference with Posterior Regularization|[Paper](https://papers.nips.cc/paper/6235-kernel-bayesian-inference-with-posterior-regularization.pdf)|
+|01/12/2016||**No Meeting**||
 
 
 
