@@ -94,18 +94,16 @@ Tsarina: Qinyi
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-|15/09/2016||Organisational Meeting||
-|22/09/2016||Ch. 1 of Wahba 1990|[book](http://epubs.siam.org/doi/book/10.1137/1.9781611970128)|
-|29/09/2016||**No Meeting**||
-|06/10/2016||see Arthur Gretton's talk at the [Workshop on Stein's method](http://www.stats.ox.ac.uk/events/workshop_on_steins_method_and_its_applications) (no separate meeting)|[Paper](https://arxiv.org/pdf/1602.02964v4.pdf)|
-|13/10/2016|Tamara| Bayesian Nonparametric Kernel Learning | [Paper](http://jmlr.org/proceedings/papers/v51/oliva16.pdf)  |
-|20/10/2016|Hyunjik|Variational Learning of Inducing Variables in Sparse Gaussian Processes|[Paper](http://www.jmlr.org/proceedings/papers/v5/titsias09a/titsias09a.pdf)|
-|27/10/2016|Seth|Scalable spatiotemporal point process modeling with Gaussian Processes|[Paper]( http://jmlr.org/proceedings/papers/v37/flaxman15.pdf)|
-|03/11/2016||**No Meeting**||
-|10/11/2016|Qinyi|Preconditioning Kernel Matrices|[Paper](https://arxiv.org/pdf/1602.06693v2.pdf)|
-|17/11/2016|Leon| Interpretable Distribution Features with Maximum Testing Power |[Paper](https://arxiv.org/pdf/1605.06796v2.pdf)|
-|24/11/2016|Jovana|Kernel Bayesian Inference with Posterior Regularization|[Paper](https://papers.nips.cc/paper/6235-kernel-bayesian-inference-with-posterior-regularization.pdf)|
-|01/12/2016||**No Meeting**||
+|19/01/2017|Dino|||
+|26/01/2017|Seth|||
+|02/02/2017|Leon|||
+|09/02/2017|Thibaut|||
+|16/02/2017|Tamara|||
+|23/02/2017|Qinyi|||
+|02/03/2017|Hyunjik|||
+|09/03/2017|Jovana|||
+|16/03/2017||||
+
 
 
 
