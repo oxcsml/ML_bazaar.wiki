@@ -22,27 +22,26 @@ Papers
 * Deep Generative Models
  * ~~Auto Encoding Variational Bayes (Variational Autoencoder)~~ [[arxiv](https://arxiv.org/abs/1312.6114)]
  * ~~Stochastic Backpropagation and Approximate Inference in Deep Generative Models~~ [[arxiv](https://arxiv.org/abs/1401.4082)] 
- * Importance Weighted Autoencoders [[arxiv](https://arxiv.org/abs/1509.00519)]
  * Auxiliary Deep Generative Models [[arxiv](https://arxiv.org/abs/1602.05473)]
- * Generative Adversarial Nets [[arxiv](https://arxiv.org/abs/1406.2661)]
+ * NIPS 2016 Tutorial:Generative Adversarial Networks[[arxiv](https://arxiv.org/abs/1701.00160)]
  * ~~Training Generative Neural Networks via Maximum Mean Discrepancy optimization~~ [[arxiv](https://arxiv.org/abs/1505.03906)]
  * Adversarial Autoencoders [[arxiv](http://arxiv.org/abs/1511.05644)]
  * f-GAN: Training Generative Neural Samplers using Variational Divergence Minimization [[arxiv](https://arxiv.org/abs/1606.00709)]
+ * InfoGAN: Interpretable Representation Learning by Information Maximizing Generative Adversarial Nets [[arxiv](https://arxiv.org/abs/1606.03657)]
  * Bidirectional Helmholtz Machines [[arxiv](https://arxiv.org/abs/1506.03877)]
  * ~~Composing graphical models with neural networks
 for structured representations and fast inference~~ [[arxiv](http://arxiv.org/abs/1603.06277)]
- * Improved Techniques for Training GANs [[arxiv](https://arxiv.org/abs/1606.03498)]
  * A Note on the Evaluation of Generative Models [[arxiv](https://arxiv.org/abs/1511.01844)]
  * A Test of Relative Similarity for Model Selection in Generative Models [[arxiv](http://arxiv.org/abs/1511.04581)]
  * Towards Conceptual Compression [[arxiv](https://arxiv.org/abs/1604.08772)]
  * Conditional Image Generation with PixelCNN Decoders [[arxiv](https://arxiv.org/abs/1606.05328)]
  * Sequential Neural Models with Stochastic Layers [[arxiv](https://arxiv.org/abs/1605.07571)]
- * Unsupervised Learning of 3D Structure from Images [[arxiv](https://arxiv.org/abs/1607.00662)]
  * Variational Autoencoder for Deep Learning of Images, Labels and Captions [[arxiv](https://arxiv.org/abs/1609.08976)]
  * Learning in Implicit Generative Models [[arxiv](https://arxiv.org/abs/1610.03483)]
  * Attend, Infer, Repeat: Fast Scene Understanding with Generative Models [[arxiv](https://arxiv.org/abs/1603.08575)]
  * Early Visual Concept Learning with Unsupervised Deep Learning [[arxiv](https://arxiv.org/abs/1606.05579)]
-
+ * Learning Deep Parsimonious Representations [[pdf](https://papers.nips.cc/paper/6263-learning-deep-parsimonious-representations.pdf)]
+ * Disentangling factors of variation in deep representation using adversarial training [[pdf](https://papers.nips.cc/paper/6051-disentangling-factors-of-variation-in-deep-representation-using-adversarial-training.pdf)]
 * Bayesian Deep Neural Networks
  * ~~Bayesian Dark Knowledge~~ [[arxiv](https://arxiv.org/abs/1506.04416)]
  * ~~Weight Uncertainty in Neural Networks (Bayes by Backprop)~~ [[arxiv](https://arxiv.org/abs/1505.05424)]
@@ -59,6 +58,7 @@ for structured representations and fast inference~~ [[arxiv](http://arxiv.org/ab
  * ~~Layer normalization~~ [[arxiv](https://arxiv.org/abs/1607.06450)]
  * ~~Adam: A Method for Stochastic Optimization~~ [[arxiv](https://arxiv.org/abs/1412.6980)]
  * ~~A Theoretically Grounded Application of Dropout in Recurrent Neural Networks~~ [[arxiv](https://arxiv.org/abs/1512.05287)]
+ * Weight Normalization: A Simple Reparameterization to Accelerate Training of Deep Neural Networks [[arxiv](https://arxiv.org/abs/1602.07868)]
 
 * Notable Applications & Models
  * Image Classification : ImageNet Classification with Deep CNNs [[pdf](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf)]
