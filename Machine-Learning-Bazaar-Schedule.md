@@ -4,16 +4,16 @@ Below is the schedule for the Thursday meetings of the Oxford Machine Learning a
 
 Meetings take place on **Thursdays** at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB). 
   
-# Scheduled talks for December 1.
+# Scheduled talks for January 19.
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
-|11:00-12:00 | [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) |  Everyone | Bring A Question Session| |
-|12:45-13:30 | [Lunch talk](#lunch-talks) | | |
-|13:30-14:30 |[Probabilistic inference](#1330-1430-probabilistic-inference)|Hyunjik| Variational Bayes on Monte Carlo Steroids |[Paper](http://cs.stanford.edu/~ermon/papers/variational_nips2016.pdf)|
-|14:30-15:30 | [Kernel Methods](#1430-1530-kernel-methods) || |
-|15:30-16:30|[Deep Learning](#1530-1630-deep-learning) ||||
+|10:00-11:00 |[Deep Learning](#1530-1630-deep-learning) |  | | |
+|11:00-12:00 |  [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | | |
+|12:00-13:00 | [Lunch talk](#lunch-talks)||  ||
+|13:00-14:00 | [Probabilistic inference](#1330-1430-probabilistic-inference) || |
+|14:00-15:00| [Kernel Methods](#1430-1530-kernel-methods) ||||
 # Lunch talks
-Lunch talks take place in the **2nd floor open research area, 12:00-13:30**.
+Lunch talks take place in the **2nd floor open research area, 12:00-13:00**.
  
 Tsar: Tigran.
 
