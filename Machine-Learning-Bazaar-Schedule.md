@@ -7,11 +7,11 @@ Meetings take place on **Thursdays** at the Department of Statistics [St Giles' 
 # Scheduled talks for January 19.
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
-|10:00-11:00 |[Deep Learning](#1530-1630-deep-learning) |  | | |
+|10:00-11:00 |[Deep Learning](#1000-1100-deep-learning) |  | | |
 |11:00-12:00 |  [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Everyone | NIPS Review | [Papers](https://papers.nips.cc/book/advances-in-neural-information-processing-systems-29-2016)
 |12:00-13:00 | [Lunch talk](#lunch-talks)||  ||
-|13:00-14:00 | [Probabilistic Inference](#1330-1430-probabilistic-inference) || |
-|14:00-15:00| [Kernel Methods](#1430-1530-kernel-methods) ||||
+|13:00-14:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) || |
+|14:00-15:00| [Kernel Methods](#1400-1500-kernel-methods) |Leon|||
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:00**.
  
