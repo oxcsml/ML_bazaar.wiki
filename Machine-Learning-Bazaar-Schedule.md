@@ -41,7 +41,12 @@ Tsarinas: Frauke and Konstantina
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-|11:00-12:00 | Everyone | NIPS Review | [Papers](https://papers.nips.cc/book/advances-in-neural-information-processing-systems-29-2016) |
+|19/01/2017 | Everyone | NIPS Review | [Papers](https://papers.nips.cc/book/advances-in-neural-information-processing-systems-29-2016) |
+|26/01/2017| Giuseppe | | |
+|02/02/2017| | | |
+|09/02/2017| Xenia | | |
+|16/02/2017| | | |
+|23/02/2017| Frauke | | |
 
 ###13:30-14:30 Probabilistic Inference
 Tsars: Sebastian and Tigran
