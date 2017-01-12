@@ -10,7 +10,7 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |10:00-11:00 |[Deep Learning](#1530-1630-deep-learning) |  | | |
 |11:00-12:00 |  [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Everyone | NIPS Review | [Papers](https://papers.nips.cc/book/advances-in-neural-information-processing-systems-29-2016)
 |12:00-13:00 | [Lunch talk](#lunch-talks)||  ||
-|13:00-14:00 | [Probabilistic inference](#1330-1430-probabilistic-inference) || |
+|13:00-14:00 | [Probabilistic Inference](#1330-1430-probabilistic-inference) || |
 |14:00-15:00| [Kernel Methods](#1430-1530-kernel-methods) ||||
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:00**.
@@ -34,6 +34,30 @@ Tsar: Tigran.
 #Topical meetings
 The informal topical meetings are in the **1st floor meeting room**.  
 
+
+
+###10:00-11:00 Deep Learning
+Tsar: Hyunjik
+
+[Deep Learning meetings material](https://github.com/oxmlcs/ML_bazaar/wiki/ML-Bazaar-:-Deep-Learning-meetings-material)
+
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+|15/09/2016||Organisational Meeting|
+|22/09/2016|Hyunjik|Introduction & Intuition for Feed-forward NNs|[notes](https://github.com/oxmlcs/ML_bazaar/blob/master/feedforwardnns.pdf)|
+|29/09/2016|Leonard|Introduction to CNNs|[notes - module 2 of Stanford CS231n course](http://cs231n.github.io/)|
+|29/09/2016|Hyunjik|Introduction to RNNs|[notes](https://github.com/oxmlcs/ML_bazaar/blob/master/rnn_summary.pdf)|
+|06/10/2016|Group Discussion|Show, Attend and Tell: Neural Image Caption Generation with Visual Attention|[pdf](https://arxiv.org/pdf/1502.03044v3.pdf)|
+|13/10/2016|Kaspar|Introduction to Deep Generative Models|[OpenAI blog](https://openai.com/blog/generative-models/), [R.Salakhutdinov's talk @ DLSS](http://videolectures.net/deeplearning2016_salakhutdinov_generative_models/),[S.Mohamed's talk @ DLSS](http://videolectures.net/deeplearning2016_mohamed_generative_models/), [Ch.20-DL Book](http://www.deeplearningbook.org/contents/generative_models.html)|
+|20/10/2016|Stefan|Batch Normalization & Layer Normalization|[BN](https://arxiv.org/abs/1502.03167), [LN](https://arxiv.org/abs/1607.06450)|
+|27/10/2016|Leon|A Theoretically Grounded Application of Dropout in Recurrent Neural Networks | https://arxiv.org/pdf/1512.05287v2.pdf |
+|03/11/2016|Group Discussion|Composing graphical models with neural networks for structured representations and fast inference|[pdf](https://arxiv.org/pdf/1603.06277v3.pdf)|
+|10/11/2016|Tammo Rukat|Hierarchical Compositional Feature Learning|[arxiv](https://arxiv.org/abs/1611.02252)|
+|17/11/2016|Qinyi|Kernel Analysis of Deep Networks|[Paper](http://jmlr.csail.mit.edu/papers/volume12/montavon11a/montavon11a.pdf)|
+|24/11/2016|Jovana|Stories from the MILA Lab||
+|01/12/2016|Xiaoyu|||
+
+
 ###11:00-12:00 Bayesian Nonparametrics
 Tsarinas: Frauke and Konstantina
 
@@ -48,7 +72,7 @@ Tsarinas: Frauke and Konstantina
 |16/02/2017| | | |
 |23/02/2017| Frauke | | |
 
-###13:30-14:30 Probabilistic Inference
+###13:00-14:00 Probabilistic Inference
 Tsars: Sebastian and Tigran
 
 [Internal wiki](https://github.com/BigBayes/oxsml/wiki/probabilistic-inference-meetings)
@@ -81,7 +105,7 @@ Suggested papers
 *  Generalization of ERM in Stochastic Convex Optimization: The Dimension Strikes Back [Paper](https://arxiv.org/abs/1608.04414)
 *  Scaling Factorial Hidden Markov Models: Stochastic Variational Inference without Messages [Paper](https://arxiv.org/abs/1608.03817)
 
-###14:30-15:30 Kernel Methods
+###14:00-15:00 Kernel Methods
 Tsarina: Qinyi
 
 [Meeting Archive & Topic Suggestions](https://github.com/BigBayes/kernels_reading_group/wiki/Meetings-Archive)
@@ -99,25 +123,3 @@ Tsarina: Qinyi
 |16/03/2017||||
 
 
-
-
-###15:30-16:30 Deep Learning
-Tsar: Hyunjik
-
-[Deep Learning meetings material](https://github.com/oxmlcs/ML_bazaar/wiki/ML-Bazaar-:-Deep-Learning-meetings-material)
-
-| Date           | Presenter   | Topic                  | Materials |
-|----------------|-------------|------------------------|-----------|
-|15/09/2016||Organisational Meeting|
-|22/09/2016|Hyunjik|Introduction & Intuition for Feed-forward NNs|[notes](https://github.com/oxmlcs/ML_bazaar/blob/master/feedforwardnns.pdf)|
-|29/09/2016|Leonard|Introduction to CNNs|[notes - module 2 of Stanford CS231n course](http://cs231n.github.io/)|
-|29/09/2016|Hyunjik|Introduction to RNNs|[notes](https://github.com/oxmlcs/ML_bazaar/blob/master/rnn_summary.pdf)|
-|06/10/2016|Group Discussion|Show, Attend and Tell: Neural Image Caption Generation with Visual Attention|[pdf](https://arxiv.org/pdf/1502.03044v3.pdf)|
-|13/10/2016|Kaspar|Introduction to Deep Generative Models|[OpenAI blog](https://openai.com/blog/generative-models/), [R.Salakhutdinov's talk @ DLSS](http://videolectures.net/deeplearning2016_salakhutdinov_generative_models/),[S.Mohamed's talk @ DLSS](http://videolectures.net/deeplearning2016_mohamed_generative_models/), [Ch.20-DL Book](http://www.deeplearningbook.org/contents/generative_models.html)|
-|20/10/2016|Stefan|Batch Normalization & Layer Normalization|[BN](https://arxiv.org/abs/1502.03167), [LN](https://arxiv.org/abs/1607.06450)|
-|27/10/2016|Leon|A Theoretically Grounded Application of Dropout in Recurrent Neural Networks | https://arxiv.org/pdf/1512.05287v2.pdf |
-|03/11/2016|Group Discussion|Composing graphical models with neural networks for structured representations and fast inference|[pdf](https://arxiv.org/pdf/1603.06277v3.pdf)|
-|10/11/2016|Tammo Rukat|Hierarchical Compositional Feature Learning|[arxiv](https://arxiv.org/abs/1611.02252)|
-|17/11/2016|Qinyi|Kernel Analysis of Deep Networks|[Paper](http://jmlr.csail.mit.edu/papers/volume12/montavon11a/montavon11a.pdf)|
-|24/11/2016|Jovana|Stories from the MILA Lab||
-|01/12/2016|Xiaoyu|||
