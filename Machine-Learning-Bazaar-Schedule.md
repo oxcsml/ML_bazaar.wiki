@@ -41,18 +41,7 @@ Tsarinas: Frauke and Konstantina
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-|15/09/2016||Organisational Meeting||
-|22/09/2016| François | "Edge exchangeable models for network data" by Harry Crane and Walter Dempsey | [Paper](https://arxiv.org/abs/1603.04571)|
-|29/09/2016|  |No Meeting | |  
-|06/10/2016| Everyone | Bring A Question Session | |  
-|13/10/2016|Tamara & Giuseppe | Asymptotics & Posterior Consistency| [Notes](http://www.math.leidenuniv.nl/%7Eavdvaart/BNP/BNP.pdf) |
-|20/10/2016| Everyone | Bring A Question Session | |  
-|27/10/2016| Frauke & Marco | Stochastic Geometry | p. 73-77 in "Poisson Processes" by Kingman; p. 471-475 in "An Introduction to the Theory of Point Processes (Vol II)" by Daley and Vere-Jones|  
-|03/11/2016| Everyone | Bring A Question Session | |    
-|10/11/2016| Konstantina & Xenia | "Exchangeable Trait Allocations" | [Paper](https://arxiv.org/pdf/1609.09147v1.pdf)|
-|17/11/2016|  Everyone | Bring A Question Session| |
-|24/11/2016| Marco | "The Class of Random Graphs Arising from Exchangeable Random Measures" by Victor Veitch and Daniel M. Roy |[Paper](https://arxiv.org/abs/1512.03099)|
-|01/12/2016| Everyone | Bring A Question Session| |
+|11:00-12:00 | Everyone | NIPS Review | [Papers](https://papers.nips.cc/book/advances-in-neural-information-processing-systems-29-2016) |
 
 ###13:30-14:30 Probabilistic Inference
 Tsars: Sebastian and Tigran
