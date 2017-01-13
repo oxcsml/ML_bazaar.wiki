@@ -112,7 +112,7 @@ Tsarina: Qinyi
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-|19/01/2017|Leon|||
+|19/01/2017|Leon|End-to-End Kernel Learning with Supervised Convolutional Kernel Networks |(Paper)[https://arxiv.org/pdf/1605.06265v2.pdf]|
 |26/01/2017|Qinyi|||
 |02/02/2017|Seth|||
 |09/02/2017|Thibaut|||
@@ -121,5 +121,4 @@ Tsarina: Qinyi
 |02/03/2017|Hyunjik|||
 |09/03/2017|Jovana|||
 |16/03/2017||||
-
 
