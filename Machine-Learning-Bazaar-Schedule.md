@@ -30,7 +30,14 @@ Tsar: Tigran.
 |10/11/2016| Dino Sejdinovic | Sketching for Large-Scale Learning of Mixture Models|[Paper](https://arxiv.org/abs/1606.02838)|
 |17/11/2016| Xiaoyu Lu| Probabilistic inference for determining options in reinforcement learning|[Paper](http://link.springer.com/article/10.1007/s10994-016-5580-x)|
 |24/11/2016|Leonard, Hyunjik, Leon, Xiaoyu |Introduction to the ZIZ server ||
-|01/12/2016| | ||
+|19/01/2017|Chris J. Maddison| The Generalized Reparameterization Gradient |[Paper](https://arxiv.org/abs/1610.02287)|
+|26/01/2017|Xenia| ||
+|09/02/2017|Giuseppe| ||
+|16/02/2017|Tigran|  MetaGrad: Multiple Learning Rates in Online Learning|[Paper](https://arxiv.org/abs/1604.08740)|
+|23/02/2017|| ||
+|02/03/2017|| ||
+|09/03/2017|| ||
+|16/03/2017|| ||
 #Topical meetings
 The informal topical meetings are in the **1st floor meeting room**.  
 
@@ -73,7 +80,7 @@ Tsarinas: Frauke and Konstantina
 |23/02/2017| Frauke | | |
 
 ###13:00-14:00 Probabilistic Inference
-Tsars: Sebastian and Tigran
+Tsars: Leonard and Tigran
 
 [Internal wiki](https://github.com/BigBayes/oxsml/wiki/probabilistic-inference-meetings)
 
