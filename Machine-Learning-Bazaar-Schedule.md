@@ -10,7 +10,7 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |10:00-11:00 |[Deep Learning](#1000-1100-deep-learning) | Everyone  | NIPS Review | [Papers](https://papers.nips.cc/book/advances-in-neural-information-processing-systems-29-2016) |
 |11:00-12:00 |  [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Everyone | NIPS Review | [Papers](https://papers.nips.cc/book/advances-in-neural-information-processing-systems-29-2016)
 |12:00-13:00 | [Lunch talk](#lunch-talks)|Chris J. Maddison| The Generalized Reparameterization Gradient |[Paper](https://arxiv.org/abs/1610.02287)|
-|13:00-14:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) |Hyunjik Kim| Variational Bayes on Monte Carlo Steroids |[Paper](http://cs.stanford.edu/~ermon/papers/variational_nips2016.pdf)|
+|13:00-14:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) |Hyunjik Kim| Sticking the Landing: A Simple Reduced-Variance Gradient for ADVI|[Paper](http://approximateinference.org/accepted/RoederEtAl2016.pdf)|
 |14:00-15:00| [Kernel Methods](#1400-1500-kernel-methods) |Leon|End-to-End Kernel Learning with Supervised Convolutional Kernel Networks |[Paper](https://arxiv.org/pdf/1605.06265v2.pdf)|
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:00**.
@@ -97,7 +97,7 @@ Tsars: Leonard and Tigran
 |10/11/2016|Chris|Measuring the reliability of MCMC inference with bidirectional Monte Carlo |[Paper](https://arxiv.org/pdf/1606.02275v1.pdf)|
 |17/11/2016|Giuseppe|Statistical Inference for Cluster Trees|[Paper](https://arxiv.org/pdf/1605.06416v2.pdf)|
 |24/11/2016|Seth|cancelled||
-|01/12/2016|Hyunjik Kim|Hyunjik| Variational Bayes on Monte Carlo Steroids |[Paper](http://cs.stanford.edu/~ermon/papers/variational_nips2016.pdf)|
+|01/12/2016|Hyunjik Kim|Hyunjik|Sticking the Landing: A Simple Reduced-Variance Gradient for ADVI|[Paper](http://approximateinference.org/accepted/RoederEtAl2016.pdf)|
 
 Suggested papers
 * Neurally-Guided Procedural Models: Amortized Inference for Procedural Graphics Programs using Neural Networks [Paper](https://arxiv.org/abs/1603.06143)
