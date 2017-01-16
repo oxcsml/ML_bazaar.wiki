@@ -9,9 +9,9 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
 |10:00-11:00 |[Deep Learning](#1000-1100-deep-learning) | Everyone  | NIPS Review | [Papers](https://papers.nips.cc/book/advances-in-neural-information-processing-systems-29-2016) |
 |11:00-12:00 |  [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Everyone | NIPS Review | [Papers](https://papers.nips.cc/book/advances-in-neural-information-processing-systems-29-2016)
-|12:00-13:00 | [Lunch talk](#lunch-talks)||  ||
-|13:00-14:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) || |
-|14:00-15:00| [Kernel Methods](#1400-1500-kernel-methods) |Leon|||
+|12:00-13:00 | [Lunch talk](#lunch-talks)|Chris J. Maddison| The Generalized Reparameterization Gradient |[Paper](https://arxiv.org/abs/1610.02287)|
+|13:00-14:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) |Hyunjik Kim| Variational Bayes on Monte Carlo Steroids |[Paper](http://cs.stanford.edu/~ermon/papers/variational_nips2016.pdf)|
+|14:00-15:00| [Kernel Methods](#1400-1500-kernel-methods) |Leon|End-to-End Kernel Learning with Supervised Convolutional Kernel Networks |[Paper](https://arxiv.org/pdf/1605.06265v2.pdf)|
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:00**.
  
