@@ -31,7 +31,7 @@ Tsar: Tigran.
 |17/11/2016| Xiaoyu Lu| Probabilistic inference for determining options in reinforcement learning|[Paper](http://link.springer.com/article/10.1007/s10994-016-5580-x)|
 |24/11/2016|Leonard, Hyunjik, Leon, Xiaoyu |Introduction to the ZIZ server ||
 |19/01/2017|Chris J. Maddison| The Generalized Reparameterization Gradient |[Paper](https://arxiv.org/abs/1610.02287)|
-|26/01/2017|Xenia| ||
+|26/01/2017|Xenia| Completely Random Measures for modelling block structured networks|[Paper](https://arxiv.org/abs/1507.02925)|
 |09/02/2017|Giuseppe| ||
 |16/02/2017|Tigran|  MetaGrad: Multiple Learning Rates in Online Learning|[Paper](https://arxiv.org/abs/1604.08740)|
 |23/02/2017|| ||
