@@ -42,6 +42,7 @@ for structured representations and fast inference~~ [[arxiv](http://arxiv.org/ab
  * Early Visual Concept Learning with Unsupervised Deep Learning [[arxiv](https://arxiv.org/abs/1606.05579)]
  * Learning Deep Parsimonious Representations [[pdf](https://papers.nips.cc/paper/6263-learning-deep-parsimonious-representations.pdf)]
  * Disentangling factors of variation in deep representation using adversarial training [[pdf](https://papers.nips.cc/paper/6051-disentangling-factors-of-variation-in-deep-representation-using-adversarial-training.pdf)]
+ * Density estimation using Real NVP [[arxiv](https://arxiv.org/abs/1605.08803)]
 * Bayesian Deep Neural Networks
  * ~~Bayesian Dark Knowledge~~ [[arxiv](https://arxiv.org/abs/1506.04416)]
  * ~~Weight Uncertainty in Neural Networks (Bayes by Backprop)~~ [[arxiv](https://arxiv.org/abs/1505.05424)]
@@ -76,3 +77,4 @@ Generation with Visual Attention~~ [[arxiv](https://arxiv.org/abs/1502.03044)]
  * Do Deep Nets Really Need to be Deep? [[arxiv](http://arxiv.org/abs/1312.6184)]
  * The Loss Surfaces of Multilayer Networks [[arxiv](http://arxiv.org/abs/1412.0233)]
  * Avoiding Pathologies in Very Deep Networks [[arxiv](https://arxiv.org/abs/1402.5836)]
+ * Conditional Computation in Neural Networks for faster models [[arxiv](https://arxiv.org/abs/1511.06297)]
