@@ -73,7 +73,7 @@ Tsarinas: Frauke and Konstantina
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |19/01/2017 | Everyone | NIPS Review | [Papers](https://papers.nips.cc/book/advances-in-neural-information-processing-systems-29-2016) |
-|26/01/2017| Giuseppe | | |
+|26/01/2017| Giuseppe |ch. 8 (Tests and metric entropy) and 9 (Rate of contraction)|[Lecture Notes](http://www.math.leidenuniv.nl/%7Eavdvaart/BNP/BNP.pdf)|
 |02/02/2017| | | |
 |09/02/2017| Xenia | | |
 |16/02/2017| | | |
