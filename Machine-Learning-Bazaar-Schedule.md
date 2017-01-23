@@ -4,14 +4,15 @@ Below is the schedule for the Thursday meetings of the Oxford Machine Learning a
 
 Meetings take place on **Thursdays** at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB). 
   
-# Scheduled talks for January 19.
+# Scheduled talks for January 26.
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
-|10:00-11:00 |[Deep Learning](#1000-1100-deep-learning) | Everyone  | NIPS Review | [Papers](https://papers.nips.cc/book/advances-in-neural-information-processing-systems-29-2016) |
+|10:00-11:00 |[Deep Learning](#1000-1100-deep-learning) | Everyone  | Learning in Implicit Generative Models
+| [Papers](https://arxiv.org/abs/1610.03483) |
 |11:00-12:00 |  [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Everyone | NIPS Review | [Papers](https://papers.nips.cc/book/advances-in-neural-information-processing-systems-29-2016)
-|12:00-13:00 | [Lunch talk](#lunch-talks)|Chris J. Maddison| The Generalized Reparameterization Gradient |[Paper](https://arxiv.org/abs/1610.02287)|
+|12:00-13:00 | [Lunch talk](#lunch-talks)|Xenia Miscouridou| Completely Random Measures for modelling block structured networks|[Paper](https://arxiv.org/abs/1507.02925)|
 |13:00-14:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) |Hyunjik Kim| Sticking the Landing: A Simple Reduced-Variance Gradient for ADVI|[Paper](http://approximateinference.org/accepted/RoederEtAl2016.pdf)|
-|14:00-15:00| [Kernel Methods](#1400-1500-kernel-methods) |Leon|End-to-End Kernel Learning with Supervised Convolutional Kernel Networks |[Paper](https://arxiv.org/pdf/1605.06265v2.pdf)|
+|14:00-15:00| [Kernel Methods](#1400-1500-kernel-methods) |Qinyi Zhang|Joint Quantile Regression in Vector-Valued RKHSs|[Paper](http://www.lsta.upmc.fr/sangnier/files/papers/nips2016.pdf)|
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:00**.
  
