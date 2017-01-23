@@ -19,17 +19,6 @@ Tsar: Tigran.
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-|15/09/2016|Dr. Seth Flaxman|Stein Variational Gradient Descent: A General Purpose Bayesian Inference Algorithm|[Paper](https://arxiv.org/abs/1608.04471)|
-|22/09/2016|Dr. Dmitry Chistikov|Nonnegative matrix factorization||
-|29/09/2016|Dr. Konstantina Palla |Scene Labeling with LSTM Recurrent Neural Networks|[Paper](https://goo.gl/B4A41G)|
-|06/10/2016|Dr. Tigran Nagapetyan |Regression Based Multilevel Monte Carlo||
-|13/10/2016| Hyunjik Kim | Rényi Divergence Variational Inference |[Paper](https://arxiv.org/pdf/1602.02311v2) |
-|20/10/2016| Jeremy Heng | Gibbs flow transport for Bayesian inference  |[Paper](https://arxiv.org/pdf/1509.08787) |
-|27/10/2016| Andi Wang | Maximum likelihood estimation of a multi-dimensional log-concave density|[Paper](http://onlinelibrary.wiley.com/doi/10.1111/j.1467-9868.2010.00753.x/full)|
-|03/11/2016| Frauke Harms| The Ostomachion Process |[Paper](http://www.aaai.org/Conferences/AAAI/2016/Papers/12Fan12118.pdf)|
-|10/11/2016| Dino Sejdinovic | Sketching for Large-Scale Learning of Mixture Models|[Paper](https://arxiv.org/abs/1606.02838)|
-|17/11/2016| Xiaoyu Lu| Probabilistic inference for determining options in reinforcement learning|[Paper](http://link.springer.com/article/10.1007/s10994-016-5580-x)|
-|24/11/2016|Leonard, Hyunjik, Leon, Xiaoyu |Introduction to the ZIZ server ||
 |19/01/2017|Chris J. Maddison| The Generalized Reparameterization Gradient |[Paper](https://arxiv.org/abs/1610.02287)|
 |26/01/2017|Xenia| Completely Random Measures for modelling block structured networks|[Paper](https://arxiv.org/abs/1507.02925)|
 |09/02/2017|Giuseppe| ||
