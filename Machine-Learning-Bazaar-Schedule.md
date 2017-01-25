@@ -86,7 +86,7 @@ Tsars: Leonard and Tigran
 |10/11/2016|Chris|Measuring the reliability of MCMC inference with bidirectional Monte Carlo |[Paper](https://arxiv.org/pdf/1606.02275v1.pdf)|
 |17/11/2016|Giuseppe|Statistical Inference for Cluster Trees|[Paper](https://arxiv.org/pdf/1605.06416v2.pdf)|
 |24/11/2016|Seth|cancelled||
-|01/12/2016|Hyunjik Kim|Hyunjik|Sticking the Landing: A Simple Reduced-Variance Gradient for ADVI|[Paper](http://approximateinference.org/accepted/RoederEtAl2016.pdf)|
+|01/12/2016|Hyunjik Kim|Sticking the Landing: A Simple Reduced-Variance Gradient for ADVI|[Paper](http://approximateinference.org/accepted/RoederEtAl2016.pdf)|
 
 Suggested papers
 * Neurally-Guided Procedural Models: Amortized Inference for Procedural Graphics Programs using Neural Networks [Paper](https://arxiv.org/abs/1603.06143)
