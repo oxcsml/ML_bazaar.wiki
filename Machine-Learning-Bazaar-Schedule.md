@@ -51,8 +51,8 @@ Tsar: Hyunjik
 |10/11/2016|Tammo Rukat|Hierarchical Compositional Feature Learning|[arxiv](https://arxiv.org/abs/1611.02252)|
 |17/11/2016|Qinyi|Kernel Analysis of Deep Networks|[Paper](http://jmlr.csail.mit.edu/papers/volume12/montavon11a/montavon11a.pdf)|
 |24/11/2016|Jovana|Stories from the MILA Lab||
-|01/12/2016|Xiaoyu|||
-
+|19/01/2016|All|NIPS 2016 Review||
+|26/01/2016|Group Discussion|Learning in Implicit Generative Models|[arxiv](https://arxiv.org/abs/1610.03483)|
 
 ###11:00-12:00 Bayesian Nonparametrics
 Tsarinas: Frauke and Konstantina
