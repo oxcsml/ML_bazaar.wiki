@@ -43,6 +43,9 @@ for structured representations and fast inference~~ [[arxiv](http://arxiv.org/ab
  * Learning Deep Parsimonious Representations [[pdf](https://papers.nips.cc/paper/6263-learning-deep-parsimonious-representations.pdf)]
  * Disentangling factors of variation in deep representation using adversarial training [[pdf](https://papers.nips.cc/paper/6051-disentangling-factors-of-variation-in-deep-representation-using-adversarial-training.pdf)]
  * Density estimation using Real NVP [[arxiv](https://arxiv.org/abs/1605.08803)]
+ * Variational Lossy Autoencoder [[arxiv](https://arxiv.org/abs/1611.02731)]
+
+
 * Bayesian Deep Neural Networks
  * ~~Bayesian Dark Knowledge~~ [[arxiv](https://arxiv.org/abs/1506.04416)]
  * ~~Weight Uncertainty in Neural Networks (Bayes by Backprop)~~ [[arxiv](https://arxiv.org/abs/1505.05424)]
