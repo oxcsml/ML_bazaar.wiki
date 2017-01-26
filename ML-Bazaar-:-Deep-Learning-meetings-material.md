@@ -34,6 +34,7 @@ for structured representations and fast inference~~ [[arxiv](http://arxiv.org/ab
  * A Note on the Evaluation of Generative Models [[arxiv](https://arxiv.org/abs/1511.01844)]
  * A Test of Relative Similarity for Model Selection in Generative Models [[arxiv](http://arxiv.org/abs/1511.04581)]
  * Towards Conceptual Compression [[arxiv](https://arxiv.org/abs/1604.08772)]
+ * Pixel Recurrent Neural Networks [[arxiv](https://arxiv.org/abs/1601.06759)]
  * Conditional Image Generation with PixelCNN Decoders [[arxiv](https://arxiv.org/abs/1606.05328)]
  * Sequential Neural Models with Stochastic Layers [[arxiv](https://arxiv.org/abs/1605.07571)]
  * Variational Autoencoder for Deep Learning of Images, Labels and Captions [[arxiv](https://arxiv.org/abs/1609.08976)]
