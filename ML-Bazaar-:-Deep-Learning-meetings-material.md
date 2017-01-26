@@ -37,7 +37,7 @@ for structured representations and fast inference~~ [[arxiv](http://arxiv.org/ab
  * Conditional Image Generation with PixelCNN Decoders [[arxiv](https://arxiv.org/abs/1606.05328)]
  * Sequential Neural Models with Stochastic Layers [[arxiv](https://arxiv.org/abs/1605.07571)]
  * Variational Autoencoder for Deep Learning of Images, Labels and Captions [[arxiv](https://arxiv.org/abs/1609.08976)]
- * Learning in Implicit Generative Models [[arxiv](https://arxiv.org/abs/1610.03483)]
+ * ~~Learning in Implicit Generative Models~~ [[arxiv](https://arxiv.org/abs/1610.03483)]
  * Attend, Infer, Repeat: Fast Scene Understanding with Generative Models [[arxiv](https://arxiv.org/abs/1603.08575)]
  * Early Visual Concept Learning with Unsupervised Deep Learning [[arxiv](https://arxiv.org/abs/1606.05579)]
  * Learning Deep Parsimonious Representations [[pdf](https://papers.nips.cc/paper/6263-learning-deep-parsimonious-representations.pdf)]
@@ -45,7 +45,6 @@ for structured representations and fast inference~~ [[arxiv](http://arxiv.org/ab
  * Density estimation using Real NVP [[arxiv](https://arxiv.org/abs/1605.08803)]
  * Variational Lossy Autoencoder [[pdf](https://openreview.net/pdf?id=BysvGP5ee)]
  * Autoencoding beyond pixels using a learned similarity metric [[arxiv](https://arxiv.org/abs/1512.09300)]
- * ~~Learning in Implicit Generative Models~~ [[arxiv](https://arxiv.org/abs/1610.03483)]
 
 * Bayesian Deep Neural Networks
  * ~~Bayesian Dark Knowledge~~ [[arxiv](https://arxiv.org/abs/1506.04416)]
