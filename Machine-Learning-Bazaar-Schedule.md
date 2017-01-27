@@ -4,14 +4,14 @@ Below is the schedule for the Thursday meetings of the Oxford Machine Learning a
 
 Meetings take place on **Thursdays** at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB). 
   
-# Scheduled talks for January 26.
+# Scheduled talks for February 2.
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
-|10:00-11:00 |[Deep Learning](#1000-1100-deep-learning) | Everyone  | Learning in Implicit Generative Models| [Papers](https://arxiv.org/abs/1610.03483) |
-|11:00-12:00 |  [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Giuseppe |ch. 8 (Tests and metric entropy) and 9 (Rate of contraction)|[Lecture Notes](http://www.math.leidenuniv.nl/%7Eavdvaart/BNP/BNP.pdf)|
-|12:00-13:00 | [Lunch talk](#lunch-talks)|Xenia Miscouridou| Completely Random Measures for modelling block structured networks|[Paper](https://arxiv.org/abs/1507.02925)|
+|10:00-11:00 |[Deep Learning](#1000-1100-deep-learning) |   | |  |
+|11:00-12:00 |  [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Everyone | Bring A Question Session | |
+|12:00-13:00 | [Lunch talk](#lunch-talks)|| ||
 |13:00-14:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) || ||
-|14:00-15:00| [Kernel Methods](#1400-1500-kernel-methods) |Qinyi Zhang|Joint Quantile Regression in Vector-Valued RKHSs|[Paper](http://www.lsta.upmc.fr/sangnier/files/papers/nips2016.pdf)|
+|14:00-15:00| [Kernel Methods](#1400-1500-kernel-methods) || ||
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:00**.
  
