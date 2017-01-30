@@ -6,7 +6,14 @@ Join our mailing list by sending a blank email to ocsmlrg+subscribe@googlegroups
 * Contact: ocsmlrg+owner@googlegroups.com
 
 # Computation Statistics and Machine Learning group 
-###  Scheduled talks for Michaelmas Term (Oct-Dec) 2016
+
+
+### Talks for Hilary Term 2017
+Date | Time |           Location   | Speaker |  Topic                  |
+|----------------|----------------|-------------|------------------------|-----------|
+| 3 February 2017 | 3:30pm | small lecture theatre | Dougal Sutherland [Gatsby] | Generative Models and Model Criticism via Optimized Maximum Mean Discrepancy |
+
+### Talks for Michaelmas Term 2016
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 25 November 2016 | 3:30pm | small lecture theatre | Chang-Han Rhee [CWI Amsterdam] | TBA |
