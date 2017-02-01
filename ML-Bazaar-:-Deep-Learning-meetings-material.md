@@ -46,6 +46,7 @@ for structured representations and fast inference~~ [[arxiv](http://arxiv.org/ab
  * Density estimation using Real NVP [[arxiv](https://arxiv.org/abs/1605.08803)]
  * Variational Lossy Autoencoder [[pdf](https://openreview.net/pdf?id=BysvGP5ee)]
  * Autoencoding beyond pixels using a learned similarity metric [[arxiv](https://arxiv.org/abs/1512.09300)]
+ * Wasserstein GAN [[arxiv](https://arxiv.org/abs/1701.07875)]
 
 * Bayesian Deep Neural Networks
  * ~~Bayesian Dark Knowledge~~ [[arxiv](https://arxiv.org/abs/1506.04416)]
