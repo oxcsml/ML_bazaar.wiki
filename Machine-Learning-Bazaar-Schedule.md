@@ -4,11 +4,11 @@ Below is the schedule for the Thursday meetings of the Oxford Machine Learning a
 
 Meetings take place on **Thursdays** at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB). 
   
-# Scheduled talks for February 2.
+# Scheduled talks for February 9.
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
 |10:00-11:00 |[Deep Learning](#1000-1100-deep-learning) |   | |  |
-|11:00-12:00 |  [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Everyone | Bring A Question Session | |
+|11:00-12:00 |  [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Xenia | Finite-Dimensional BFRY Priors and Variational Bayesian Inference for Power Law Models| [Paper](http://papers.nips.cc/paper/6348-finite-dimensional-bfry-priors-and-variational-bayesian-inference-for-power-law-models.pdf)|
 |12:00-13:00 | [Lunch talk](#lunch-talks)|| ||
 |13:00-14:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) || ||
 |14:00-15:00| [Kernel Methods](#1400-1500-kernel-methods) || ||
