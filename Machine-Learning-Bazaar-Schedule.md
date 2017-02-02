@@ -111,7 +111,7 @@ Tsarina: Qinyi
 |19/01/2017|Leon|End-to-End Kernel Learning with Supervised Convolutional Kernel Networks |[Paper](https://arxiv.org/pdf/1605.06265v2.pdf)|
 |26/01/2017|Qinyi|Joint Quantile Regression in Vector-Valued RKHSs|[Paper](http://www.lsta.upmc.fr/sangnier/files/papers/nips2016.pdf)|
 |02/02/2017|Seth|Kernel Mean Embedding of Distributions: A Review and Beyond|[Paper](https://arxiv.org/pdf/1605.09522v3.pdf)|
-|09/02/2017|Thibaut|||
+|09/02/2017|Thibaut|Step Size Adaptation in Reproducing Kernel Hilbert Space|[Paper](http://www.stat.purdue.edu/~vishy/papers/VisSchSmo06.pdf)|
 |16/02/2017|Tamara|||
 |23/02/2017|Dino|||
 |02/03/2017|Hyunjik|||
