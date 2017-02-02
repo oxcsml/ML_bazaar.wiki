@@ -64,8 +64,8 @@ Tsarinas: Frauke and Konstantina
 |19/01/2017 | Everyone | NIPS Review | [Papers](https://papers.nips.cc/book/advances-in-neural-information-processing-systems-29-2016) |
 |26/01/2017| Giuseppe |ch. 8 (Tests and metric entropy) and 9 (Rate of contraction)|[Lecture Notes](http://www.math.leidenuniv.nl/%7Eavdvaart/BNP/BNP.pdf)|
 |02/02/2017|Everyone | Bring A Question Session | |
-|09/02/2017| Xenia | | |
-|16/02/2017| | | |
+|09/02/2017| Xenia | Finite-Dimensional BFRY Priors and Variational Bayesian Inference for Power Law Models| [Paper](http://papers.nips.cc/paper/6348-finite-dimensional-bfry-priors-and-variational-bayesian-inference-for-power-law-models.pdf)|
+|16/02/2017| Everyone | Open Session | |
 |23/02/2017| Frauke | | |
 
 ###13:00-14:00 Probabilistic Inference
