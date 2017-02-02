@@ -10,7 +10,7 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |10:00-11:00 |[Deep Learning](#1000-1100-deep-learning) |   | |  |
 |11:00-12:00 |  [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Xenia Miscouridou | Finite-Dimensional BFRY Priors and Variational Bayesian Inference for Power Law Models| [Paper](http://papers.nips.cc/paper/6348-finite-dimensional-bfry-priors-and-variational-bayesian-inference-for-power-law-models.pdf)|
 |12:00-13:00 | [Lunch talk](#lunch-talks)|Tigran|  MetaGrad: Multiple Learning Rates in Online Learning|[Paper](https://arxiv.org/abs/1604.08740)|
-|13:00-14:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) || ||
+|13:00-14:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) |Stefan Webb|Recurrent Inference Machines for Solving Inverse Problems| [Paper](goo.gl/AApxbt)|
 |14:00-15:00| [Kernel Methods](#1400-1500-kernel-methods) |Thibaut|Step Size Adaptation in Reproducing Kernel Hilbert Space|[Paper](http://www.stat.purdue.edu/~vishy/papers/VisSchSmo06.pdf)|
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:00**.
