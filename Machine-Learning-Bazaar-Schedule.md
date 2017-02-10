@@ -51,8 +51,14 @@ Tsar: Hyunjik
 |10/11/2016|Tammo Rukat|Hierarchical Compositional Feature Learning|[arxiv](https://arxiv.org/abs/1611.02252)|
 |17/11/2016|Qinyi|Kernel Analysis of Deep Networks|[Paper](http://jmlr.csail.mit.edu/papers/volume12/montavon11a/montavon11a.pdf)|
 |24/11/2016|Jovana|Stories from the MILA Lab||
-|19/01/2016|All|NIPS 2016 Review||
-|26/01/2016|Group Discussion|Learning in Implicit Generative Models|[arxiv](https://arxiv.org/abs/1610.03483)|
+|19/01/2017|All|NIPS 2016 Review||
+|26/01/2017|Group Discussion|Learning in Implicit Generative Models|[arxiv](https://arxiv.org/abs/1610.03483)|
+|2/02/2017|Jovana|Causal inference and Deep Learning||
+|9/02/2017||Postponed||
+|16/02/2017|Hyunjik|f-GAN: Training Generative Neural Samplers using Variational Divergence Minimization|[arxiv](https://arxiv.org/abs/1606.00709)|
+|16/02/2017|Leonard|Wasserstein GAN|[arxiv](https://arxiv.org/abs/1701.07875)|
+|23/02/2017|Chris|One-vs-Each Approximation to Softmax for Scalable Estimation of Probabilities|[pdf](https://papers.nips.cc/paper/6468-one-vs-each-approximation-to-softmax-for-scalable-estimation-of-probabilities.pdf)|
+
 
 ###11:00-12:00 Bayesian Nonparametrics
 Tsarinas: Frauke and Konstantina
