@@ -79,6 +79,7 @@ Generation with Visual Attention~~ [[arxiv](https://arxiv.org/abs/1502.03044)]
  * Memory Networks [[arxiv](http://arxiv.org/abs/1410.3916)]
 
 * Others
+ * One-vs-Each Approximation to Softmax for Scalable Estimation of Probabilities [[pdf](https://papers.nips.cc/paper/6468-one-vs-each-approximation-to-softmax-for-scalable-estimation-of-probabilities.pdf)]
  * Do Deep Nets Really Need to be Deep? [[arxiv](http://arxiv.org/abs/1312.6184)]
  * The Loss Surfaces of Multilayer Networks [[arxiv](http://arxiv.org/abs/1412.0233)]
  * Avoiding Pathologies in Very Deep Networks [[arxiv](https://arxiv.org/abs/1402.5836)]
