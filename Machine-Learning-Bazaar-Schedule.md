@@ -123,4 +123,4 @@ Tsarina: Qinyi
 |23/02/2017|Dino|The Kendall and Mallows Kernels for Permutations|[Paper](http://jmlr.org/proceedings/papers/v37/jiao15.pdf)|
 |02/03/2017|Hyunjik|||
 |09/03/2017||**No Meeting**||
-|16/03/2017|Jovana|||
+|16/03/2017|Jovana|Learning with Hierarchical Gaussian Kernels|[Paper](https://arxiv.org/pdf/1612.00824.pdf)|
