@@ -73,7 +73,7 @@ Tsarinas: Frauke and Konstantina
 |02/02/2017|Everyone | Bring A Question Session | |
 |09/02/2017| Xenia | Finite-Dimensional BFRY Priors and Variational Bayesian Inference for Power Law Models| [Paper](http://papers.nips.cc/paper/6348-finite-dimensional-bfry-priors-and-variational-bayesian-inference-for-power-law-models.pdf)|
 |16/02/2017| Everyone | Open Session | |
-|23/02/2017| Frauke | | |
+|23/02/2017| Frauke | Poisson-Gamma dynamical systems | [Paper](https://papers.nips.cc/paper/6083-poisson-gamma-dynamical-systems.pdf)|
 
 ###13:00-14:00 Probabilistic Inference
 Tsars: Leonard and Tigran
