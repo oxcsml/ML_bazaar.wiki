@@ -119,7 +119,7 @@ Tsarina: Qinyi
 |26/01/2017|Qinyi|Joint Quantile Regression in Vector-Valued RKHSs|[Paper](http://www.lsta.upmc.fr/sangnier/files/papers/nips2016.pdf)|
 |02/02/2017|Seth|Kernel Mean Embedding of Distributions: A Review and Beyond|[Paper](https://arxiv.org/pdf/1605.09522v3.pdf)|
 |09/02/2017|Thibaut|Step Size Adaptation in Reproducing Kernel Hilbert Space|[Paper](http://www.stat.purdue.edu/~vishy/papers/VisSchSmo06.pdf)|
-|16/02/2017|Tamara|||
+|16/02/2017|Tamara|The Randomized Causation Coefficient|[Paper](http://www.jmlr.org/papers/volume16/lopezpaz15a/lopezpaz15a.pdf)|
 |23/02/2017|Dino|The Kendall and Mallows Kernels for Permutations|[Paper](http://jmlr.org/proceedings/papers/v37/jiao15.pdf)|
 |02/03/2017|Hyunjik|||
 |09/03/2017||**No Meeting**||
