@@ -9,7 +9,7 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
 |10:00-11:00 |[Deep Learning](#1000-1100-deep-learning) |   | |  |
 |11:00-12:00 |  [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Everyone | Open Session | |
-|12:00-13:00 | [Lunch talk](#lunch-talks)||||
+|12:00-13:00 | [Lunch talk](#lunch-talks)||Sebastian Vollmer| Measuring Sample Quality with Diffusions|[Paper](https://arxiv.org/abs/1611.06972)|
 |13:00-14:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) ||||
 |14:00-15:00| [Kernel Methods](#1400-1500-kernel-methods) ||||
 
@@ -22,9 +22,10 @@ Tsar: Tigran.
 |----------------|-------------|------------------------|-----------|
 |19/01/2017|Chris J. Maddison| The Generalized Reparameterization Gradient |[Paper](https://arxiv.org/abs/1610.02287)|
 |26/01/2017|Xenia| Completely Random Measures for modelling block structured networks|[Paper](https://arxiv.org/abs/1507.02925)|
-|09/02/2017|Giuseppe| ||
-|16/02/2017|Tigran|  MetaGrad: Multiple Learning Rates in Online Learning|[Paper](https://arxiv.org/abs/1604.08740)|
-|23/02/2017|| ||
+|02/02/2017|Giuseppe| ||
+|09/02/2017|Tigran|  MetaGrad: Multiple Learning Rates in Online Learning|[Paper](https://arxiv.org/abs/1604.08740)|
+|16/02/2017|Hyunjik Kim| Understanding deep learning requires rethinking generalization|[Paper](https://arxiv.org/abs/1611.03530)|
+|23/02/2017|Sebastian Vollmer| Measuring Sample Quality with Diffusions|[Paper](https://arxiv.org/abs/1611.06972)|
 |02/03/2017|| ||
 |09/03/2017|| ||
 |16/03/2017|| ||
