@@ -27,8 +27,10 @@ Tsar: Tigran.
 |16/02/2017|Hyunjik Kim| Understanding deep learning requires rethinking generalization|[Paper](https://arxiv.org/abs/1611.03530)|
 |23/02/2017|Sebastian Vollmer| Measuring Sample Quality with Diffusions|[Paper](https://arxiv.org/abs/1611.06972)|
 |02/03/2017|| ||
-|09/03/2017|| ||
+|09/03/2017|Jovanna Mitrovic| ||
 |16/03/2017|| ||
+|23/03/2017|Tammo Rukat| ||
+|30/03/2017|xiaoyu lu| ||
 #Topical meetings
 The informal topical meetings are in the **1st floor meeting room**.  
 
