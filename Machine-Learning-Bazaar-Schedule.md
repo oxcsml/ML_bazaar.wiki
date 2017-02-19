@@ -7,7 +7,7 @@ Meetings take place on **Thursdays** at the Department of Statistics [St Giles' 
 # Scheduled talks for February 16.
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
-|10:00-11:00 |[Deep Learning](#1000-1100-deep-learning) |   | |  |
+|10:00-11:00 |[Deep Learning](#1000-1100-deep-learning) | Xiaoyu |Density Estimation using Real NVP |[arxiv](https://arxiv.org/abs/1605.08803)  |
 |11:00-12:00 |  [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Frauke Harms| Poisson-Gamma dynamical systems | [Paper](https://papers.nips.cc/paper/6083-poisson-gamma-dynamical-systems.pdf)|
 |12:00-13:00 | [Lunch talk](#lunch-talks)|Sebastian Vollmer| Measuring Sample Quality with Diffusions|[Paper](https://arxiv.org/abs/1611.06972)|
 |13:00-14:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) ||||
@@ -61,7 +61,8 @@ Tsar: Hyunjik
 |9/02/2017||Postponed||
 |16/02/2017|Hyunjik|f-GAN: Training Generative Neural Samplers using Variational Divergence Minimization|[arxiv](https://arxiv.org/abs/1606.00709)|
 |16/02/2017|Leonard|Wasserstein GAN|[arxiv](https://arxiv.org/abs/1701.07875)|
-|23/02/2017|Chris|One-vs-Each Approximation to Softmax for Scalable Estimation of Probabilities|[pdf](https://papers.nips.cc/paper/6468-one-vs-each-approximation-to-softmax-for-scalable-estimation-of-probabilities.pdf)|
+|20/02/2017|Xiaoyu|Density Estimation using Real NVP |[arxiv](https://arxiv.org/abs/1605.08803)|
+|30/02/2017|Chris|One-vs-Each Approximation to Softmax for Scalable Estimation of Probabilities|[pdf](https://papers.nips.cc/paper/6468-one-vs-each-approximation-to-softmax-for-scalable-estimation-of-probabilities.pdf)|
 
 
 ###11:00-12:00 Bayesian Nonparametrics
