@@ -62,7 +62,7 @@ Tsar: Hyunjik
 |16/02/2017|Hyunjik|f-GAN: Training Generative Neural Samplers using Variational Divergence Minimization|[arxiv](https://arxiv.org/abs/1606.00709)|
 |16/02/2017|Leonard|Wasserstein GAN|[arxiv](https://arxiv.org/abs/1701.07875)|
 |20/02/2017|Xiaoyu|Density Estimation using Real NVP |[arxiv](https://arxiv.org/abs/1605.08803)|
-|30/02/2017|Chris|One-vs-Each Approximation to Softmax for Scalable Estimation of Probabilities|[pdf](https://papers.nips.cc/paper/6468-one-vs-each-approximation-to-softmax-for-scalable-estimation-of-probabilities.pdf)|
+|TBC|Chris|One-vs-Each Approximation to Softmax for Scalable Estimation of Probabilities|[pdf](https://papers.nips.cc/paper/6468-one-vs-each-approximation-to-softmax-for-scalable-estimation-of-probabilities.pdf)|
 
 
 ###11:00-12:00 Bayesian Nonparametrics
