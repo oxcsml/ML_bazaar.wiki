@@ -83,7 +83,7 @@ Tsarinas: Frauke and Konstantina
 |16/03/2017| Everyone | Open Session | |
 |23/03/2017| Francois | | |
 |30/03/2017| Tamara | | |
-| | break| | |
+| | | 3 weeks break | |
 |27/04/2017| Konstantina  | |
 
 ###13:00-14:00 Probabilistic Inference
