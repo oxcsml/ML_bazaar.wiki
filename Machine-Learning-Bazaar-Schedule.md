@@ -83,7 +83,8 @@ Tsarinas: Frauke and Konstantina
 |16/03/2017| Everyone | Open Session | |
 |23/03/2017| Francois | | |
 |30/03/2017| Tamara | | |
-| | break| |
+| | break| | |
+|27/04/2017| Konstantina  | |
 
 ###13:00-14:00 Probabilistic Inference
 Tsars: Leonard and Tigran
