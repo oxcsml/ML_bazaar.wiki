@@ -1,6 +1,6 @@
 Welcome to the ML bazaar wiki!
 
-Below is the schedule for the Thursday meetings of the Oxford Machine Learning and Computational Statistics research group.
+Below is the schedule for the Thursday meetings of the Statistical Machine Learning research group.
 
 Meetings take place on **Thursdays** at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB). 
   
