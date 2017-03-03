@@ -79,7 +79,7 @@ Tsarinas: Frauke and Konstantina
 |16/02/2017| Everyone | Open Session | |
 |23/02/2017| Frauke | Poisson-Gamma dynamical systems | [Paper](https://papers.nips.cc/paper/6083-poisson-gamma-dynamical-systems.pdf)|
 |02/03/2017| Everyone | Open Session | |
-|09/03/2017| Group Discussion | On the Consistency of Bayes Estimates | [Paper](http://statweb.stanford.edu/~cgates/PERSI/papers/freedman86.pdf)|
+|09/03/2017| Everyone | On the Consistency of Bayes Estimates | [Paper](http://statweb.stanford.edu/~cgates/PERSI/papers/freedman86.pdf)|
 |16/03/2017| Fadhel | | |
 |23/03/2017| Francois | | |
 |30/03/2017| Tamara | | |
