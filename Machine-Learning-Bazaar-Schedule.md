@@ -8,7 +8,7 @@ Meetings take place on **Thursdays** at the Department of Statistics [St Giles' 
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
 |10:00-11:00 |[Deep Learning](#1000-1100-deep-learning) | | |  |
-|11:00-12:00 |  [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Fadhel| Bayesian Poisson Calculus for Latent Feature Modeling via Generalized Indian Buffet Process  | [Paper](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=0ahUKEwihgfGOx8vSAhWlJMAKHdEwBNQQFggoMAE&url=http%3A%2F%2Fwww.e-publications.org%2Fims%2Fsubmission%2FAOS%2Fuser%2FsubmissionFile%2F22371%3Fconfirm%3D63e40b39&usg=AFQjCNFIuLNqEAkQmhvG2A3yeALJ-c0cSA&sig2=j8CyXaiFrt7WW-qHVyIu9A)|
+|11:00-12:00 |  [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Fadhel| Bayesian Poisson Calculus for Latent Feature Modeling via Generalized Indian Buffet Process Priors | [Paper](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=0ahUKEwihgfGOx8vSAhWlJMAKHdEwBNQQFggoMAE&url=http%3A%2F%2Fwww.e-publications.org%2Fims%2Fsubmission%2FAOS%2Fuser%2FsubmissionFile%2F22371%3Fconfirm%3D63e40b39&usg=AFQjCNFIuLNqEAkQmhvG2A3yeALJ-c0cSA&sig2=j8CyXaiFrt7WW-qHVyIu9A)|
 |12:00-13:00 | [Lunch talk](#lunch-talks)|| ||
 |13:00-14:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) ||||
 |14:00-15:00| [Kernel Methods](#1400-1500-kernel-methods) ||||
@@ -80,7 +80,7 @@ Tsarinas: Frauke and Konstantina
 |23/02/2017| Frauke | Poisson-Gamma dynamical systems | [Paper](https://papers.nips.cc/paper/6083-poisson-gamma-dynamical-systems.pdf)|
 |02/03/2017| Everyone | Open Session | |
 |09/03/2017| Everyone | On the Consistency of Bayes Estimates | [Paper](http://statweb.stanford.edu/~cgates/PERSI/papers/freedman86.pdf)|
-|16/03/2017| Fadhel | Bayesian Poisson Calculus for Latent Feature Modeling via Generalized Indian Buffet Process | [Paper](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=0ahUKEwihgfGOx8vSAhWlJMAKHdEwBNQQFggoMAE&url=http%3A%2F%2Fwww.e-publications.org%2Fims%2Fsubmission%2FAOS%2Fuser%2FsubmissionFile%2F22371%3Fconfirm%3D63e40b39&usg=AFQjCNFIuLNqEAkQmhvG2A3yeALJ-c0cSA&sig2=j8CyXaiFrt7WW-qHVyIu9A)|
+|16/03/2017| Fadhel | Bayesian Poisson Calculus for Latent Feature Modeling via Generalized Indian Buffet Process Priors| [Paper](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=0ahUKEwihgfGOx8vSAhWlJMAKHdEwBNQQFggoMAE&url=http%3A%2F%2Fwww.e-publications.org%2Fims%2Fsubmission%2FAOS%2Fuser%2FsubmissionFile%2F22371%3Fconfirm%3D63e40b39&usg=AFQjCNFIuLNqEAkQmhvG2A3yeALJ-c0cSA&sig2=j8CyXaiFrt7WW-qHVyIu9A)|
 |23/03/2017| Francois | | |
 |30/03/2017| Tamara | | |
 | | | 3 weeks break | |
