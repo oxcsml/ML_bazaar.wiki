@@ -26,8 +26,8 @@ Tsar: Tigran.
 |09/02/2017|Tigran|  MetaGrad: Multiple Learning Rates in Online Learning|[Paper](https://arxiv.org/abs/1604.08740)|
 |16/02/2017|Hyunjik Kim| Understanding deep learning requires rethinking generalization|[Paper](https://arxiv.org/abs/1611.03530)|
 |23/02/2017|Sebastian Vollmer| Measuring Sample Quality with Diffusions|[Paper](https://arxiv.org/abs/1611.06972)|
-|02/03/2017|| ||
-|09/03/2017|Jovanna Mitrovic| ||
+|02/03/2017|Tigran Nagapetyan|Multilevel Monte Carlo in Approximate Bayesian Computation|[Paper](https://arxiv.org/abs/1702.03628)|
+|09/03/2017|Jovanna Mitrovic|Interpretable Distribution Features with Maximum Testing Power |[Paper](https://papers.nips.cc/paper/6148-interpretable-distribution-features-with-maximum-testing-power)|
 |16/03/2017|| ||
 |23/03/2017|Tammo Rukat| ||
 |30/03/2017|xiaoyu lu| ||
