@@ -26,7 +26,7 @@ Papers
  * NIPS 2016 Tutorial:Generative Adversarial Networks[[arxiv](https://arxiv.org/abs/1701.00160)]
  * ~~Training Generative Neural Networks via Maximum Mean Discrepancy optimization~~ [[arxiv](https://arxiv.org/abs/1505.03906)]
  * Adversarial Autoencoders [[arxiv](http://arxiv.org/abs/1511.05644)]
- * f-GAN: Training Generative Neural Samplers using Variational Divergence Minimization [[arxiv](https://arxiv.org/abs/1606.00709)]
+ * ~~f-GAN: Training Generative Neural Samplers using Variational Divergence Minimization~~ [[arxiv](https://arxiv.org/abs/1606.00709)]
  * InfoGAN: Interpretable Representation Learning by Information Maximizing Generative Adversarial Nets [[arxiv](https://arxiv.org/abs/1606.03657)]
  * Bidirectional Helmholtz Machines [[arxiv](https://arxiv.org/abs/1506.03877)]
  * ~~Composing graphical models with neural networks
@@ -43,10 +43,11 @@ for structured representations and fast inference~~ [[arxiv](http://arxiv.org/ab
  * Early Visual Concept Learning with Unsupervised Deep Learning [[arxiv](https://arxiv.org/abs/1606.05579)]
  * Learning Deep Parsimonious Representations [[pdf](https://papers.nips.cc/paper/6263-learning-deep-parsimonious-representations.pdf)]
  * Disentangling factors of variation in deep representation using adversarial training [[pdf](https://papers.nips.cc/paper/6051-disentangling-factors-of-variation-in-deep-representation-using-adversarial-training.pdf)]
- * Density estimation using Real NVP [[arxiv](https://arxiv.org/abs/1605.08803)]
+ * ~~Density estimation using Real NVP~~ [[arxiv](https://arxiv.org/abs/1605.08803)]
  * Variational Lossy Autoencoder [[pdf](https://openreview.net/pdf?id=BysvGP5ee)]
  * Autoencoding beyond pixels using a learned similarity metric [[arxiv](https://arxiv.org/abs/1512.09300)]
- * Wasserstein GAN [[arxiv](https://arxiv.org/abs/1701.07875)]
+ * ~~Wasserstein GAN~~ [[arxiv](https://arxiv.org/abs/1701.07875)]
+ * ~~Adversarial Variational Bayes: Unifying Variational Autoencoders and Generative Adversarial Networks~~ [[arxiv](https://arxiv.org/abs/1701.04722)]
 
 * Bayesian Deep Neural Networks
  * ~~Bayesian Dark Knowledge~~ [[arxiv](https://arxiv.org/abs/1506.04416)]
@@ -84,3 +85,4 @@ Generation with Visual Attention~~ [[arxiv](https://arxiv.org/abs/1502.03044)]
  * The Loss Surfaces of Multilayer Networks [[arxiv](http://arxiv.org/abs/1412.0233)]
  * Avoiding Pathologies in Very Deep Networks [[arxiv](https://arxiv.org/abs/1402.5836)]
  * Conditional Computation in Neural Networks for faster models [[arxiv](https://arxiv.org/abs/1511.06297)]
+ * Learning Deep Nearest Neighbor Representations Using Differentiable Boundary Trees [[arxiv](https://arxiv.org/abs/1702.08833)]
