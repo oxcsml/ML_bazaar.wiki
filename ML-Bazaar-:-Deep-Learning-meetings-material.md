@@ -51,38 +51,38 @@ for structured representations and fast inference~~ [[arxiv](http://arxiv.org/ab
 
 * Bayesian Deep Neural Networks
   * ~~Bayesian Dark Knowledge~~ [[arxiv](https://arxiv.org/abs/1506.04416)]
- * ~~Weight Uncertainty in Neural Networks (Bayes by Backprop)~~ [[arxiv](https://arxiv.org/abs/1505.05424)]
- * Probabilistic Backpropagation for Scalable Learning of Bayesian Neural Networks [[arxiv](https://arxiv.org/abs/1502.05336)]
- * ~~Structured and Efficient Variational Deep Learning with Matrix Gaussian Posteriors~~ [[arxiv](https://arxiv.org/abs/1603.04733)]
+  * ~~Weight Uncertainty in Neural Networks (Bayes by Backprop)~~ [[arxiv](https://arxiv.org/abs/1505.05424)]
+  * Probabilistic Backpropagation for Scalable Learning of Bayesian Neural Networks [[arxiv](https://arxiv.org/abs/1502.05336)]
+  * ~~Structured and Efficient Variational Deep Learning with Matrix Gaussian Posteriors~~ [[arxiv](https://arxiv.org/abs/1603.04733)]
 
 * Modelling Stochastic Neural Networks with discrete units
- * Reweighted Wake-Sleep [[arxiv](https://arxiv.org/abs/1406.2751)]
- * ~~Variational Inference for Monte Carlo Objectives (VIMCO)~~ [[arxiv](https://arxiv.org/abs/1602.06725)]
- * ~~MuProp: Unbiased Backpropagation for Stochastic Neural Networks~~ [[arxiv](http://arxiv.org/abs/1511.05176)]
+  * Reweighted Wake-Sleep [[arxiv](https://arxiv.org/abs/1406.2751)]
+  * ~~Variational Inference for Monte Carlo Objectives (VIMCO)~~ [[arxiv](https://arxiv.org/abs/1602.06725)]
+  * ~~MuProp: Unbiased Backpropagation for Stochastic Neural Networks~~ [[arxiv](http://arxiv.org/abs/1511.05176)]
 
 * Optimization
- * ~~Batch normalization: Accelerating deep network training by reducing internal covariate shift~~ [[arxiv](https://arxiv.org/abs/1502.03167)]
- * ~~Layer normalization~~ [[arxiv](https://arxiv.org/abs/1607.06450)]
- * ~~Adam: A Method for Stochastic Optimization~~ [[arxiv](https://arxiv.org/abs/1412.6980)]
- * ~~A Theoretically Grounded Application of Dropout in Recurrent Neural Networks~~ [[arxiv](https://arxiv.org/abs/1512.05287)]
- * Weight Normalization: A Simple Reparameterization to Accelerate Training of Deep Neural Networks [[arxiv](https://arxiv.org/abs/1602.07868)]
+  * ~~Batch normalization: Accelerating deep network training by reducing internal covariate shift~~ [[arxiv](https://arxiv.org/abs/1502.03167)]
+  * ~~Layer normalization~~ [[arxiv](https://arxiv.org/abs/1607.06450)]
+  * ~~Adam: A Method for Stochastic Optimization~~ [[arxiv](https://arxiv.org/abs/1412.6980)]
+  * ~~A Theoretically Grounded Application of Dropout in Recurrent Neural Networks~~ [[arxiv](https://arxiv.org/abs/1512.05287)]
+  * Weight Normalization: A Simple Reparameterization to Accelerate Training of Deep Neural Networks [[arxiv](https://arxiv.org/abs/1602.07868)]
 
 * Notable Applications & Models
- * Image Classification : ImageNet Classification with Deep CNNs [[pdf](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf)]
- * Video Classification: Large-scale Video Classification with CNNs [[pdf](http://vision.stanford.edu/pdf/karpathy14.pdf)]
- * Speech Recognition : DNNs for Acoustic Modeling in Speech Recognition [[pdf](http://static.googleusercontent.com/media/research.google.com/ko//pubs/archive/38131.pdf)]
- * ~~Image Captioning: Show, Attend and Tell: Neural Image Caption
+  * Image Classification : ImageNet Classification with Deep CNNs [[pdf](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf)]
+  * Video Classification: Large-scale Video Classification with CNNs [[pdf](http://vision.stanford.edu/pdf/karpathy14.pdf)]
+  * Speech Recognition : DNNs for Acoustic Modeling in Speech Recognition [[pdf](http://static.googleusercontent.com/media/research.google.com/ko//pubs/archive/38131.pdf)]
+  * ~~Image Captioning: Show, Attend and Tell: Neural Image Caption
 Generation with Visual Attention~~ [[arxiv](https://arxiv.org/abs/1502.03044)]
- * Question Answering: Teaching Machines to Read and Comprehend [[arxiv](https://arxiv.org/abs/1506.03340)]
- * Visual Question Answering: Ask Your Neurons: A Neural-based Approach to Answering Questions about Images [[arxiv](https://arxiv.org/abs/1505.01121)]
- * Machine Translation: Neural Machine Translation by Jointly Learning to Align and Translate [[arxiv](https://arxiv.org/abs/1409.0473)]
- * Neural Turing Machines [[arxiv](https://arxiv.org/abs/1410.5401)]
- * Memory Networks [[arxiv](http://arxiv.org/abs/1410.3916)]
+  * Question Answering: Teaching Machines to Read and Comprehend [[arxiv](https://arxiv.org/abs/1506.03340)]
+  * Visual Question Answering: Ask Your Neurons: A Neural-based Approach to Answering Questions about Images [[arxiv](https://arxiv.org/abs/1505.01121)]
+  * Machine Translation: Neural Machine Translation by Jointly Learning to Align and Translate [[arxiv](https://arxiv.org/abs/1409.0473)]
+  * Neural Turing Machines [[arxiv](https://arxiv.org/abs/1410.5401)]
+  * Memory Networks [[arxiv](http://arxiv.org/abs/1410.3916)]
 
 * Others
- * One-vs-Each Approximation to Softmax for Scalable Estimation of Probabilities [[pdf](https://papers.nips.cc/paper/6468-one-vs-each-approximation-to-softmax-for-scalable-estimation-of-probabilities.pdf)]
- * Do Deep Nets Really Need to be Deep? [[arxiv](http://arxiv.org/abs/1312.6184)]
- * The Loss Surfaces of Multilayer Networks [[arxiv](http://arxiv.org/abs/1412.0233)]
- * Avoiding Pathologies in Very Deep Networks [[arxiv](https://arxiv.org/abs/1402.5836)]
- * Conditional Computation in Neural Networks for faster models [[arxiv](https://arxiv.org/abs/1511.06297)]
- * ~~Learning Deep Nearest Neighbor Representations Using Differentiable Boundary Trees~~ [[arxiv](https://arxiv.org/abs/1702.08833)]
+  * One-vs-Each Approximation to Softmax for Scalable Estimation of Probabilities [[pdf](https://papers.nips.cc/paper/6468-one-vs-each-approximation-to-softmax-for-scalable-estimation-of-probabilities.pdf)]
+  * Do Deep Nets Really Need to be Deep? [[arxiv](http://arxiv.org/abs/1312.6184)]
+  * The Loss Surfaces of Multilayer Networks [[arxiv](http://arxiv.org/abs/1412.0233)]
+  * Avoiding Pathologies in Very Deep Networks [[arxiv](https://arxiv.org/abs/1402.5836)]
+  * Conditional Computation in Neural Networks for faster models [[arxiv](https://arxiv.org/abs/1511.06297)]
+  * ~~Learning Deep Nearest Neighbor Representations Using Differentiable Boundary Trees~~ [[arxiv](https://arxiv.org/abs/1702.08833)]
