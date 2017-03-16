@@ -33,12 +33,13 @@ Tsar: Tigran.
 |30/03/2017|xiaoyu lu| ||
 
 
-#Topical meetings
+# Topical meetings
+
 The informal topical meetings are in the **1st floor meeting room**.  
 
 
 
-###10:00-11:00 Deep Learning
+### 10:00-11:00 Deep Learning
 Tsar: Hyunjik
 
 [Deep Learning meetings material](https://github.com/oxmlcs/ML_bazaar/wiki/ML-Bazaar-:-Deep-Learning-meetings-material)
@@ -67,7 +68,7 @@ Tsar: Hyunjik
 |TBC|Chris|One-vs-Each Approximation to Softmax for Scalable Estimation of Probabilities|[pdf](https://papers.nips.cc/paper/6468-one-vs-each-approximation-to-softmax-for-scalable-estimation-of-probabilities.pdf)|
 
 
-###11:00-12:00 Bayesian Nonparametrics
+### 11:00-12:00 Bayesian Nonparametrics
 Tsarinas: Frauke and Konstantina
 
 [Internal wiki](https://github.com/BigBayes/oxsml/wiki/BNP-Meetings)
@@ -85,10 +86,10 @@ Tsarinas: Frauke and Konstantina
 |16/03/2017| Fadhel | Bayesian Poisson Calculus for Latent Feature Modeling via Generalized Indian Buffet Process Priors| [Paper](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=0ahUKEwihgfGOx8vSAhWlJMAKHdEwBNQQFggoMAE&url=http%3A%2F%2Fwww.e-publications.org%2Fims%2Fsubmission%2FAOS%2Fuser%2FsubmissionFile%2F22371%3Fconfirm%3D63e40b39&usg=AFQjCNFIuLNqEAkQmhvG2A3yeALJ-c0cSA&sig2=j8CyXaiFrt7WW-qHVyIu9A)|
 |23/03/2017| Francois |Bayesian inference on random simple graphs with power law degree distributions; Generating simple random graphs with prescribed degree distribution| [Lee et al.](https://arxiv.org/pdf/1702.08239.pdf);  [Britton et al.](https://arxiv.org/pdf/1509.06985.pdf) |
 | | | 4 weeks break | |
-|27/04/2017| Konstantina  | |
+|27/04/2017| Konstantina  | | |
 || Tamara | | |
 
-###13:00-14:00 Probabilistic Inference
+### 13:00-14:00 Probabilistic Inference
 Tsars: Leonard and Tigran
 
 [Internal wiki](https://github.com/BigBayes/oxsml/wiki/probabilistic-inference-meetings)
@@ -121,7 +122,7 @@ Suggested papers
 *  Generalization of ERM in Stochastic Convex Optimization: The Dimension Strikes Back [Paper](https://arxiv.org/abs/1608.04414)
 *  Scaling Factorial Hidden Markov Models: Stochastic Variational Inference without Messages [Paper](https://arxiv.org/abs/1608.03817)
 
-###14:00-15:00 Kernel Methods
+### 14:00-15:00 Kernel Methods
 Tsarina: Qinyi
 
 [Meeting Archive & Topic Suggestions](https://github.com/BigBayes/kernels_reading_group/wiki/Meetings-Archive)
