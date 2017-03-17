@@ -4,14 +4,14 @@ Below is the schedule for the Thursday meetings of the Statistical Machine Learn
 
 Meetings take place on **Thursdays** at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB). 
   
-# Scheduled talks for March 16.
+# Scheduled talks for March 23.
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
-|10:00-11:00 |[Deep Learning](#1000-1100-deep-learning) |No meeting | |  |
-|11:00-12:00 |  [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | Fadhel| Bayesian Poisson Calculus for Latent Feature Modeling via Generalized Indian Buffet Process Priors | [Paper](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=0ahUKEwihgfGOx8vSAhWlJMAKHdEwBNQQFggoMAE&url=http%3A%2F%2Fwww.e-publications.org%2Fims%2Fsubmission%2FAOS%2Fuser%2FsubmissionFile%2F22371%3Fconfirm%3D63e40b39&usg=AFQjCNFIuLNqEAkQmhvG2A3yeALJ-c0cSA&sig2=j8CyXaiFrt7WW-qHVyIu9A)|
-|10:00-11:00 | [Lunch talk. Changed time](#lunch-talks)|Nicolas Chopin | ||
-|13:00-14:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) |No meeting|||
-|14:00-15:00| [Kernel Methods](#1400-1500-kernel-methods) |Jovana|Learning with Hierarchical Gaussian Kernels|[Paper](https://arxiv.org/pdf/1612.00824.pdf)|
+|10:00-11:00 |[Deep Learning](#1000-1100-deep-learning) | | |  |
+|11:00-12:00 |  [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) |  Francois |Bayesian inference on random simple graphs with power law degree distributions; Generating simple random graphs with prescribed degree distribution| [Lee et al.](https://arxiv.org/pdf/1702.08239.pdf);  [Britton et al.](https://arxiv.org/pdf/1509.06985.pdf) |
+|12:00-13:00 | [Lunch talk. Changed time](#lunch-talks)| | | |
+|13:00-14:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) | | | |
+|14:00-15:00| [Kernel Methods](#1400-1500-kernel-methods) | | | |
 
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:00**.
