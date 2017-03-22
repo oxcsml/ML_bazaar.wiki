@@ -48,6 +48,7 @@ for structured representations and fast inference~~ [[arxiv](http://arxiv.org/ab
   * Autoencoding beyond pixels using a learned similarity metric [[arxiv](https://arxiv.org/abs/1512.09300)]
   * ~~Wasserstein GAN~~ [[arxiv](https://arxiv.org/abs/1701.07875)]
   * ~~Adversarial Variational Bayes: Unifying Variational Autoencoders and Generative Adversarial Networks~~ [[arxiv](https://arxiv.org/abs/1701.04722)]
+  * Nonparametric Variational Auto-encoders for Hierarchical Representation Learning [[arxiv](https://arxiv.org/abs/1703.07027)]
 
 * Bayesian Deep Neural Networks
   * ~~Bayesian Dark Knowledge~~ [[arxiv](https://arxiv.org/abs/1506.04416)]
