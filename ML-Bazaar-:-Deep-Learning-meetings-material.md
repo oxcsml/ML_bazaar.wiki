@@ -49,6 +49,7 @@ for structured representations and fast inference~~ [[arxiv](http://arxiv.org/ab
   * ~~Wasserstein GAN~~ [[arxiv](https://arxiv.org/abs/1701.07875)]
   * ~~Adversarial Variational Bayes: Unifying Variational Autoencoders and Generative Adversarial Networks~~ [[arxiv](https://arxiv.org/abs/1701.04722)]
   * Nonparametric Variational Auto-encoders for Hierarchical Representation Learning [[arxiv](https://arxiv.org/abs/1703.07027)]
+  * Learning to Discover Cross-Domain Relations with Generative Adversarial Networks [[arxiv](https://arxiv.org/abs/1703.05192)]
 
 * Bayesian Deep Neural Networks
   * ~~Bayesian Dark Knowledge~~ [[arxiv](https://arxiv.org/abs/1506.04416)]
@@ -87,3 +88,6 @@ Generation with Visual Attention~~ [[arxiv](https://arxiv.org/abs/1502.03044)]
   * Avoiding Pathologies in Very Deep Networks [[arxiv](https://arxiv.org/abs/1402.5836)]
   * Conditional Computation in Neural Networks for faster models [[arxiv](https://arxiv.org/abs/1511.06297)]
   * ~~Learning Deep Nearest Neighbor Representations Using Differentiable Boundary Trees~~ [[arxiv](https://arxiv.org/abs/1702.08833)]
+  * "Why Should I Trust You?": Explaining the Predictions of Any Classifier [[arxiv](https://arxiv.org/abs/1602.04938)]
+  * Domain-Adversarial Training of Neural Networks [[arxiv](https://arxiv.org/abs/1505.07818)]
+  * PathNet: Evolution Channels Gradient Descent in Super Neural Networks [[arxiv](https://arxiv.org/abs/1701.08734)]
