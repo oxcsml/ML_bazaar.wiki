@@ -2,16 +2,21 @@ Welcome to the ML bazaar wiki!
 
 Below is the schedule for the Thursday meetings of the Statistical Machine Learning research group.
 
-Meetings take place on **Thursdays** at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB). 
+Meetings take place on **Fridays** at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB). 
   
-# Scheduled talks for March 23.
+# Scheduled talks for June 2:
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
-|10:00-11:00 |[Deep Learning](#1000-1100-deep-learning) | | |  |
-|11:00-12:00 |  [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | François |Bayesian inference on random simple graphs with power law degree distributions; Generating simple random graphs with prescribed degree distribution| [Lee et al.](https://arxiv.org/pdf/1702.08239.pdf);  [Britton et al.](https://arxiv.org/pdf/1509.06985.pdf) |
+|10:30-12:00 |  [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | | | |
 |12:00-13:00 | [Lunch talk](#lunch-talks)| | | |
-|13:00-14:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) | | | |
-|14:00-15:00| [Kernel Methods](#1400-1500-kernel-methods) | | | |
+|13:00-14:30 |[Deep Learning](#1000-1100-deep-learning) | | | |
+
+# Scheduled talks for June 9:
+Time | Group|            Presenter   | Topic                  | Materials |
+|----------------|----------------|-------------|------------------------|-----------|
+|10:30-12:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) | | | |
+|12:00-13:00 | [Lunch talk](#lunch-talks)| | | |
+|13:00-14:30| [Kernel Methods](#1400-1500-kernel-methods) | | | |
 
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:00**.
