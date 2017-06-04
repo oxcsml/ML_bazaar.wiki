@@ -4,12 +4,6 @@ Below is the schedule for the Thursday meetings of the Statistical Machine Learn
 
 Meetings take place on **Fridays** at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB). 
   
-# Scheduled talks for June 2:
-Time | Group|            Presenter   | Topic                  | Materials |
-|----------------|----------------|-------------|------------------------|-----------|
-|10:30-12:00 |  [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | | | |
-|12:00-13:00 | [Lunch talk](#lunch-talks)| | | |
-|13:00-14:30 |[Deep Learning](#1000-1100-deep-learning) | | | |
 
 # Scheduled talks for June 9:
 Time | Group|            Presenter   | Topic                  | Materials |
@@ -17,6 +11,13 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |10:30-12:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) | | | |
 |12:00-13:00 | [Lunch talk](#lunch-talks)| | | |
 |13:00-14:30| [Kernel Methods](#1400-1500-kernel-methods) | | | |
+
+# Scheduled talks for June 16:
+Time | Group|            Presenter   | Topic                  | Materials |
+|----------------|----------------|-------------|------------------------|-----------|
+|10:30-12:00 |  [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | | no meeting (BISP) | |
+|12:00-13:00 | [Lunch talk](#lunch-talks)| | | |
+|13:00-14:30 |[Deep Learning](#1000-1100-deep-learning) | | | |
 
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:00**.
