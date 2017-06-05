@@ -10,7 +10,7 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
 |10:30-12:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) | | | |
 |12:00-13:00 | [Lunch talk](#lunch-talks)| | | |
-|13:00-14:30| [Kernel Methods](#1400-1500-kernel-methods) | | | |
+|13:00-14:30| [Kernel Methods](#1400-1500-kernel-methods) | | logistics discussion | |
 
 # Scheduled talks for June 16:
 Time | Group|            Presenter   | Topic                  | Materials |
