@@ -10,7 +10,8 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
 |10:30-12:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) | | | |
 |12:00-13:00 | [Lunch talk](#lunch-talks)| | | |
-|13:00-14:30| [Kernel Methods](#1400-1500-kernel-methods) | |  | |
+|13:00-14:30| [Kernel Methods](#1400-1500-kernel-methods) | Hyunjik | Asynchronous Distributed Variational Gaussian Process for Regression (ICML 2017)| [paper](https://arxiv.org/pdf/1704.06735.pdf) |
+||| Jean-Francois | Non-Stationary Spectral Kernels |[paper](https://arxiv.org/pdf/1705.08736.pdf)|
 
 # Scheduled talks for June 16:
 Time | Group|            Presenter   | Topic                  | Materials |
