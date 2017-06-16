@@ -5,12 +5,12 @@ Below is the schedule for the Thursday meetings of the Statistical Machine Learn
 Meetings take place on **Fridays** at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB). 
   
 
-# Scheduled talks for June 9:
+# Scheduled talks for June 23:
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
 |10:30-12:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) | | | |
 |12:00-13:00 | [Lunch talk](#lunch-talks)| | | |
-|13:00-14:30| [Kernel Methods](#1400-1500-kernel-methods) | | logistics discussion | |
+|13:00-14:30| [Kernel Methods](#1400-1500-kernel-methods) | |  | |
 
 # Scheduled talks for June 16:
 Time | Group|            Presenter   | Topic                  | Materials |
@@ -136,4 +136,7 @@ Tsarina: Qinyi
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-|  |  |  |  |
+| 23/06/2017 | Hyunjik | Asynchronous Distributed Variational Gaussian Process for Regression (ICML 2017)
+ | [paper](https://arxiv.org/pdf/1704.06735.pdf) |
+|| Jean-Francois | Non-Stationary Spectral Kernels |[paper](https://arxiv.org/pdf/1705.08736.pdf)|
+||||
