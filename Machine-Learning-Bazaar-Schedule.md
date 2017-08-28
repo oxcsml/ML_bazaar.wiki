@@ -5,13 +5,12 @@ Below is the schedule for the Thursday meetings of the Statistical Machine Learn
 Meetings take place on **Fridays** at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB). 
   
 
-# Scheduled talks for July 21:
+# Scheduled talks for September 1:
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
 |10:30-12:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) | | | |
 |12:00-13:00 | [Lunch talk](#lunch-talks)| | | |
-|13:00-14:30| [Kernel Methods](#1400-1500-kernel-methods) | Kurt Cutajar (EURECOM)|Bayesian Inference of Log Determinants (UAI 2017)|[paper](https://arxiv.org/pdf/1704.01445.pdf)|
-||||Random Feature Expansions for Deep Gaussian Processes (ICML 2017)|[paper](https://arxiv.org/pdf/1610.04386.pdf)|
+|13:00-14:30| [Kernel Methods](#1400-1500-kernel-methods) | Leon | Estimating Labels from Label Proportions | [paper](http://www.tiberiocaetano.com/papers/2008/QuaSmoCaeLe08.pdf)|
 
 # Scheduled talks for June 16:
 Time | Group|            Presenter   | Topic                  | Materials |
