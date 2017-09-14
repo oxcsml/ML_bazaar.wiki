@@ -141,4 +141,4 @@ Tsarina: Qinyi
 | 21/07/2017|Kurt Cutajar (EURECOM)|Bayesian Inference of Log Determinants (UAI 2017)|[paper](https://arxiv.org/pdf/1704.01445.pdf)|
 |||Random Feature Expansions for Deep Gaussian Processes (ICML 2017)|[paper](https://arxiv.org/pdf/1610.04386.pdf)|
 |18/08/2017| Dino | Nyström Method with Kernel K-means++ Samples as Landmarks| [paper](http://proceedings.mlr.press/v70/oglic17a.html)|
-|01/09/2017| Leon | Estimating Labels from Label Proportions | [paper](http://www.tiberiocaetano.com/papers/2008/QuaSmoCaeLe08.pdf)|
+|15/09/2017| Leon | Estimating Labels from Label Proportions | [paper](http://www.tiberiocaetano.com/papers/2008/QuaSmoCaeLe08.pdf)|
