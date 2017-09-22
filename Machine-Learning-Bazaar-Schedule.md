@@ -75,7 +75,7 @@ Tsar: Hyunjik
 |TBC|Chris|One-vs-Each Approximation to Softmax for Scalable Estimation of Probabilities|[pdf](https://papers.nips.cc/paper/6468-one-vs-each-approximation-to-softmax-for-scalable-estimation-of-probabilities.pdf)|
 
 
-### 11:00-12:00 Bayesian Nonparametrics
+### 10:30-12:00 Bayesian Nonparametrics
 Tsar: Marco
 
 [Internal wiki](https://github.com/BigBayes/oxsml/wiki/BNP-Meetings)
