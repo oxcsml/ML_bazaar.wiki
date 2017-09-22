@@ -76,14 +76,14 @@ Tsar: Hyunjik
 
 
 ### 11:00-12:00 Bayesian Nonparametrics
-Tsarinas: Frauke and Konstantina
+Tsar: Marco
 
 [Internal wiki](https://github.com/BigBayes/oxsml/wiki/BNP-Meetings)
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-|19/01/2017 | Everyone | NIPS Review | [Papers](https://papers.nips.cc/book/advances-in-neural-information-processing-systems-29-2016) |
-|26/01/2017| Giuseppe |ch. 8 (Tests and metric entropy) and 9 (Rate of contraction)|[Lecture Notes](http://www.math.leidenuniv.nl/%7Eavdvaart/BNP/BNP.pdf)|
+| 15/09/2017| Marco | S. Petrone et al. 2013. Bayes and empirical Bayes: do they merge?. Biometrika | https://academic.oup.com/biomet/article/101/2/285/1776208/Bayes-and-empirical-Bayes-do-they-merge |
+| 22/09/2017| Fadhel | Book: Ghosal, Van der Vaart. | Chapter 3 |
 |02/02/2017|Everyone | Bring A Question Session | |
 |09/02/2017| Xenia | Finite-Dimensional BFRY Priors and Variational Bayesian Inference for Power Law Models| [Paper](http://papers.nips.cc/paper/6348-finite-dimensional-bfry-priors-and-variational-bayesian-inference-for-power-law-models.pdf)|
 |16/02/2017| Everyone | Open Session | |
