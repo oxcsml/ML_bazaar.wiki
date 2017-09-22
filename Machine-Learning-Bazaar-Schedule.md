@@ -84,17 +84,13 @@ Tsar: Marco
 |----------------|-------------|------------------------|-----------|
 | 15/09/2017| Marco | S. Petrone et al. 2013. Bayes and empirical Bayes: do they merge?. Biometrika | https://academic.oup.com/biomet/article/101/2/285/1776208/Bayes-and-empirical-Bayes-do-they-merge |
 | 22/09/2017| Fadhel | Book: Ghosal, Van der Vaart. | Chapter 3 |
-|02/02/2017|Everyone | Bring A Question Session | |
-|09/02/2017| Xenia | Finite-Dimensional BFRY Priors and Variational Bayesian Inference for Power Law Models| [Paper](http://papers.nips.cc/paper/6348-finite-dimensional-bfry-priors-and-variational-bayesian-inference-for-power-law-models.pdf)|
-|16/02/2017| Everyone | Open Session | |
-|23/02/2017| Frauke | Poisson-Gamma dynamical systems | [Paper](https://papers.nips.cc/paper/6083-poisson-gamma-dynamical-systems.pdf)|
-|02/03/2017| Everyone | Open Session | |
-|09/03/2017| Everyone | On the Consistency of Bayes Estimates | [Paper](http://statweb.stanford.edu/~cgates/PERSI/papers/freedman86.pdf)|
-|16/03/2017| Fadhel | Bayesian Poisson Calculus for Latent Feature Modeling via Generalized Indian Buffet Process Priors| [Paper](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=0ahUKEwihgfGOx8vSAhWlJMAKHdEwBNQQFggoMAE&url=http%3A%2F%2Fwww.e-publications.org%2Fims%2Fsubmission%2FAOS%2Fuser%2FsubmissionFile%2F22371%3Fconfirm%3D63e40b39&usg=AFQjCNFIuLNqEAkQmhvG2A3yeALJ-c0cSA&sig2=j8CyXaiFrt7WW-qHVyIu9A)|
-|23/03/2017| François |Bayesian inference on random simple graphs with power law degree distributions; Generating simple random graphs with prescribed degree distribution| [Lee et al.](https://arxiv.org/pdf/1702.08239.pdf);  [Britton et al.](https://arxiv.org/pdf/1509.06985.pdf) |
-| | | **break until NIPS deadline**| |
-| | Konstantina | | |
-| | Tamara | | |
+| 29/09/2017 | Francois | E. Barndorff-Nielsen et al. Integer-valued Trawl Processes: A Class of Stationary Infinitely Divisible Processes. Scandinavian Journal of Statistics. | http://onlinelibrary.wiley.com/doi/10.1111/sjos.12056/epdf |
+| 13/10/2017 | Giuseppe  | Book: Ghosal, Van der Vaart. | |
+| 20/10/2017 | Xenia | paper (to be chosen)| |
+| 27/10/2017 | Marco | Book: Ghosal, Van der Vaart. | |
+| 03/11/2017 | Konstantina |paper (to be chosen) | |
+| 10/11/2017 | Judith (to be confirmed) |Book: Ghosal, Van der Vaart. | |
+| 17/11/2017 | Ben | paper (to be chosen)| |
 
 ### 13:00-14:00 Probabilistic Inference
 Tsars: Leonard and Tigran
