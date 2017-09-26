@@ -10,7 +10,7 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
 |10:30-12:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) | | | |
 |12:00-13:00 | [Lunch talk](#lunch-talks)| | | |
-|13:00-14:30| [Kernel Methods](#1400-1500-kernel-methods) | Tim | Variational Fourier features for Gaussian processes | [paper](https://arxiv.org/pdf/1611.06740.pdf|
+|13:00-14:30| [Kernel Methods](#1400-1500-kernel-methods) | Tim | Variational Fourier features for Gaussian processes | [paper](https://arxiv.org/pdf/1611.06740.pdf)|
 
 # Scheduled talks for June 16:
 Time | Group|            Presenter   | Topic                  | Materials |
