@@ -2,15 +2,26 @@ Join our mailing list by sending a blank email to ocsmlrg+subscribe@googlegroups
 
 * Time: Fridays at 3:30 p.m.
 * Venue: Small Lecture Theatre, 24 St Giles
-* Organisers: Seth Flaxman, Lawrence Middleton
+* Organisers: Jessie Wu, Ben Bloem-Reddy
 * Contact: ocsmlrg+owner@googlegroups.com
 
 # Computation Statistics and Machine Learning group 
 
+## Talks for Michaelmas Term 2017
+
+
+## Previous talks
 
 ### Talks for Hilary Term 2017
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
+| 22 March 2017 | 3:30pm | small lecture theatre | Kenji Fukumizu [Institute of Statistical Mathematics, Tokyo] | Kernel methods for topological data analysis |
+| 17 March 2017 | 3:30pm | small lecture theatre | Thomas E. Nichols [University of Warwick] | Large Scale Evaluation of Random Field Theory Inference in fMRI |
+| 16 March 2017 | 10:00am | small lecture theatre | Nicholas Chopin [ENSAE] | Leave Pima Indians alone: binary regression as a benchmark for Bayesian computation |
+| 24 February 2017 | 3:30pm | small lecture theatre | Abdul-Lateef Haji-Ali [Oxford Maths] | Multilevel and Multi-index Monte Carlo methods for the McKean-Vlasov equation |
+| 17 February 2017 | 3:30pm | small lecture theatre | Nikolas Kantas [Imperial College London] | Towards particle filtering for signals arising from dissipative stochastic PDEs |
+| 10 February 2017 | 3:30pm | small lecture theatre | Gersende Fort [IMT-CNRS, Toulouse, France] | Convergence
+of perturbed proximal gradient algorithms |
 | 3 February 2017 | 3:30pm | small lecture theatre | Dougal Sutherland [Gatsby] | Generative Models and Model Criticism via Optimized Maximum Mean Discrepancy |
 
 ### Talks for Michaelmas Term 2016
@@ -30,4 +41,4 @@ Date | Time |           Location   | Speaker |  Topic                  |
 
 
 
-Previous seminars are listed on our [old website](sites.google.com/site/ocsmlrg/). 
+Earlier seminars are listed on our [old website](sites.google.com/site/ocsmlrg/). 
