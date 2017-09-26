@@ -1,3 +1,5 @@
+## Computational Statistics and Machine Learning Group
+
 Join our mailing list by sending a blank email to ocsmlrg+subscribe@googlegroups.com.
 
 * Time: Fridays at 3:30 p.m.
