@@ -5,12 +5,12 @@ Below is the schedule for the Thursday meetings of the Statistical Machine Learn
 Meetings take place on **Fridays** at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB). 
   
 
-# Scheduled talks for September 1:
+# Scheduled talks for September 29:
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
 |10:30-12:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) | | | |
 |12:00-13:00 | [Lunch talk](#lunch-talks)| | | |
-|13:00-14:30| [Kernel Methods](#1400-1500-kernel-methods) | Leon | Estimating Labels from Label Proportions | [paper](http://www.tiberiocaetano.com/papers/2008/QuaSmoCaeLe08.pdf)|
+|13:00-14:30| [Kernel Methods](#1400-1500-kernel-methods) | Tim | Variational Fourier features for Gaussian processes | [paper](https://arxiv.org/pdf/1611.06740.pdf|
 
 # Scheduled talks for June 16:
 Time | Group|            Presenter   | Topic                  | Materials |
@@ -138,3 +138,5 @@ Tsarina: Qinyi
 |||Random Feature Expansions for Deep Gaussian Processes (ICML 2017)|[paper](https://arxiv.org/pdf/1610.04386.pdf)|
 |18/08/2017| Dino | Nyström Method with Kernel K-means++ Samples as Landmarks| [paper](http://proceedings.mlr.press/v70/oglic17a.html)|
 |15/09/2017| Leon | Estimating Labels from Label Proportions | [paper](http://www.tiberiocaetano.com/papers/2008/QuaSmoCaeLe08.pdf)|
+|22/09/2017| Zhu | Random Fourier Features for Kernel Ridge Regression: Approximation Bounds and Statistical Guarantees | [paper](http://theory.epfl.ch/kapralov/papers/rr-sampling.pdf)|
+|29/09/2017| Tim | Variational Fourier Features for Gaussian Processes | [paper](https://arxiv.org/pdf/1611.06740.pdf)|
