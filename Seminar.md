@@ -50,4 +50,4 @@ Date | Time |           Location   | Speaker |  Topic                  |
 
 
 
-Earlier seminars are listed on our [old website](sites.google.com/site/ocsmlrg/). 
+Earlier seminars are listed on our [old website](https://sites.google.com/site/ocsmlrg/schedule). 
