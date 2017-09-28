@@ -6,7 +6,7 @@ Join our mailing list by sending a blank email to ocsmlrg+subscribe@googlegroups
 * Venue: Small Lecture Theatre, 24 St Giles
 * Organisers: Jessie Wu, Ben Bloem-Reddy
 * Contact: ocsmlrg+owner@googlegroups.com
-* Calendar: [web](https://calendar.google.com/calendar/embed?src=jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com&ctz=Europe/London) [iCal](https://calendar.google.com/calendar/ical/jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com/public/basic.ics)
+* Calendar: [web](https://calendar.google.com/calendar/embed?src=jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com&ctz=Europe/London) || [iCal](https://calendar.google.com/calendar/ical/jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com/public/basic.ics)
 
 # Talks for Michaelmas Term 2017
 Date | Time |           Location   | Speaker |  Topic                  |
