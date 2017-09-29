@@ -13,6 +13,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 13 October 2017 | 3:30pm | small lecture theatre | [Catalina Vallejos](https://sites.google.com/site/catalinavallejosmeneses/) [UCL and ATI] | TBA |
 | 20 October 2017 | 3:30pm | small lecture theatre | [Yarin Gal](http://mlg.eng.cam.ac.uk/yarin/) [Oxford CS] | TBA |
+| 27 October 2017 | 3:30pm | small lecture theatre | [Pawan Kumar](http://mpawankumar.info/) [Oxford Engineering Science] | TBA |
 | 3 November 2017 | 3:30pm | small lecture theatre | [Sergio Bacallado](http://www.statslab.cam.ac.uk/~sb2116/) [Cambridge] | TBA |
 | 10 November 2017 |  |  | No CSML seminar. [Department Distinguished Seminar](https://www.stats.ox.ac.uk/events/distinguished_seminars). | |
 | 17 November 2017 | 3:30pm | small lecture theatre | [Silvia Chiappa](http://silviac.yolasite.com/) [DeepMind] | TBA |
