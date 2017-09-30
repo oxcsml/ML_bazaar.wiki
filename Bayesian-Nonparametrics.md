@@ -1,4 +1,3 @@
-# Bayesian Nonparametrics
 
 The informal topical meetings are in the **1st floor meeting room**.  
 
