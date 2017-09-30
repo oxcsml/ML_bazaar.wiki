@@ -1,23 +1,24 @@
 Welcome to the ML bazaar wiki!
 
-Below is the schedule for the Thursday meetings of the Statistical Machine Learning research group.
+Below is the schedule for the weekly meetings of the [Statistical Machine Learning](http://csml.stats.ox.ac.uk/learning/) research group.
 
 Meetings take place on **Fridays** at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB). 
   
 
-# Scheduled talks for September 29:
+# Upcoming Scheduled talks:
+### Sep 29
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
-|10:30-12:00 | [Probabilistic Inference](#1300-1400-probabilistic-inference) | | | |
-|12:00-13:00 | [Lunch talk](#lunch-talks)| | | |
-|13:00-14:30| [Kernel Methods](#1400-1500-kernel-methods) | Tim | Variational Fourier features for Gaussian processes | [paper](https://arxiv.org/pdf/1611.06740.pdf)|
+|1030-1200| [Probabilistic Inference](#probabilistic-inference) | | | |
+|1200-1300| [Lunch talk](#lunch-talks)| | | |
+|1300-1430| [Kernel Methods](#kernel-methods) | Tim | Variational Fourier features for Gaussian processes | [paper](https://arxiv.org/pdf/1611.06740.pdf)|
 
-# Scheduled talks for June 16:
+### Oct 6
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
-|10:30-12:00 |  [Bayesian Nonparametrics](#1100-1200-bayesian-nonparametrics) | | no meeting (BISP) | |
-|12:00-13:00 | [Lunch talk](#lunch-talks)| | | |
-|13:00-14:30 |[Deep Learning](#1000-1100-deep-learning) | | | |
+|1030-1200| [Bayesian Nonparametrics](#bayesian-nonparametrics) | | | |
+|1200-1300| [Lunch talk](#lunch-talks)| | | |
+|1300-1430| [Deep Learning](#kernel-methods) | | | |
 
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:00**.
@@ -45,7 +46,7 @@ The informal topical meetings are in the **1st floor meeting room**.
 
 
 
-### 10:00-11:00 Deep Learning
+### Deep Learning
 Tsar: Hyunjik
 
 [Deep Learning meetings material](https://github.com/oxmlcs/ML_bazaar/wiki/ML-Bazaar-:-Deep-Learning-meetings-material)
@@ -75,7 +76,7 @@ Tsar: Hyunjik
 |TBC|Chris|One-vs-Each Approximation to Softmax for Scalable Estimation of Probabilities|[pdf](https://papers.nips.cc/paper/6468-one-vs-each-approximation-to-softmax-for-scalable-estimation-of-probabilities.pdf)|
 
 
-### 10:30-12:00 Bayesian Nonparametrics
+### Bayesian Nonparametrics
 Tsar: Marco
 
 [Internal wiki](https://github.com/BigBayes/oxsml/wiki/BNP-Meetings)
@@ -92,7 +93,7 @@ Tsar: Marco
 | 10/11/2017 | Judith (to be confirmed) |Book: Ghosal, Van der Vaart. | |
 | 17/11/2017 | Ben | paper (to be chosen)| |
 
-### 13:00-14:00 Probabilistic Inference
+### Probabilistic Inference
 Tsars: Leonard and Tigran
 
 [Internal wiki](https://github.com/BigBayes/oxsml/wiki/probabilistic-inference-meetings)
@@ -125,7 +126,7 @@ Suggested papers
 *  Generalization of ERM in Stochastic Convex Optimization: The Dimension Strikes Back [Paper](https://arxiv.org/abs/1608.04414)
 *  Scaling Factorial Hidden Markov Models: Stochastic Variational Inference without Messages [Paper](https://arxiv.org/abs/1608.03817)
 
-### 14:00-15:00 Kernel Methods
+### Kernel Methods
 Tsarina: Qinyi
 
 [Meeting Archive & Topic Suggestions](https://github.com/BigBayes/kernels_reading_group/wiki/Meetings-Archive)
