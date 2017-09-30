@@ -1,4 +1,36 @@
-Introductory material
+# Deep Learning
+
+The informal topical meetings are in the **1st floor meeting room**.  
+
+Tsar: Hyunjik
+
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+|15/09/2016||Organisational Meeting|
+|22/09/2016|Hyunjik|Introduction & Intuition for Feed-forward NNs|[notes](https://github.com/oxmlcs/ML_bazaar/blob/master/feedforwardnns.pdf)|
+|29/09/2016|Leonard|Introduction to CNNs|[notes - module 2 of Stanford CS231n course](http://cs231n.github.io/)|
+|29/09/2016|Hyunjik|Introduction to RNNs|[notes](https://github.com/oxmlcs/ML_bazaar/blob/master/rnn_summary.pdf)|
+|06/10/2016|Group Discussion|Show, Attend and Tell: Neural Image Caption Generation with Visual Attention|[pdf](https://arxiv.org/pdf/1502.03044v3.pdf)|
+|13/10/2016|Kaspar|Introduction to Deep Generative Models|[OpenAI blog](https://openai.com/blog/generative-models/), [R.Salakhutdinov's talk @ DLSS](http://videolectures.net/deeplearning2016_salakhutdinov_generative_models/),[S.Mohamed's talk @ DLSS](http://videolectures.net/deeplearning2016_mohamed_generative_models/), [Ch.20-DL Book](http://www.deeplearningbook.org/contents/generative_models.html)|
+|20/10/2016|Stefan|Batch Normalization & Layer Normalization|[BN](https://arxiv.org/abs/1502.03167), [LN](https://arxiv.org/abs/1607.06450)|
+|27/10/2016|Leon|A Theoretically Grounded Application of Dropout in Recurrent Neural Networks | https://arxiv.org/pdf/1512.05287v2.pdf |
+|03/11/2016|Group Discussion|Composing graphical models with neural networks for structured representations and fast inference|[pdf](https://arxiv.org/pdf/1603.06277v3.pdf)|
+|10/11/2016|Tammo Rukat|Hierarchical Compositional Feature Learning|[arxiv](https://arxiv.org/abs/1611.02252)|
+|17/11/2016|Qinyi|Kernel Analysis of Deep Networks|[Paper](http://jmlr.csail.mit.edu/papers/volume12/montavon11a/montavon11a.pdf)|
+|24/11/2016|Jovana|Stories from the MILA Lab||
+|19/01/2017|All|NIPS 2016 Review||
+|26/01/2017|Group Discussion|Learning in Implicit Generative Models|[arxiv](https://arxiv.org/abs/1610.03483)|
+|2/02/2017|Jovana|Causal inference and Deep Learning||
+|9/02/2017||Postponed||
+|16/02/2017|Hyunjik|f-GAN: Training Generative Neural Samplers using Variational Divergence Minimization|[arxiv](https://arxiv.org/abs/1606.00709)|
+|16/02/2017|Leonard|Wasserstein GAN|[arxiv](https://arxiv.org/abs/1701.07875)|
+|20/02/2017|Xiaoyu|Density Estimation using Real NVP |[arxiv](https://arxiv.org/abs/1605.08803)|
+|02/06/2017|Ron| Using Dilated Convolutional Models for Regulatory Genomics ||
+|TBC|Chris|One-vs-Each Approximation to Softmax for Scalable Estimation of Probabilities|[pdf](https://papers.nips.cc/paper/6468-one-vs-each-approximation-to-softmax-for-scalable-estimation-of-probabilities.pdf)|
+
+
+
+# Introductory material
 * Supervised Learning
  * Feed-Forward Neural Networks
     * Hugo Larochelle's lecture @ Deep Learning Summer School(DLSS) 2016 [[slides](https://dl.dropboxusercontent.com/u/19557502/cifar_dlss_2016.pdf)] [[video](http://videolectures.net/deeplearning2016_larochelle_neural_networks/)]
@@ -15,7 +47,7 @@ Introductory material
  * Chapter 20 of Deep Learning Book [[pdf](http://www.deeplearningbook.org/contents/generative_models.html)]
  * Ruslan Salakhutdinov's lecture @ DLSS 2016 [[slides](https://drive.google.com/file/d/0B_wzP_JlVFcKYXZKTkJWUWE2NjA/view)] [[video](http://videolectures.net/deeplearning2016_salakhutdinov_generative_models/)]
 
-Papers
+# Papers
 (Papers that have been presented previously marked by ~~strikethrough~~)
 * High-level Review
   * Deep Learning [[pdf](https://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf)]
