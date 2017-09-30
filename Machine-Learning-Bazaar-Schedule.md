@@ -17,5 +17,5 @@ Time | Group|            Presenter   | Topic                  | Materials |
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
 |1030-1200| [[Bayesian Nonparametrics]] | | | |
-|1200-1300| [[Lunch talk]]| | | |
+|1200-1300| [[Lunch talks]]| | | |
 |1300-1430| [[Deep Learning]] | | | |
