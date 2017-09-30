@@ -1,4 +1,3 @@
-# Deep Learning
 
 The informal topical meetings are in the **1st floor meeting room**.  
 
