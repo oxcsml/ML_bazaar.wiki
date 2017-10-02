@@ -1,6 +1,6 @@
 The informal topical meetings are in the **1st floor meeting room**.  
 
-Tsars: Leonard and Tigran
+Tsars: Emile, Tom, Ben
 
 [Internal wiki](https://github.com/BigBayes/oxsml/wiki/probabilistic-inference-meetings)
 
