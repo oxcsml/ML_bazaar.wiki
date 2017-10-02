@@ -1,7 +1,7 @@
 
 The informal topical meetings are in the **1st floor meeting room**.  
 
-Tsar: Hyunjik
+Tsar: Hyunjik, Jovana, Leonard
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
