@@ -1,5 +1,6 @@
 
-The informal topical meetings are in the **1st floor meeting room**.  
+In the BNP meetings, we will alternate one week reading the new book on BNP by Ghosal and Van der Vaart 2017 and the week after reading a paper among the references below. 
+The meetings on the book will overlap with the topical meetings on deep learning, while for the ones on papers there won't be any overlapping with other reading groups.
 
 Tsar: Marco
 
