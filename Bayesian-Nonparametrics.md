@@ -1,5 +1,6 @@
 
 In the BNP meetings, we will alternate one week reading the new book on BNP by Ghosal and Van der Vaart 2017 and the week after reading a paper among the references you can find in the internal wiki. 
+
 The meetings on the book will overlap with the topical meetings on deep learning, while for those on papers there won't be any overlapping with other reading groups.
 
 Tsar: Marco
