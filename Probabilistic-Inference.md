@@ -2,8 +2,6 @@ This meeting takes place in the **1st floor meeting room** once every two Friday
 
 Tsars: Emile, Tom, Ben.
 
-[Internal wiki](https://github.com/BigBayes/oxsml/wiki/probabilistic-inference-meetings)
-
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |15/09/2016|Sebastian|Measuring Sample Quality with Stein’s Method by Gotham and Mackey |[Paper](https://arxiv.org/abs/1506.03039v3) this version is more self contained|
