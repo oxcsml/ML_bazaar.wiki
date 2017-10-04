@@ -1,6 +1,6 @@
-The informal topical meetings are in the **1st floor meeting room**.  
+This meeting takes place in the **1st floor meeting room** once every two Friday at 10.30am.
 
-Tsars: Emile, Tom, Ben
+Tsars: Emile, Tom, Ben.
 
 [Internal wiki](https://github.com/BigBayes/oxsml/wiki/probabilistic-inference-meetings)
 
@@ -19,8 +19,30 @@ Tsars: Emile, Tom, Ben
 |24/11/2016|Seth|cancelled||
 |01/12/2016|Hyunjik Kim|Sticking the Landing: A Simple Reduced-Variance Gradient for ADVI|[Paper](http://approximateinference.org/accepted/RoederEtAl2016.pdf)|
 
-Suggested papers
-* Neurally-Guided Procedural Models: Amortized Inference for Procedural Graphics Programs using Neural Networks [Paper](https://arxiv.org/abs/1603.06143)
+## TT 2017
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+|07/07/2017|Emile|Deep Amortized Inference for Probabilistic Programs |[Paper](https://arxiv.org/abs/1610.05735)|
+|19/07/2017|None|Deep Probabilistic Programming |[Paper](https://arxiv.org/abs/1701.03757v2)|
+|04/08/2017|Ben|C3: Lightweight Incrementalized MCMC for Probabilistic Programs using Continuations and Callsite Caching|[Paper](https://arxiv.org/abs/1509.02151)|
+|18/08/2017|Ben|Sequential Monte Carlo with Highly Informative Observations|[Paper](http://epubs.siam.org/doi/pdf/10.1137/15M1011214)|
+
+## MT 2017
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+|13/10/2017|TBC|Piecewise Deterministic Markov Chain Monte Carlo |[Paper](https://arxiv.org/abs/1707.05296)|
+
+## Suggested papers:
+
+* Piecewise Deterministic Markov Processes:
+  * [Piecewise Deterministic Markov Processes for Scalable Monte Carlo on Restricted Domains](https://arxiv.org/abs/1701.04244)
+
+* Particles methods:
+  * [Interacting Particle Markov Chain Monte Carlo](http://proceedings.mlr.press/v48/rainforth16.pdf)
+  * [Particle Gibbs with Ancestor Sampling for Probabilistic Programs](http://www.robots.ox.ac.uk/~fwood/anglican/assets/pdf/vandemeent-aistats-2015.pdf)
+
+## Old suggested papers:
+
 * Fast $\varepsilon$-free Inference of Simulation Models with Bayesian Conditional Density Estimation [Paper](https://arxiv.org/abs/1605.06376) [Code](https://github.com/gpapamak/epsilon_free_inference)
 * Causal Bandits: Learning Good Interventions via Causal Inference [Paper](https://arxiv.org/abs/1606.03203)
 * Statistical Inference for Cluster Trees [Paper](https://arxiv.org/abs/1605.06416)
