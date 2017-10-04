@@ -15,7 +15,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 20 October 2017 | 3:30pm | small lecture theatre | [Yarin Gal](http://mlg.eng.cam.ac.uk/yarin/) [Oxford CS] | TBA |
 | 27 October 2017 | 3:30pm | small lecture theatre | [Pawan Kumar](http://mpawankumar.info/) [Oxford Engineering Science] | TBA |
 | 3 November 2017 | 3:30pm | small lecture theatre | [Sergio Bacallado](http://www.statslab.cam.ac.uk/~sb2116/) [Cambridge] | TBA |
-| 10 November 2017 |  |  | No CSML seminar. [Department Distinguished Seminar](https://www.stats.ox.ac.uk/events/distinguished_seminars). | |
+| 10 November 2017 | 3:30pm | small lecture theatre | [Peter Orbanz](http://stat.columbia.edu/~porbanz/index.html) [Columbia Univ., NYC] | TBA |
 | 17 November 2017 | 3:30pm | small lecture theatre | [Silvia Chiappa](http://silviac.yolasite.com/) [DeepMind] | TBA |
 | 24 November 2017 |  |  | No CSML seminar. [Department Distinguished Seminar](https://www.stats.ox.ac.uk/events/distinguished_seminars). | |
 | 1 December 2017 | 3:30pm | small lecture theatre | [Sara Wade](https://www2.warwick.ac.uk/fac/sci/statistics/staff/academic-research/wade/) [Warwick] | TBA |
