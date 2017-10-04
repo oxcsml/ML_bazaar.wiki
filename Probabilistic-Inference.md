@@ -31,6 +31,8 @@ Tsars: Emile, Tom, Ben.
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |13/10/2017|TBC|Piecewise Deterministic Markov Chain Monte Carlo |[Paper](https://arxiv.org/abs/1707.05296)|
+|27/10/2017|TBD| TBD | TBD |
+|10/11/2017|TBD| TBD | TBD |
 
 ## Suggested papers:
 
