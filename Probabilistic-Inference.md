@@ -2,6 +2,21 @@ This meeting takes place in the **1st floor meeting room** once every two Friday
 
 Tsars: Emile, Tom, Ben.
 
+## MT 2017
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+|13/10/2017|TBC|Piecewise Deterministic Markov Chain Monte Carlo |[Paper](https://arxiv.org/abs/1707.05296)|
+|27/10/2017|TBD| TBD | TBD |
+|10/11/2017|TBD| TBD | TBD |
+
+## TT 2017
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+|07/07/2017|Emile|Deep Amortized Inference for Probabilistic Programs |[Paper](https://arxiv.org/abs/1610.05735)|
+|19/07/2017|None|Deep Probabilistic Programming |[Paper](https://arxiv.org/abs/1701.03757v2)|
+|04/08/2017|Ben|C3: Lightweight Incrementalized MCMC for Probabilistic Programs using Continuations and Callsite Caching|[Paper](https://arxiv.org/abs/1509.02151)|
+|18/08/2017|Ben|Sequential Monte Carlo with Highly Informative Observations|[Paper](http://epubs.siam.org/doi/pdf/10.1137/15M1011214)|
+
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |15/09/2016|Sebastian|Measuring Sample Quality with Stein’s Method by Gotham and Mackey |[Paper](https://arxiv.org/abs/1506.03039v3) this version is more self contained|
@@ -16,21 +31,6 @@ Tsars: Emile, Tom, Ben.
 |17/11/2016|Giuseppe|Statistical Inference for Cluster Trees|[Paper](https://arxiv.org/pdf/1605.06416v2.pdf)|
 |24/11/2016|Seth|cancelled||
 |01/12/2016|Hyunjik Kim|Sticking the Landing: A Simple Reduced-Variance Gradient for ADVI|[Paper](http://approximateinference.org/accepted/RoederEtAl2016.pdf)|
-
-## TT 2017
-| Date           | Presenter   | Topic                  | Materials |
-|----------------|-------------|------------------------|-----------|
-|07/07/2017|Emile|Deep Amortized Inference for Probabilistic Programs |[Paper](https://arxiv.org/abs/1610.05735)|
-|19/07/2017|None|Deep Probabilistic Programming |[Paper](https://arxiv.org/abs/1701.03757v2)|
-|04/08/2017|Ben|C3: Lightweight Incrementalized MCMC for Probabilistic Programs using Continuations and Callsite Caching|[Paper](https://arxiv.org/abs/1509.02151)|
-|18/08/2017|Ben|Sequential Monte Carlo with Highly Informative Observations|[Paper](http://epubs.siam.org/doi/pdf/10.1137/15M1011214)|
-
-## MT 2017
-| Date           | Presenter   | Topic                  | Materials |
-|----------------|-------------|------------------------|-----------|
-|13/10/2017|TBC|Piecewise Deterministic Markov Chain Monte Carlo |[Paper](https://arxiv.org/abs/1707.05296)|
-|27/10/2017|TBD| TBD | TBD |
-|10/11/2017|TBD| TBD | TBD |
 
 ## Suggested papers:
 
