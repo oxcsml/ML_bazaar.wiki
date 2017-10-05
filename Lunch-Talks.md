@@ -20,3 +20,5 @@ Tsar:.
 ## Potential/future topics:
 * [Unbiased Markov chain Monte Carlo with couplings](https://arxiv.org/abs/1708.03625)  by Pierre E. Jacob, John O'Leary, Yves F. Atchadé. (Marco to present)
 * Chris on Men on Mars
+* Leon on logical fashion 
+* Uber michaelangelo?
