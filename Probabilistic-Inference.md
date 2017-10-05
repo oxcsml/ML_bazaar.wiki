@@ -17,6 +17,7 @@ Tsars: Emile, Tom, Ben.
 |04/08/2017|Ben|C3: Lightweight Incrementalized MCMC for Probabilistic Programs using Continuations and Callsite Caching|[Paper](https://arxiv.org/abs/1509.02151)|
 |18/08/2017|Ben|Sequential Monte Carlo with Highly Informative Observations|[Paper](http://epubs.siam.org/doi/pdf/10.1137/15M1011214)|
 
+## Previous terms
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |15/09/2016|Sebastian|Measuring Sample Quality with Stein’s Method by Gotham and Mackey |[Paper](https://arxiv.org/abs/1506.03039v3) this version is more self contained|
