@@ -1,7 +1,7 @@
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:00**.
  
-Tsar: Tigran.
+Tsar:.
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
@@ -17,3 +17,5 @@ Tsar: Tigran.
 |23/03/2017|Tammo Rukat| ||
 |30/03/2017|xiaoyu lu| ||
 
+## Potential/future topics:
+* [Unbiased Markov chain Monte Carlo with couplings](https://arxiv.org/abs/1708.03625)  by Pierre E. Jacob, John O'Leary, Yves F. Atchadé. (Marco to present)
