@@ -22,3 +22,4 @@ Tsar:.
 * Chris on Men on Mars
 * Leon on logical fashion 
 * Uber michaelangelo?
+* DeepMind white paper on Neuroscience and AI
