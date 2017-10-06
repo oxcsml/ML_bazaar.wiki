@@ -11,7 +11,7 @@ Join our mailing list by sending a blank email to ocsmlrg+subscribe@googlegroups
 # Talks for Michaelmas Term 2017
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
-| 13 October 2017 | 3:30pm | small lecture theatre | [Catalina Vallejos](https://sites.google.com/site/catalinavallejosmeneses/) [UCL and ATI] | TBA |
+| 13 October 2017 | 3:30pm | small lecture theatre | [Catalina Vallejos](https://sites.google.com/site/catalinavallejosmeneses/) [UCL and ATI] | BASiCS: dealing with technical and biological noise in single-cell expression data |
 | 20 October 2017 | 3:30pm | small lecture theatre | [Yarin Gal](http://mlg.eng.cam.ac.uk/yarin/) [Oxford CS] | TBA |
 | 27 October 2017 | 3:30pm | small lecture theatre | [Pawan Kumar](http://mpawankumar.info/) [Oxford Engineering Science] | TBA |
 | 3 November 2017 | 3:30pm | small lecture theatre | [Sergio Bacallado](http://www.statslab.cam.ac.uk/~sb2116/) [Cambridge] | TBA |
