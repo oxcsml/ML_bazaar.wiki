@@ -1,5 +1,7 @@
 This meeting takes place in the **1st floor meeting room** once every two Friday at 10.30am.
 
+Add your email address to the [mailing list](https://web.maillist.ox.ac.uk/ox/review/probing-reading) !
+
 Tsars: Emile, Tom, Ben.
 
 ## MT 2017
