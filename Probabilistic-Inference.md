@@ -1,6 +1,6 @@
 This meeting takes place in the **1st floor meeting room** once every two Friday at 10.30am.
 
-Add your email address to the [mailing list](https://web.maillist.ox.ac.uk/ox/review/probinf-reading) !
+Add your email address to the [mailing list](mailto:probinf-reading-subscribe@maillist.ox.ac.uk) !
 
 Tsars: Emile, Tom, Ben.
 
