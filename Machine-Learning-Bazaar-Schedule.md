@@ -9,7 +9,7 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
 |1030-1200| [[Probabilistic Inference]] | | | |
 |1030-1200| [[Bayesian Nonparametrics]] book club | | Ghosal and van der Vaart  | |
-|1200-1300| [[Lunch talks]]| | | |
+|1200-1300| [[Lunch talks]]| | Organizational meeting| |
 |1300-1430| [[Kernel Methods]] | | | |
 |1530-1630| [[Seminar]]
 
