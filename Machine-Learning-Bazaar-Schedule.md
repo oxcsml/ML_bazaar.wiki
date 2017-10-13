@@ -22,8 +22,8 @@ Time | Group|            Presenter   | Topic                  | Materials |
 |1530-1630| [[Seminar]]
 
 There are a number of additional meetings as well:
-* Optimization for machine learning ([http://csml.stats.ox.ac.uk/people/rebeschini/](Patrick Rebeschini))
-* Reinforcement learning book by Csaba Szevespari ([http://csml.stats.ox.ac.uk/people/maddison/](Chris Maddison))
+* Optimization for machine learning ([Patrick Rebeschini](http://csml.stats.ox.ac.uk/people/rebeschini/))
+* Reinforcement learning book by Csaba Szevespari ([Chris Maddison](http://csml.stats.ox.ac.uk/people/maddison/))
 * Probabilistic and unsupervised learning Gatsby course (Adam Foster)
 
 Other machine learning meetings across Oxford:
