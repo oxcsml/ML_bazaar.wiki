@@ -8,7 +8,7 @@ Tsars: Emile, Tom, Ben.
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |13/10/2017|Emile|Piecewise Deterministic Markov Chain Monte Carlo |[Paper](https://arxiv.org/abs/1707.05296)|
-|27/10/2017|TBD| TBD | TBD |
+|27/10/2017|Tom| TBD | TBD |
 |10/11/2017|TBD| TBD | TBD |
 
 ## TT 2017
@@ -37,9 +37,6 @@ Tsars: Emile, Tom, Ben.
 
 ## Suggested papers:
 
-* Piecewise Deterministic Markov Processes:
-  * [Piecewise Deterministic Markov Processes for Scalable Monte Carlo on Restricted Domains](https://arxiv.org/abs/1701.04244)
-
 * Particles methods:
   * [Interacting Particle Markov Chain Monte Carlo](http://proceedings.mlr.press/v48/rainforth16.pdf)
   * [Particle Gibbs with Ancestor Sampling for Probabilistic Programs](http://www.robots.ox.ac.uk/~fwood/anglican/assets/pdf/vandemeent-aistats-2015.pdf)
@@ -56,3 +53,6 @@ Tsars: Emile, Tom, Ben.
 * NESTT: A Nonconvex Primal-Dual Splitting Method for Distributed and Stochastic Optimization [Paper](https://arxiv.org/abs/1605.07747)
 *  Generalization of ERM in Stochastic Convex Optimization: The Dimension Strikes Back [Paper](https://arxiv.org/abs/1608.04414)
 *  Scaling Factorial Hidden Markov Models: Stochastic Variational Inference without Messages [Paper](https://arxiv.org/abs/1608.03817)
+
+## Presented paper:
+* [Piecewise Deterministic Markov Chain Monte Carlo](https://arxiv.org/pdf/1707.05296.pdf)
