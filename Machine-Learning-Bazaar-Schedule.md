@@ -24,7 +24,7 @@ Time | Group|            Presenter   | Topic                  | Materials |
 ### Oct 27
 Time | Group|            Presenter   | Topic                  | Materials |
 |----------------|----------------|-------------|------------------------|-----------|
-|1030-1200| [[Probabilistic Inference]] reading group  | Tom |  |  |
+|1030-1200| [[Probabilistic Inference]] reading group  | Tom | Probabilistic Programming Languages |  |
 |1030-1200| [[Bayesian Nonparametrics]] book club | | Ghosal and van der Vaart  | |
 |1200-1300| [[Lunch talks]]| | | |
 |1300-1430| [[Kernel Methods]] reading group | | | |
