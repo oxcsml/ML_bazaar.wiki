@@ -37,9 +37,10 @@ Tsars: Emile, Tom, Ben.
 
 ## Suggested papers:
 
-* Particles methods:
-  * [Interacting Particle Markov Chain Monte Carlo](http://proceedings.mlr.press/v48/rainforth16.pdf)
-  * [Particle Gibbs with Ancestor Sampling for Probabilistic Programs](http://www.robots.ox.ac.uk/~fwood/anglican/assets/pdf/vandemeent-aistats-2015.pdf)
+* [Particle Value Functions](https://openreview.net/pdf?id=BJyBKyHKg)
+* [Filtering Variational Objectives](https://arxiv.org/pdf/1705.09279.pdf)
+* [Interacting Particle Markov Chain Monte Carlo](http://proceedings.mlr.press/v48/rainforth16.pdf)
+* [Particle Gibbs with Ancestor Sampling for Probabilistic Programs](http://www.robots.ox.ac.uk/~fwood/anglican/assets/pdf/vandemeent-aistats-2015.pdf)
 
 ## Old suggested papers:
 
@@ -54,5 +55,22 @@ Tsars: Emile, Tom, Ben.
 *  Generalization of ERM in Stochastic Convex Optimization: The Dimension Strikes Back [Paper](https://arxiv.org/abs/1608.04414)
 *  Scaling Factorial Hidden Markov Models: Stochastic Variational Inference without Messages [Paper](https://arxiv.org/abs/1608.03817)
 
-## Presented paper:
+## Presented papers:
 * [Piecewise Deterministic Markov Chain Monte Carlo](https://arxiv.org/pdf/1707.05296.pdf)
+
+## Reference papers:
+* Probabilistic programming:
+  * Introduction to probabilistic programming: [The Design and Implementation of Probabilistic Programming Languages](http://dippl.org)
+  * Anglican: [Design and Implementation of Probabilistic Programming Language Anglican](http://www.cs.ox.ac.uk/people/hongseok.yang/paper/ifl16.pdf)
+  * LMH: [Lightweight Implementations of Probabilistic Programming Languages Via Transformational Compilation](http://proceedings.mlr.press/v15/wingate11a/wingate11a.pdf)
+  * BNP within PPL: [Probabilistic Models of Cognition]( http://probmods.org/chapters/12-non-parametric-models.html)
+
+* Particles methods:
+  * [Particle Markov chain Monte Carlo methods](http://www.stats.ox.ac.uk/~doucet/andrieu_doucet_holenstein_PMCMC.pdf)
+  * [Particle Gibbs with Ancestor Sampling](http://jmlr.org/papers/volume15/lindsten14a/lindsten14a.pdf)
+  * [Interacting Particle Markov Chain Monte Carlo](http://proceedings.mlr.press/v48/rainforth16.pdf)
+
+* Mixed sampling & variational inference:
+  * [Deep Amortized Inference for Probabilistic Programs](https://arxiv.org/pdf/1610.05735.pdf) or [Inference Compilation and Universal Probabilistic Programming](http://www.robots.ox.ac.uk/~fwood/assets/pdf/le2016inference.pdf) or [Neural Adaptive Sequential Monte Carlo
+](https://arxiv.org/pdf/1506.03338.pdf)
+  * [Filtering Variational Objectives](https://arxiv.org/pdf/1705.09279.pdf) or [Auto-Encoding Sequential Monte Carlo](https://arxiv.org/pdf/1705.10306.pdf) or [Variational Sequential Monte Carlo](https://arxiv.org/pdf/1705.11140.pdf)
