@@ -1,8 +1,13 @@
 
 The informal topical meetings are in the **1st floor meeting room**.  
 
-Tsar: Hyunjik, Jovana, Leonard
+Organisers: Hyunjik, Jovana, Leonard
+## Michaelmas term 2017/18
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+|20/09/2017|Jovana|Model-Free Episodic Control|[arxiv](https://arxiv.org/abs/1606.04460)|
 
+## Michaelmas & Hilary term 2016/17
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |15/09/2016||Organisational Meeting|
