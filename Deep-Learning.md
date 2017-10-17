@@ -1,5 +1,5 @@
 
-The informal topical meetings are in the **1st floor meeting room**.  
+The meetings are held in the **1st floor meeting room (1.13)**. We'll meet on a bi-weekly basis on Fridays 1pm-2pm.
 
 Organisers: Hyunjik, Jovana, Leonard
 ## Michaelmas term 2017/18
