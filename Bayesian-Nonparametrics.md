@@ -14,7 +14,7 @@ Tsar: Marco
 | 29/09/2017 | Francois | E. Barndorff-Nielsen et al. Integer-valued Trawl Processes: A Class of Stationary Infinitely Divisible Processes. Scandinavian Journal of Statistics. | http://onlinelibrary.wiley.com/doi/10.1111/sjos.12056/epdf |
 | 13/10/2017 | Giuseppe  | Book: Ghosal, Van der Vaart. | Chapter 3, sections 3.5-3.7 |
 | 20/10/2017 | Xenia | Mikhail Yurochkin, XuanLong Nguyen| https://arxiv.org/pdf/1610.09034.pdf |
-| 27/10/2017 | Marco | Book: Ghosal, Van der Vaart. | |
+| 27/10/2017 | Marco | Book: Ghosal, Van der Vaart. | Chapter 4 |
 | 03/11/2017 | Konstantina |paper (to be chosen) | |
 | 10/11/2017 | Judith (to be confirmed) |Book: Ghosal, Van der Vaart. | |
 | 17/11/2017 | Ben | paper (to be chosen)| |
