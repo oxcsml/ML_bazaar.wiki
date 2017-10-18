@@ -7,19 +7,19 @@ Most meetings take place on **Fridays** at the Department of Statistics [St Gile
 Time | Meeting|            Topic                |
 |----------------|-----------------|-----------------------------|
 |**Week of**|**Oct 16-20**||
-|W 1-230| [[Reinforcement Learning]] book club ||
-|Th 1030-12| [[Optimization]] club ||
-|F 1030-12| [[Bayesian Nonparametrics]] reading group | | 
+|W 1-230| [[Reinforcement Learning]]  ||
+|Th 1030-12| [[Optimization]] ||
+|F 1030-12| [[Bayesian Nonparametrics]]  | | 
 |F 12-1| [[Lunch talks]]| |
-|F 1-230| [[Deep Learning]] reading group | |
+|F 1-230| [[Deep Learning]]  | |
 |F 330-430| [[Seminar]] | Yarin Gal|
 |**Week of**| **Oct 23-27** ||
-|W 1-230| [[Reinforcement Learning]] book club ||
-|Th 1030-12| [[Optimization]] club ||
-|F 1030-12| [[Probabilistic Inference]] reading group  | Tom on Probabilistic Programming Languages  |
-|F 1030-12| [[Bayesian Nonparametrics]] book club |Ghosal and van der Vaart  |
+|W 1-230| [[Reinforcement Learning]]  ||
+|Th 1030-12| [[Optimization]] ||
+|F 1030-12| [[Probabilistic Inference]]   | Tom on Probabilistic Programming Languages  |
+|F 1030-12| [[Bayesian Nonparametrics]]  |Ghosal and van der Vaart  |
 |F 12-1| [[Lunch talks]]| |
-|F 1-230| [[Kernel Methods]] reading group | |
+|F 1-230| [[Kernel Methods]]  | |
 |F 330-430| [[Seminar]]||
 
 There are a number of additional meetings as well:
