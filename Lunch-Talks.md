@@ -33,7 +33,15 @@ Tsar: Yee Whye
 | 8/6/2018 | Hyunjik | | |
 | 15/6/2018 | Marco | | |
 
-
+### Guidance notes:
+* should be <= 20 min
+* not technical
+* of broad interest
+* can be funny/off tangent/not about research
+* can be on topics outside of machine learning (science, technology, politics)
+* can use the screen, or just the whiteboard, or neither
+* If you find you cannot give a talk at your allocated date, try switching with others
+* If you would like to discuss with somebody, or give a dry run, please contact me or Dino a few days/week in advance and we can meet to discuss.
 
 ## Potential/future topics:
 * [Unbiased Markov chain Monte Carlo with couplings](https://arxiv.org/abs/1708.03625)  by Pierre E. Jacob, John O'Leary, Yves F. Atchadé. (Marco to present)
