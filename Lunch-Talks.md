@@ -7,8 +7,8 @@ Tsar: Yee Whye
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 || **Michaelmas** || |
-| 27/10/2017 | Anthony | | |
-| 3/11/2017 | Yee Whye | | |
+| 27/10/2017 | Yee Whye | | |
+| 3/11/2017 | Anthony | | |
 | 10/11/2017 | Jovana | | |
 | 17/11/2017 | Leonard | | |
 | 24/11/2017 | Leon | | |
