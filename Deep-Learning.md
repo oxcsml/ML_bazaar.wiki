@@ -5,7 +5,7 @@ Organisers: Hyunjik, Jovana, Leonard
 ## Michaelmas term 2017/18
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-|20/09/2017|Jovana|Model-Free Episodic Control|[arxiv](https://arxiv.org/abs/1606.04460)|
+|20/09/2017|Jovana|Memory for RL: Model-Free Episodic Control, Neural Episodic Control|[MFEC](https://arxiv.org/abs/1606.04460),[NEC](https://arxiv.org/abs/1703.01988)|
 
 ## Michaelmas & Hilary term 2016/17
 | Date           | Presenter   | Topic                  | Materials |
