@@ -1,6 +1,6 @@
 ## Computational Statistics and Machine Learning Group
 
-Join our mailing list by sending a blank email to ocsmlrg+subscribe@googlegroups.com.
+Join our mailing list by sending a blank email to oxcsml-public+subscribe@googlegroups.com.
 
 * Time: Fridays at 3:30 p.m.
 * Venue: Small Lecture Theatre, 24 St Giles
