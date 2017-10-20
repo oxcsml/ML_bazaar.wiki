@@ -1,8 +1,44 @@
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:00**.
  
-Tsar:.
+Tsar: Yee Whye
 
+
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+| 27/10/2017 | Anthony | | |
+| 3/11/2017 | Yee Whye | | |
+| 10/11/2017 | Jovana | | |
+| 17/11/2017 | Leonard | | |
+| 24/11/2017 | Dino | | |
+| 1/12/2017 | Konstantina | | |
+| 19/1/2018 | Giuseppe | | |
+| 26/1/2018 | Qinyi | | |
+| 2/2/2018 | AdamK | | |
+| 9/2/2018 | Dominic | | |
+| 16/2/2018 | Chris | | |
+| 23/2/2018 | Xenia | | |
+| 2/3/2018 | Fadhel | | |
+| 9/3/2018 | Emile | | |
+| 27/4/2018 | Stefan | | |
+| 4/5/2018 | Leon | | |
+| 11/5/2018 | Tom | | |
+| 18/5/2018 | Ben | | |
+| 25/5/2018 | AdamF | | |
+| 1/6/2018 | Frauke | | |
+| 8/6/2018 | Hyunjik | | |
+| 15/6/2018 | Marco | | |
+
+
+
+## Potential/future topics:
+* [Unbiased Markov chain Monte Carlo with couplings](https://arxiv.org/abs/1708.03625)  by Pierre E. Jacob, John O'Leary, Yves F. Atchadé. (Marco to present)
+* Chris on Men on Mars
+* Leon on logical fashion 
+* Uber michaelangelo?
+* DeepMind white paper on Neuroscience and AI
+
+## Past presentations:
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |19/01/2017|Chris J. Maddison| The Generalized Reparameterization Gradient |[Paper](https://arxiv.org/abs/1610.02287)|
@@ -16,10 +52,3 @@ Tsar:.
 |16/03/2017|| ||
 |23/03/2017|Tammo Rukat| ||
 |30/03/2017|xiaoyu lu| ||
-
-## Potential/future topics:
-* [Unbiased Markov chain Monte Carlo with couplings](https://arxiv.org/abs/1708.03625)  by Pierre E. Jacob, John O'Leary, Yves F. Atchadé. (Marco to present)
-* Chris on Men on Mars
-* Leon on logical fashion 
-* Uber michaelangelo?
-* DeepMind white paper on Neuroscience and AI
