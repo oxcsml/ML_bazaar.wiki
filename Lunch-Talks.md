@@ -6,12 +6,15 @@ Tsar: Yee Whye
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
+|| **Michaelmas** || |
 | 27/10/2017 | Anthony | | |
 | 3/11/2017 | Yee Whye | | |
 | 10/11/2017 | Jovana | | |
 | 17/11/2017 | Leonard | | |
 | 24/11/2017 | Dino | | |
 | 1/12/2017 | Konstantina | | |
+| 4-9/12/2017 | **NIPS** |||
+|| **Hilary** |||
 | 19/1/2018 | Giuseppe | | |
 | 26/1/2018 | Qinyi | | |
 | 2/2/2018 | AdamK | | |
@@ -20,6 +23,7 @@ Tsar: Yee Whye
 | 23/2/2018 | Xenia | | |
 | 2/3/2018 | Fadhel | | |
 | 9/3/2018 | Emile | | |
+|| **Trinity** || |
 | 27/4/2018 | Stefan | | |
 | 4/5/2018 | Leon | | |
 | 11/5/2018 | Tom | | |
