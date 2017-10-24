@@ -13,7 +13,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 13 October 2017 | 3:30pm | small lecture theatre | [Catalina Vallejos](https://sites.google.com/site/catalinavallejosmeneses/) [UCL and ATI] | BASiCS: dealing with technical and biological noise in single-cell expression data |
 | 20 October 2017 | 3:30pm | small lecture theatre | [Yarin Gal](http://mlg.eng.cam.ac.uk/yarin/) [Oxford CS] | Bayesian deep learning |
-| 27 October 2017 | 3:30pm | small lecture theatre | [Pawan Kumar](http://mpawankumar.info/) [Oxford Engineering Science] | TBA |
+| 27 October 2017 | 3:30pm | small lecture theatre | [Pawan Kumar](http://mpawankumar.info/) [Oxford Engineering Science] | Relaxations and Rounding for the Labelling Problem |
 | 3 November 2017 | 3:30pm | small lecture theatre | [Sergio Bacallado](http://www.statslab.cam.ac.uk/~sb2116/) [Cambridge] | TBA |
 | 10 November 2017 | 3:30pm | small lecture theatre | [Peter Orbanz](http://stat.columbia.edu/~porbanz/index.html) [Columbia Univ., NYC] | TBA |
 | 17 November 2017 | 3:30pm | small lecture theatre | [Silvia Chiappa](http://silviac.yolasite.com/) [DeepMind] | TBA |
