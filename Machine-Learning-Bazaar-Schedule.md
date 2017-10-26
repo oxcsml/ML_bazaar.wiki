@@ -17,11 +17,11 @@ Time | Meeting|            Topic                |
 |**Week of**| **Oct 23-27** ||
 |W 1-230| [[Reinforcement Learning]]  ||
 |Th 1030-12| [[Optimization]] ||
+|Th 3:30-4:30| [[Gatsby study group]] ||
 |F 1030-12| [[Probabilistic Inference]]   | Tom on Probabilistic Programming Languages  |
 |F 1030-12| [[Bayesian Nonparametrics]]  |Ghosal and van der Vaart  |
 |F 12-1| [[Lunch talks]]| |
 |F 1-230| [[Kernel Methods]]  | |
-|F 2-3| [[Gatsby study group]] ||
 |F 330-430| [[Seminar]]||
 
 There are a number of additional meetings as well:
