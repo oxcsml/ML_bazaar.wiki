@@ -15,6 +15,6 @@ Tsar: Marco
 | 13/10/2017 | Giuseppe  | Book: Ghosal, Van der Vaart. | Chapter 3, sections 3.5-3.7 |
 | 20/10/2017 | Xenia | Yurochkin, Nguyen| https://arxiv.org/pdf/1610.09034.pdf |
 | 27/10/2017 | Marco | Book: Ghosal, Van der Vaart. | Chapter 4 |
-| 03/11/2017 | Konstantina |paper (to be chosen) | |
+| 03/11/2017 | Konstantina | Xu, Xu, Saria | https://arxiv.org/pdf/1608.05182.pdf |
 | 10/11/2017 | Judith (to be confirmed) |Book: Ghosal, Van der Vaart. | |
 | 17/11/2017 | Ben | paper (to be chosen)| |
