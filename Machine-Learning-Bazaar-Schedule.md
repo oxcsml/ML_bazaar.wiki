@@ -23,6 +23,16 @@ Time | Meeting|            Topic                |
 |F 12-1| [[Lunch talks]]| |
 |F 1-230| [[Kernel Methods]]  | |
 |F 330-430| [[Seminar]]||
+|**Week of**| **Oct 30-Nov 3** ||
+|W 1-230| [[Reinforcement Learning]]  ||
+|Th 1030-12| [[Optimization]] ||
+|Th 230-330| [[Kernel Methods]]  | |
+|Th 330-430| [[Gatsby study group]] ||
+|F 1030-12| [[Probabilistic Inference]]   |   |
+|F 1030-12| [[Bayesian Nonparametrics]]  |Ghosal and van der Vaart  |
+|F 12-1| [[Lunch talks]]| |
+|F 1-230| [[Deep Learning]]  |[Numerics of GANs](https://arxiv.org/abs/1705.10461) |
+|F 330-430| [[Seminar]]||
 
 There are a number of additional meetings as well:
 * Optimization for machine learning ([Patrick Rebeschini](http://csml.stats.ox.ac.uk/people/rebeschini/))
