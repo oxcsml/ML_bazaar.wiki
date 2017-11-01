@@ -5,7 +5,7 @@ Organisers: Hyunjik, Jovana, Leonard
 ## Michaelmas term 2017/18
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-|3/11/2017|Hyunjik|Numerics of GANs (NIPS 2017)|[arxiv](https://arxiv.org/abs/1705.10461)|
+|3/11/2017|Hyunjik|Numerics of GANs|[arxiv](https://arxiv.org/abs/1705.10461)|
 |20/10/2017|Jovana|Memory for RL: Model-Free Episodic Control, Neural Episodic Control|[MFEC](https://arxiv.org/abs/1606.04460),[NEC](https://arxiv.org/abs/1703.01988)|
 
 ## Michaelmas & Hilary term 2016/17
