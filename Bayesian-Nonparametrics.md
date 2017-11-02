@@ -4,7 +4,7 @@ The meetings on the book will overlap with the topical meetings on deep learning
 
 
 * **When?** Every Fridays **10.30am-noon** 
-* **Where?** Department of Statistics, first floor meeting room
+* **Where?** Department of Statistics, third floor meeting room
 
 
 ## Schedule
