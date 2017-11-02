@@ -1,11 +1,13 @@
 
-In the BNP meetings, we will alternate one week reading the new book on BNP by Ghosal and Van der Vaart 2017 and the week after reading a paper among the references you can find in the internal wiki. 
-
+In the BNP meetings, we will alternate one week reading the new book on BNP by Ghosal and Van der Vaart 2017 and the week after reading a paper among the references below. 
 The meetings on the book will overlap with the topical meetings on deep learning, while for those on papers there won't be any overlapping with other reading groups.
 
-Tsar: Marco
 
-[Internal wiki](https://github.com/BigBayes/oxsml/wiki/BNP-Meetings)
+* **When?** Every Fridays **10.30am-noon** 
+* **Where?** Department of Statistics, first floor meeting room
+
+
+## Schedule
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
@@ -13,8 +15,105 @@ Tsar: Marco
 | 22/09/2017| Fadhel | Book: Ghosal, Van der Vaart. | Chapter 3, sections 3.1-3.4 |
 | 29/09/2017 | Francois | E. Barndorff-Nielsen et al. Integer-valued Trawl Processes: A Class of Stationary Infinitely Divisible Processes. Scandinavian Journal of Statistics. | http://onlinelibrary.wiley.com/doi/10.1111/sjos.12056/epdf |
 | 13/10/2017 | Giuseppe  | Book: Ghosal, Van der Vaart. | Chapter 3, sections 3.5-3.7 |
-| 20/10/2017 | Xenia | Yurochkin, Nguyen| https://arxiv.org/pdf/1610.09034.pdf |
-| 27/10/2017 | Marco | Book: Ghosal, Van der Vaart. | Chapter 4 |
-| 03/11/2017 | Konstantina | Xu, Xu, Saria | https://arxiv.org/pdf/1608.05182.pdf |
+| 20/10/2017 | Xenia |  Yurochkin, Nguyen | https://arxiv.org/pdf/1610.09034.pdf |
+| 27/10/2017 | Marco | Book: Ghosal, Van der Vaart. | Chapter 4, up to 4.3.3 included |
+| 03/11/2017 | Konstantina | Xu, Xu and Saria | https://arxiv.org/pdf/1608.05182.pdf |
 | 10/11/2017 | Judith (to be confirmed) |Book: Ghosal, Van der Vaart. | |
 | 17/11/2017 | Ben | paper (to be chosen)| |
+
+## Topic
+
+* Ghosal, Van der Vaart. Fundamentals of Nonparametric Bayesian Inference.
+* M. Zhou, S. Favaro, S. G. Walker, "Frequency of frequencies distributions and size dependent exchangeable random partitions," to appear in Journal of the American Statistical Association (Theory and Methods). 
+* Chen et al. Posterior Contraction Rates of Phylogenetic Indian Buffet Processes. Bayesian Analysis.
+* Castillo, Orbanz. Uniform estimation of a class of random graph functionals. Arxiv.
+*  James et al. Scaled subordinators and generalizations of the Indian buffet process. Arxiv.
+* James, Orbanz. Independence by Random Scaling. Arxiv.
+* Taiji Suzuki. Fast learning rate of deep learning via a kernel perspective.
+* Johannes Schmidt-Hieber. Nonparametric regression using deep neural networks with ReLU activation function
+ * Borgs et al. Sampling perspectives on sparse exchangeable graphs, https://arxiv.org/abs/1708.03237
+ * Borgs et al. Sparse exchangeable graphs and their limits via graphon processes,  https://arxiv.org/abs/1601.07134
+ * "Sampling and Estimation for (Sparse) Exchangeable Graphs" by Victor Veitch and Daniel M. Roy  https://arxiv.org/abs/1611.00843v1
+* Survival Analysis, Neutral to the Right (Doksum 1974?)
+* Hierachical Normalized Random Measures by Camerlenghi, Pruenster, Lijoi, Orbanz
+* book on regular variation by Resnick
+* Determinantal Point Processes and Monte Carlo Integration by Remi
+* Gaussian approximation of multivariate Levy processes by Cohen & Rosinsky
+* Dependent Random Measures
+ * Compound random measures and their use in Bayesian non-parametrics  
+ Jim E. Griffin and Fabrizio Leisen  
+ http://onlinelibrary.wiley.com/doi/10.1111/rssb.12176/pdf
+ * Modelling and computation using NCoRM mixtures for density regression  
+ Jim Griffin, Fabrizio Leisen  
+https://arxiv.org/abs/1608.00874
+ * Dependent Normalized Random Measures  
+Changyou Chen, Vinayak Rao, Wray Buntine, Yee Whye Teh  
+http://www.jmlr.org/proceedings/papers/v28/chen13i.pdf
+ * A unifying representation for a class of dependent random measures  
+Nicholas J. Foti, Joseph D. Futoma, Daniel N. Rockmore, Sinead Williamson  
+http://arxiv.org/abs/1211.4753
+* Harry Crane on Ewens' Sampling Formula
+* Asmussen & Rosinsky, Cohen & Rosinsky on Gaussian tail approximations of Levy processes
+* Tree processes (DDT, PYDT, coalescent, Gibbs fragmentation, continuum random trees?)
+* Neil Sheppard on Levy processes
+* GP inducing points
+
+
+
+
+## Past
+
+| Date           | Presenter   | Topic                           | Materials |
+|----------------|-------------|---------------------------------|-----------|
+|14/10/14| Maria | T. Broderick, at al 2013. Cluster and Feature Modeling from Combinatorial Stochastic Processes. Statistical Sciences, 2013 ||
+|21/10/14| (Visitor) Marc Diesenroth |||
+|28/10/14| Yee Whye | Broderick et al. Sections 3-6||
+|04/11/14| (Visitor) Yutian Chen |||
+|11/11/14| François | J. Griffin and F. Leisen. Compound random measures and their use in Bayesian nonparametrics. Arxiv preprint, 2014 | http://arxiv.org/abs/1410.0611  | 
+|18/11/14| François and Maria| Griffin and Leisen. ||
+|25/11/14|Thibaut | Beck and Teboulle. Mirror descent and nonlinear projected subgradient methods for convex optimization. | http://www.cs.berkeley.edu/~jduchi/papers/BeckTe03.pdf Sections 1-3|
+|02/11/14| Fabian| Beck and Teboulle Sections 4-6||
+|20/01/2015| Balaji| Stochastic Backpropagation and Approximate Inference in Deep Generative Models. Rezende et al | http://machinelearning.wustl.edu/mlpapers/paper_files/icml2014c2_rezende14.pdf| 
+|27/01/2015| Tamara| Y. Yu and X.L. Meng. To center of not to center: that is not the question-an ancillarity-sufficiency interweaving strategy for boosting MCMC efficiency. JCGS, 2011 | http://dx.doi.org/10.1198/jcgs.2011.203main |
+|03/02/2015| Maria | Y. Yu and X.L. Meng. To center of not to center: that is not the question-an ancillarity-sufficiency interweaving strategy for boosting MCMC efficiency. JCGS, 2011 | http://dx.doi.org/10.1198/jcgs.2011.203main|
+|10/02/2015| Frauke, Tamara| P. Muller, F. Quintana and G. Rosner. A product partition model with regression on covariates | http://amstat.tandfonline.com/doi/pdf/10.1198/jcgs.2011.09066| 
+|17/02/2015| Thibaut, Balaji| A. Gelman, A. Vehtari, C. Robert, N. Chopin, J.P. Cunningham. Expectation propagation as a way of life | http://arxiv.org/pdf/1412.4869v1|
+|24/02/2015|Thibaut, Balaji| A. Gelman, A. Vehtari, C. Robert, N. Chopin, J.P. Cunningham. Expectation propagation as a way of life | http://arxiv.org/pdf/1412.4869v1|
+|14/04/2015|  Maria, Thibaut | Green, Latuszynski, Pereyra, Robert, 2015 — Bayesian computation: a perspective on the current state, and sampling backwards and forwards | http://arxiv.org/pdf/1502.01148v2 |
+|28/04/2015| Maria, Thibaut | Green, Latuszynski, Pereyra, Robert, 2015 — Bayesian computation: a perspective on the current state, and sampling backwards and forwards|http://arxiv.org/pdf/1502.01148v2 | 
+|05/05/2015| Levi, Konstantina| Introduction to Bayesian nonparametrics |http://www.stats.ox.ac.uk/~teh/outbox/jordan-teh.pdf | 
+|12/05/2015|Frauke, Tamara| Introduction to Bayesian nonparametrics |http://www.stats.ox.ac.uk/~teh/outbox/jordan-teh.pdf| 
+|26/05/2015|Yee_Whye, Maria| Introduction to Bayesian nonparametrics | http://www.stats.ox.ac.uk/~teh/outbox/jordan-teh.pdf | 
+|02/06/2015| Konstantina, François | Broderick et al. Beta processes, stick-breaking, and power laws. Bayesian Analysis, 2012. | http://ba.stat.cmu.edu/journal/2012/vol07/issue02/broderick.pdf |
+|09/06/2015|Konstantina, François|  Gnedin & Pitman. Notes on the occupancy problem with infinitely many boxes: general asymptotics and power laws. Proba. surveys. | http://projecteuclid.org/euclid.ps/1180728778|
+|20/10/2015 |Tamara| Research talk: Gaussian Processes on survival analysis | |
+|27/10/2015 | Valerio |Research talk ||
+|03/11/2015 |Seth Flaxman| Research talk ||
+|10/11/2015| R. Xu | external speaker || 
+|17/11/2015 |Konstantina Palla| Research talk ||
+|24/11/2015 | Dario Spano| external speaker ||
+|15/09/2016||Organisational Meeting||
+|22/09/2016| François | "Edge exchangeable models for network data" by Harry Crane and Walter Dempsey | [Paper](https://arxiv.org/abs/1603.04571)|
+|29/09/2016| | No Meeting (Stats Away Day) | |
+|06/10/2016| Everyone | Bring A Question Session | |
+|13/10/2016| Tamara & Giuseppe | Asymptotics & Posterior Consistency | [Notes](http://www.math.leidenuniv.nl/~avdvaart/BNP/BNP.pdf) |
+|20/10/2016| Everyone | Bring A Question Session | |
+|27/10/2016| Frauke & Marco  | Stochastic Geometry| p. 73-77 in "Poisson Processes" by Kingman; p. 471-475 in "An Introduction to the Theory of Point Processes (Vol II)" by Daley and Vere-Jones|
+|03/11/2016| Everyone| Bring A Question Session| |
+|10/11/2016|  Konstantina & Xenia | "Exchangeable Trait Allocations" | [Paper](https://arxiv.org/pdf/1609.09147v1.pdf)|
+|17/11/2016|  Everyone | Bring A Question Session| |
+|24/11/2016| Marco | "The Class of Random Graphs Arising from Exchangeable Random Measures" by Victor Veitch and Daniel M. Roy |[Paper](https://arxiv.org/abs/1512.03099)|
+|01/12/2016| Everyone | Bring A Question Session| |
+|08/12/2016| | NIPS | |
+|19/01/2017 | Everyone | NIPS Review | [Papers](https://papers.nips.cc/book/advances-in-neural-information-processing-systems-29-2016) |
+|26/01/2017| Giuseppe |ch. 8 (Tests and metric entropy) and 9 (Rate of contraction)|[Lecture Notes](http://www.math.leidenuniv.nl/%7Eavdvaart/BNP/BNP.pdf)|
+|02/02/2017|Everyone | Bring A Question Session | |
+|09/02/2017| Xenia | Finite-Dimensional BFRY Priors and Variational Bayesian Inference for Power Law Models| [Paper](http://papers.nips.cc/paper/6348-finite-dimensional-bfry-priors-and-variational-bayesian-inference-for-power-law-models.pdf)|
+|16/02/2017| Everyone | Open Session | |
+|23/02/2017| Frauke | Poisson-Gamma dynamical systems | [Paper](https://papers.nips.cc/paper/6083-poisson-gamma-dynamical-systems.pdf)|
+|02/03/2017| Everyone | Open Session | |
+|09/03/2017| Everyone | On the Consistency of Bayes Estimates | [Paper](http://statweb.stanford.edu/~cgates/PERSI/papers/freedman86.pdf)|
+|16/03/2017| Fadhel | Bayesian Poisson Calculus for Latent Feature Modeling via Generalized Indian Buffet Process Priors| [Paper](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=0ahUKEwihgfGOx8vSAhWlJMAKHdEwBNQQFggoMAE&url=http%3A%2F%2Fwww.e-publications.org%2Fims%2Fsubmission%2FAOS%2Fuser%2FsubmissionFile%2F22371%3Fconfirm%3D63e40b39&usg=AFQjCNFIuLNqEAkQmhvG2A3yeALJ-c0cSA&sig2=j8CyXaiFrt7WW-qHVyIu9A)|
+|23/03/2017| François |Bayesian inference on random simple graphs with power law degree distributions; Generating simple random graphs with prescribed degree distribution| [Lee et al.](https://arxiv.org/pdf/1702.08239.pdf);  [Britton et al.](https://arxiv.org/pdf/1509.06985.pdf) |
+
+
