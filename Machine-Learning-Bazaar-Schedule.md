@@ -6,14 +6,6 @@ Most meetings take place on **Fridays** at the Department of Statistics [St Gile
   
 Time | Meeting|            Topic                |
 |----------------|-----------------|-----------------------------|
-|**Week of**|**Oct 16-20**||
-|W 1-230| [[Reinforcement Learning]]  ||
-|Th 1030-12| [[Optimization]] ||
-|F 1030-12| [[Bayesian Nonparametrics]]  | | 
-|F 12-1| [[Lunch talks]]| |
-|F 1-230| [[Deep Learning]]  | [Model-Free Episodic Control](https://arxiv.org/abs/1606.04460), [Neural Episodic Control](https://arxiv.org/abs/1703.01988)|
-|F 2-3| [[Gatsby study group]] ||
-|F 330-430| [[Seminar]] | Yarin Gal|
 |**Week of**| **Oct 23-27** ||
 |W 1-230| [[Reinforcement Learning]]  ||
 |Th 1030-12| [[Optimization]] ||
