@@ -16,7 +16,7 @@ Tsar: Yee Whye
 | 4-9/12/2017 | **NIPS** |||
 || **Hilary** |||
 | 19/1/2018 | Giuseppe | | |
-| 26/1/2018 | Qinyi | | |
+| 26/1/2018 | Marco| | |
 | 2/2/2018 | AdamK | | |
 | 9/2/2018 | Dominic | | |
 | 16/2/2018 | Chris | | |
@@ -31,7 +31,7 @@ Tsar: Yee Whye
 | 25/5/2018 | AdamF | | |
 | 1/6/2018 | Frauke | | |
 | 8/6/2018 | Hyunjik | | |
-| 15/6/2018 | Marco | | |
+| 15/6/2018 |  Qinyi  | | |
 
 ### Guidance notes:
 * should be <= 20 min
