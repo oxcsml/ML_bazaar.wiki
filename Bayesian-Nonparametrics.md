@@ -18,8 +18,9 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 20/10/2017 | Xenia |  Yurochkin, Nguyen | https://arxiv.org/pdf/1610.09034.pdf |
 | 27/10/2017 | Marco | Book: Ghosal, Van der Vaart. | Chapter 4, up to 4.3.3 included |
 | 03/11/2017 | Konstantina | Xu, Xu and Saria | https://arxiv.org/pdf/1608.05182.pdf |
-| 10/11/2017 | Judith (to be confirmed) |Book: Ghosal, Van der Vaart. | |
 | 17/11/2017 | Ben | paper (to be chosen)| |
+| 24/11/2017 | Judith (to be confirmed) |Book: Ghosal, Van der Vaart. | |
+
 
 ## Topic
 
