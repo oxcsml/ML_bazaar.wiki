@@ -6,4 +6,6 @@ Tsarina: Qinyi
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-|27/10/2017| Leon |(Almost) No Label No Cry (NIPS 2014) |[paper](https://papers.nips.cc/paper/5453-almost-no-label-no-cry.pdf)|
+|02/11/2017| Leon |(Almost) No Label No Cry (NIPS 2014) |[paper](https://papers.nips.cc/paper/5453-almost-no-label-no-cry.pdf)|
+|09/11/2017||||
+|16/11/2017|Qinyi|Kernel Feature Selection via Conditional Covariance Minimization ???||
