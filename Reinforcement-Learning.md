@@ -2,7 +2,7 @@ We are reading Csaba Szepesvári's reinforcement learning book, [Algorithms for 
 
 We meet every Wednesday at 1:00 PM.
 
-Tsar: [Chris M.](mailto:cmaddis@stats.ox.ac.uk)
+Tsar: Chris M.
 
 ## MT 2017
 | Date           | Presenter   | Section                  | Location |
