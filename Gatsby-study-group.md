@@ -6,5 +6,6 @@ Useful links:
  - course material http://www.gatsby.ucl.ac.uk/teaching/courses/ml1/
  - our study group on Google https://groups.google.com/forum/#!forum/prob-learn
  - our Dropbox https://www.dropbox.com/home/Prob%20Unsup%20ML
+ - our notes https://hackmd.io/GYTgJiCmDGYBwFoDMIBGA2BAWdcCsCcSWAhgutAAxiRwlzwBMjQA
 
 Organiser: Adam F
