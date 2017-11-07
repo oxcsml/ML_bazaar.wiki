@@ -9,3 +9,15 @@ Useful links:
  - our notes https://hackmd.io/GYTgJiCmDGYBwFoDMIBGA2BAWdcCsCcSWAhgutAAxiRwlzwBMjQA
 
 Organiser: Adam F
+
+## MT 2017
+| Date           | Prep                  | Location |
+|----------------|------------------------|-----------|
+|20/10/2017 2-3pm | Introductory lecture, maths quiz | Meeting Room 3 |
+|26/10/2017| Latent Variables lecture, Assignment 1 Qs 3, 4, 6, 7 | Meeting Room 1 |
+|02/11/2017| EM lecture, Assignment 2 Q 1 | Meeting Room 3 |
+|09/11/2017| Latent chains lecture, Assignment 2 Qs 4, 2, 3 | Meeting Room 1 |
+|16/11/2017 1-2pm|  | Meeting Room 3 |
+|23/11/2017|  |  |
+|30/11/2017|  |  |
+|7/12/2017|  |  |
