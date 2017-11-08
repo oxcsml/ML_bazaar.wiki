@@ -7,8 +7,8 @@ Tsar: Yee Whye
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 || **Michaelmas** || |
-| 27/10/2017 | Yee Whye | | |
-| 3/11/2017 | Anthony | | |
+| 27/10/2017 | Yee Whye | A brief history of NIPS parties | |
+| 3/11/2017 | Anthony | When do TV shows go bad? | |
 | 10/11/2017 | Jovana | | |
 | 17/11/2017 | Leonard | | |
 | 24/11/2017 | Leon | | |
