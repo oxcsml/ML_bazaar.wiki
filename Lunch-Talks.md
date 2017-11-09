@@ -47,8 +47,9 @@ Tsar: Yee Whye
 * [Unbiased Markov chain Monte Carlo with couplings](https://arxiv.org/abs/1708.03625)  by Pierre E. Jacob, John O'Leary, Yves F. Atchadé. (Marco to present)
 * Chris on Men on Mars
 * Leon on logical fashion 
-* Uber michaelangelo?
+* Uber michaelangelo? pyro?
 * DeepMind white paper on Neuroscience and AI
+* Visualising neural networks distill.pub article by Chris Olah.
 
 ## Past presentations:
 | Date           | Presenter   | Topic                  | Materials |
