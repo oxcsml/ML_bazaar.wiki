@@ -38,7 +38,6 @@ Tsars: Emile, Tom, Ben.
 
 ## Suggested papers:
 
-* [Particle Value Functions](https://openreview.net/pdf?id=BJyBKyHKg)
 * [Filtering Variational Objectives](https://arxiv.org/pdf/1705.09279.pdf)
 * [Interacting Particle Markov Chain Monte Carlo](http://proceedings.mlr.press/v48/rainforth16.pdf)
 * [Particle Gibbs with Ancestor Sampling for Probabilistic Programs](http://www.robots.ox.ac.uk/~fwood/anglican/assets/pdf/vandemeent-aistats-2015.pdf)
