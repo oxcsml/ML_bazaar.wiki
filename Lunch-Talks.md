@@ -9,7 +9,7 @@ Tsar: Yee Whye
 || **Michaelmas** || |
 | 27/10/2017 | Yee Whye | A brief history of NIPS parties | |
 | 3/11/2017 | Anthony | When do TV shows go bad? | |
-| 10/11/2017 | Sebastian | Georges Seurat | |
+| 10/11/2017 | Sebastian (replace Jovana) | Georges Seurat | |
 | 17/11/2017 | Leonard | | |
 | 24/11/2017 | Leon | | |
 | 1/12/2017 | Konstantina | | |
