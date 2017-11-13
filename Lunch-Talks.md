@@ -50,6 +50,7 @@ Tsar: Yee Whye
 * Uber michaelangelo? pyro?
 * DeepMind white paper on Neuroscience and AI
 * Visualising neural networks distill.pub article by Chris Olah.
+* Neil Lawrence on Living Together: Mind and Machine Intelligence.
 
 ## Past presentations:
 | Date           | Presenter   | Topic                  | Materials |
