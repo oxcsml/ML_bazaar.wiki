@@ -20,7 +20,7 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 03/11/2017 | Konstantina | Xu, Xu and Saria | https://arxiv.org/pdf/1608.05182.pdf |
 | 17/11/2017 | Ben |  Bloem-Reddy and Orbanz | https://arxiv.org/pdf/1710.02159.pdf |
 | 24/11/2017 | Judith (to be confirmed) |Book: Ghosal, Van der Vaart. | |
-
+| 01/12/2017 | Chris |  Carmona, Nieto-Barajas, Canale  |   |
 
 ## Topic
 
