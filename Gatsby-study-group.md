@@ -18,6 +18,6 @@ Organiser: Adam F
 |02/11/2017| EM lecture, Assignment 2 Q 1 | Meeting Room 3 |
 |09/11/2017| Latent chains lecture, Assignment 2 Qs 4, 2, 3 | Meeting Room 1 |
 |16/11/2017 1-2pm| Finish last week's work; questions for Yee Whye | Meeting Room 3 |
-|23/11/2017|  |  |
+|23/11/2017| Graphical models lecture, Assignment 3 Q 2 | Meeting Room 3 |
 |30/11/2017|  |  |
 |7/12/2017|  |  |
