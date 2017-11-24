@@ -16,15 +16,15 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 29/09/2017 | Francois | E. Barndorff-Nielsen et al. Integer-valued Trawl Processes: A Class of Stationary Infinitely Divisible Processes. Scandinavian Journal of Statistics. | http://onlinelibrary.wiley.com/doi/10.1111/sjos.12056/epdf |
 | 13/10/2017 | Giuseppe  | Book: Ghosal, Van der Vaart. | Chapter 3, sections 3.5-3.7 |
 | 20/10/2017 | Xenia |  Yurochkin, Nguyen | https://arxiv.org/pdf/1610.09034.pdf |
-| 27/10/2017 | Marco | Book: Ghosal, Van der Vaart. | Chapter 4, up to 4.3.3 included |
+| 27/10/2017 | Marco | Book: Ghosal, Van der Vaart. | Chapter 4, Sections 4.1-4.2 |
 | 03/11/2017 | Konstantina | Xu, Xu and Saria | https://arxiv.org/pdf/1608.05182.pdf |
 | 17/11/2017 | Ben |  Bloem-Reddy and Orbanz | https://arxiv.org/pdf/1710.02159.pdf |
-| 24/11/2017 | Francois  |Book: Ghosal, Van der Vaart. | Chapter 4, from 4.3.4 to the end |
+| 24/11/2017 | Marco  |Book: Ghosal, Van der Vaart. | Chapter 4, Sections 4.3.1-4.3.3 |
 | 01/12/2017 | Chris |  Carmona, Nieto-Barajas, Canale  |   |
-| 08/12/2017 | Fadhel |  Book: Ghosal, Van der Vaart.   | Chapter 5  |
-| 15/12/2017 | Giuseppe (to be confirmed) |  paper   |  |
-| 12/01/2017 | Xenia (to be confirmed) |  book   |  |
-| 19/01/2017 | Marco (to be confirmed) |  paper   |  |
+| 08/12/2017 | Francois |  Book: Ghosal, Van der Vaart.   | Chapter 4  |
+| 15/12/2017 | Fadhel |  book   |  |
+| 12/01/2017 | Giuseppe |  paper  |  |
+| 19/01/2017 | Xenia |  book   |  |
 
 ## Topic
 
