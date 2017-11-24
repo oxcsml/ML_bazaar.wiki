@@ -11,7 +11,7 @@ Tsars: Emile, Tom, Ben.
 |27/10/2017|Tom| Probabilistic Programming Languages | [Chapters 4 & 7](https://github.com/twgr/thesis/blob/master/main.pdf) |
 |10/11/2017|Yuan| Design and Implementation of Probabilistic Programming Language Anglican | [Paper](http://www.cs.ox.ac.uk/people/hongseok.yang/paper/ifl16-full.pdf) |
 |24/11/2017|Adam & Emile| Review of Turing.jl & Pryo | [Pyro](http://docs.pyro.ai), [Turing.jl](https://github.com/yebai/Turing.jl) |
-|8/12/2017|None| Canceled because of NIPS |  |
+|08/12/2017|None| Canceled because of NIPS |  |
 
 ## TT 2017
 | Date           | Presenter   | Topic                  | Materials |
