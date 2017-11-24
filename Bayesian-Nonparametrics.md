@@ -13,7 +13,7 @@ The meetings on the book will overlap with the topical meetings on deep learning
 |----------------|-------------|------------------------|-----------|
 | 15/09/2017| Marco | Petrone, Rousseau, Scricciolo | https://academic.oup.com/biomet/article/101/2/285/1776208/Bayes-and-empirical-Bayes-do-they-merge |
 | 22/09/2017| Fadhel | Book: Ghosal, Van der Vaart. | Chapter 3, sections 3.1-3.4 |
-| 29/09/2017 | Francois | E. Barndorff-Nielsen, Lunde, Shepard, Veraart | http://onlinelibrary.wiley.com/doi/10.1111/sjos.12056/epdf |
+| 29/09/2017 | Francois | Barndorff-Nielsen, Lunde, Shepard, Veraart | http://onlinelibrary.wiley.com/doi/10.1111/sjos.12056/epdf |
 | 13/10/2017 | Giuseppe  | Book: Ghosal, Van der Vaart. | Chapter 3, sections 3.5-3.7 |
 | 20/10/2017 | Xenia |  Yurochkin, Nguyen | https://arxiv.org/pdf/1610.09034.pdf |
 | 27/10/2017 | Marco | Book: Ghosal, Van der Vaart. | Chapter 4, Sections 4.1-4.2 |
