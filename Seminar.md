@@ -18,7 +18,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 10 November 2017 | 3:30pm | small lecture theatre | [Peter Orbanz](http://stat.columbia.edu/~porbanz/index.html) [Columbia Univ., NYC] | Inference from a single, growing graph |
 | 17 November 2017 | 3:30pm | small lecture theatre | [Silvia Chiappa](http://silviac.yolasite.com/) [DeepMind] | Explicit-Duration Markov Switching Models |
 | 24 November 2017 |  |  | No CSML seminar. [Department Distinguished Seminar](https://www.stats.ox.ac.uk/events/distinguished_seminars). | |
-| 1 December 2017 | 3:30pm | small lecture theatre | [Sara Wade](https://www2.warwick.ac.uk/fac/sci/statistics/staff/academic-research/wade/) [Warwick] | TBA |
+| 1 December 2017 | 3:30pm | small lecture theatre | [Sara Wade](https://www2.warwick.ac.uk/fac/sci/statistics/staff/academic-research/wade/) [Warwick] | Adaptive truncation of a Bayesian nonparametric multivariate regression model for a study of fertility and partnership patterns of Colombian women |
 | 8 December 2017 | 3:30pm | small lecture theatre | [Rajen Shah](http://www.statslab.cam.ac.uk/~rds37/) [Cambridge] | TBA |
 
 ## Previous talks
