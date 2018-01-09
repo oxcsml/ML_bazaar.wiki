@@ -20,4 +20,4 @@ Organiser: Adam F
 |16/11/2017 1-2pm| Finish last week's work; questions for Yee Whye | Meeting Room 3 |
 |23/11/2017| Graphical models lecture, Assignment 3 Q 2 | Meeting Room 3 |
 |30/11/2017 4-5pm| Model selection & GPs lecture, Assignment 3 Q 3 | Meeting Room 3 |
-|11/1/2018| Intractable models, (optional) Assignment 4 Q 2 | TBA |
+|11/1/2018| Intractable models, (optional) Assignment 4 Q 2 | LG.04 |
