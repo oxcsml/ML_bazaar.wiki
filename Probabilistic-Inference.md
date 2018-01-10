@@ -12,6 +12,7 @@ Tsars: Emile, Tom, Ben.
 |10/11/2017|Yuan| Design and Implementation of Probabilistic Programming Language Anglican | [Paper](http://www.cs.ox.ac.uk/people/hongseok.yang/paper/ifl16-full.pdf) |
 |24/11/2017|Adam & Emile| Review of Turing.jl & Pryo | [Pyro](http://docs.pyro.ai), [Turing.jl](https://github.com/yebai/Turing.jl) |
 |08/12/2017|None| Canceled because of NIPS |  |
+|12/01/2018|Emile| Black-Box Alpha Divergence Minimization | [Paper](http://proceedings.mlr.press/v48/hernandez-lobatob16.html) |
 
 ## TT 2017
 | Date           | Presenter   | Topic                  | Materials |
