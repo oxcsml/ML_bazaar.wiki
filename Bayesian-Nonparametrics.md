@@ -23,10 +23,10 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 01/12/2017 | Chris |  Carmona, Nieto-Barajas, Canale  | https://arxiv.org/pdf/1612.00083v2.pdf  |
 | 08/12/2017 | Francois |  Book: Ghosal, Van der Vaart.   | Chapter 4.3.4-4.4  |
 | 15/12/2017 | everybody |  review of some NIPS papers  |  |
-| 12/01/2017 | Fadhel |  Book: Ghosal, Van der Vaart. | Chapter 4.5-4.7  |
-| 19/01/2017 | Giuseppe |  Book: Ghosal, Van der Vaart.   |  |
-| 26/01/2017 | Xenia |  Book: Ghosal, Van der Vaart.   |  |
-
+| 12/01/2017 | Marco |  Book: Ghosal, Van der Vaart. | Chapter 4.5-4.7  |
+| 19/01/2017 | Fadhel |  Book: Ghosal, Van der Vaart.   |  |
+| 26/01/2017 | Giuseppe |  Book: Ghosal, Van der Vaart.   |  |
+| 02/02/2017 | Xenia |  Book: Ghosal, Van der Vaart.   |  |
 
 ## Topic
 
