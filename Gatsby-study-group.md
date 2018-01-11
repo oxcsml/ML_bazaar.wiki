@@ -8,7 +8,7 @@ Useful links:
  - our Dropbox https://www.dropbox.com/home/Prob%20Unsup%20ML
  - our notes https://hackmd.io/GYTgJiCmDGYBwFoDMIBGA2BAWdcCsCcSWAhgutAAxiRwlzwBMjQA
 
-Organiser: Adam F
+Organiser: [Adam F](mailto:a.evan.foster@gmail.com)
 
 ## MT 2017
 | Date           | Prep                  | Location | Presenter |
