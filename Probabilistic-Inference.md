@@ -59,9 +59,6 @@ Tsars: Emile, Tom, Ben.
 *  Generalization of ERM in Stochastic Convex Optimization: The Dimension Strikes Back [Paper](https://arxiv.org/abs/1608.04414)
 *  Scaling Factorial Hidden Markov Models: Stochastic Variational Inference without Messages [Paper](https://arxiv.org/abs/1608.03817)
 
-## Presented papers:
-* [Piecewise Deterministic Markov Chain Monte Carlo](https://arxiv.org/pdf/1707.05296.pdf)
-
 ## Reference papers:
 * Probabilistic programming:
   * Introduction to probabilistic programming: [The Design and Implementation of Probabilistic Programming Languages](http://dippl.org)
