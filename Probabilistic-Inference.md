@@ -43,8 +43,8 @@ Tsars: Emile, Tom, Ben.
 
 * [Generalizing Hamiltonian Monte Carlo with Neural Networks](https://arxiv.org/abs/1711.09268)
 * [Filtering Variational Objectives](https://arxiv.org/pdf/1705.09279.pdf)
-* [Interacting Particle Markov Chain Monte Carlo](http://proceedings.mlr.press/v48/rainforth16.pdf)
-* [Particle Gibbs with Ancestor Sampling for Probabilistic Programs](http://www.robots.ox.ac.uk/~fwood/anglican/assets/pdf/vandemeent-aistats-2015.pdf)
+* [Reweighted Wake-Sleep](https://arxiv.org/pdf/1406.2751)
+* [The Neural Autoregressive Distribution Estimator](http://proceedings.mlr.press/v15/larochelle11a/larochelle11a.pdf)
 
 ## Old suggested papers:
 
