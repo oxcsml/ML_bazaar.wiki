@@ -15,7 +15,7 @@ Tsar: Yee Whye
 | 1/12/2017 | Konstantina | | |
 | 4-9/12/2017 | **NIPS** |||
 || **Hilary** |||
-| 19/1/2018 | Giuseppe | | |
+| 19/1/2018 | Giuseppe | Beating the bookies with their own numbers | |
 | 26/1/2018 | Marco| | |
 | 2/2/2018 | AdamK | | |
 | 9/2/2018 | Dominic | | |
