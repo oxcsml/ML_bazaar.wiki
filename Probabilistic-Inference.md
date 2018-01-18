@@ -1,4 +1,4 @@
-This meeting takes place in the **1st floor meeting room** once every two Friday at 10.30am.
+This meeting takes place in the **1st or 3rd floor meeting room** once every two Friday at 10.30am.
 
 Add your email address to the [mailing list](mailto:probinf-reading-subscribe@maillist.ox.ac.uk) !
 
