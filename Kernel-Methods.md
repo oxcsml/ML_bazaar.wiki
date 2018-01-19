@@ -8,6 +8,9 @@ Tsarina: Qinyi
 |----------------|-------------|------------------------|-----------|
 |19/01/2018| All NIPS attendance| Summary of interesting kernel/GP papers||
 |02/02/2018|Leon|Learning from Conditional Distributions via Dual Embeddings|[paper](https://arxiv.org/abs/1607.04579)| 
-||Michael|FALKON: An Optimal Large Scale Kernel Method|[paper](http://papers.nips.cc/paper/6978-falkon-an-optimal-large-scale-kernel-method)|
-|16/02/2018|Qinyi|Linearly constrained Gaussian processes|[paper](http://papers.nips.cc/paper/6721-linearly-constrained-gaussian-processes)|
+||Michael|FALKON: An Optimal Large Scale Kernel Method (NIPS 2017)|[paper](http://papers.nips.cc/paper/6978-falkon-an-optimal-large-scale-kernel-method)|
+|16/02/2018|Qinyi|Linearly constrained Gaussian processes (NIPS 2017)|[paper](http://papers.nips.cc/paper/6721-linearly-constrained-gaussian-processes)|
 ||Dino||[paper]()|
+|02/03/2018|Geoff|An Empirical Study on The Properties of Random Bases for Kernel Methods (NIPS 2017)|[paper](http://papers.nips.cc/paper/6869-an-empirical-study-on-the-properties-of-random-bases-for-kernel-methods)|
+||Jovana|Demystifying MMD GANs|[paper](https://arxiv.org/abs/1801.01401)|
+|16/03/2018|Antony|A Linear-Time Kernel Goodness-of-Fit Test|[paper](http://papers.nips.cc/paper/6630-a-linear-time-kernel-goodness-of-fit-test)|
