@@ -6,4 +6,5 @@ Tsarina: Qinyi
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-|19/01/2018| All NIPS attendance| Summary of interesting kernel/GP papers|| 
+|19/01/2018| All NIPS attendance| Summary of interesting kernel/GP papers||
+|02/02/2018|Leon|Learning from Conditional Distributions via Dual Embeddings|[paper](https://arxiv.org/abs/1607.04579)| 
