@@ -1,4 +1,4 @@
-The informal topical meetings are in the **1st floor meeting room**.  
+The informal topical meetings are in the **1st floor meeting room** from 1pm to 2:30pm.
 
 Tsarina: Qinyi 
 
