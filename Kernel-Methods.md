@@ -13,4 +13,4 @@ Tsarina: Qinyi
 ||Dino||[paper]()|
 |02/03/2018|Geoff|An Empirical Study on The Properties of Random Bases for Kernel Methods (NIPS 2017)|[paper](http://papers.nips.cc/paper/6869-an-empirical-study-on-the-properties-of-random-bases-for-kernel-methods)|
 ||Jovana|Demystifying MMD GANs|[paper](https://arxiv.org/abs/1801.01401)|
-|16/03/2018|Antony|A Linear-Time Kernel Goodness-of-Fit Test|[paper](http://papers.nips.cc/paper/6630-a-linear-time-kernel-goodness-of-fit-test)|
+|16/03/2018|Anthony|A Linear-Time Kernel Goodness-of-Fit Test|[paper](http://papers.nips.cc/paper/6630-a-linear-time-kernel-goodness-of-fit-test)|
