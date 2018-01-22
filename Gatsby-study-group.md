@@ -22,4 +22,4 @@ Organiser: [Adam F](mailto:a.evan.foster@gmail.com)
 |30/11/2017 4-5pm| Model selection & GPs lecture, Assignment 3 Q 3 | Meeting Room 3 | |
 |11/01/2018| Intractable models, (optional) Assignment 4 Q 2 | LG.04 | |
 |18/01/2018| Sampling, Assignment 4 Qs 1 & 3 [optional] Q2 | Meeting Room 3 | Adam |
-|25/01/2018| Factored Variational Approximations and Variational Bayes, Assignment 5 Q1? | Meeting Room 3 | Emile |
+|25/01/2018| Factored Variational Approximations and Variational Bayes | Meeting Room 3 | Emile |
