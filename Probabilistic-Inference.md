@@ -14,6 +14,7 @@ Tsars: Emile, Tom, Ben.
 |08/12/2017|None| Canceled because of NIPS |  |
 |12/01/2018|Tom| Black-Box Alpha Divergence Minimization | [Paper](http://proceedings.mlr.press/v48/hernandez-lobatob16.html) |
 |26/01/2018|Ben| Structured Stochastic Variational Inference | [Paper](https://arxiv.org/pdf/1404.4114.pdf) |
+|09/02/2018|TBD| TBD |  |
 
 ## TT 2017
 | Date           | Presenter   | Topic                  | Materials |
@@ -45,6 +46,7 @@ Tsars: Emile, Tom, Ben.
 * [Reweighted Wake-Sleep](https://arxiv.org/pdf/1406.2751)
 * [The Neural Autoregressive Distribution Estimator](http://proceedings.mlr.press/v15/larochelle11a/larochelle11a.pdf)
 * [Annealed Importance Sampling](ftp://www.cs.toronto.edu/pub/radford/ais-rev.pdf) and [Parallel tempering](http://www.math.pitt.edu/~cbsg/Materials/Earl_ParallelTempering.pdf)
+* [Wasserstein GAN](https://arxiv.org/pdf/1701.07875.pdf)
 
 ## Old suggested papers:
 
