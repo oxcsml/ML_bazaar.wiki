@@ -8,6 +8,7 @@ Organisers: Hyunjik, Jovana, Leonard
 |17/11/2017|Leonard|Opening the Black Box of Deep Neural Networks via Information|[arxiv](https://arxiv.org/abs/1703.00810)|
 |3/11/2017|Hyunjik|Numerics of GANs|[arxiv](https://arxiv.org/abs/1705.10461)|
 |20/10/2017|Jovana|Memory for RL: Model-Free Episodic Control, Neural Episodic Control|[MFEC](https://arxiv.org/abs/1606.04460),[NEC](https://arxiv.org/abs/1703.01988)|
+|12/01/2017|Adam K.|Metrics for Deep Generative Models|[arxiv](https://arxiv.org/abs/1711.01204)|
 
 ## Michaelmas & Hilary term 2016/17
 | Date           | Presenter   | Topic                  | Materials |
