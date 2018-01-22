@@ -4,6 +4,20 @@ Add your email address to the [mailing list](mailto:probinf-reading-subscribe@ma
 
 Tsars: Emile, Tom, Ben.
 
+## HT 2018
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+|26/01/2018|Ben| Structured Stochastic Variational Inference | [Paper](https://arxiv.org/pdf/1404.4114.pdf) |
+|09/02/2018|TBD| TBD |  |
+
+## Suggested papers:
+
+* [Filtering Variational Objectives](https://arxiv.org/pdf/1705.09279.pdf)
+* [Reweighted Wake-Sleep](https://arxiv.org/pdf/1406.2751)
+* [The Neural Autoregressive Distribution Estimator](http://proceedings.mlr.press/v15/larochelle11a/larochelle11a.pdf)
+* [Annealed Importance Sampling](ftp://www.cs.toronto.edu/pub/radford/ais-rev.pdf) and [Parallel tempering](http://www.math.pitt.edu/~cbsg/Materials/Earl_ParallelTempering.pdf)
+* [Wasserstein GAN](https://arxiv.org/pdf/1701.07875.pdf)
+
 ## MT 2017
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
@@ -12,9 +26,6 @@ Tsars: Emile, Tom, Ben.
 |10/11/2017|Yuan| Design and Implementation of Probabilistic Programming Language Anglican | [Paper](http://www.cs.ox.ac.uk/people/hongseok.yang/paper/ifl16-full.pdf) |
 |24/11/2017|Adam & Emile| Review of Turing.jl & Pryo | [Pyro](http://docs.pyro.ai), [Turing.jl](https://github.com/yebai/Turing.jl) |
 |08/12/2017|None| Canceled because of NIPS |  |
-|12/01/2018|Tom| Black-Box Alpha Divergence Minimization | [Paper](http://proceedings.mlr.press/v48/hernandez-lobatob16.html) |
-|26/01/2018|Ben| Structured Stochastic Variational Inference | [Paper](https://arxiv.org/pdf/1404.4114.pdf) |
-|09/02/2018|TBD| TBD |  |
 
 ## TT 2017
 | Date           | Presenter   | Topic                  | Materials |
@@ -39,14 +50,6 @@ Tsars: Emile, Tom, Ben.
 |17/11/2016|Giuseppe|Statistical Inference for Cluster Trees|[Paper](https://arxiv.org/pdf/1605.06416v2.pdf)|
 |24/11/2016|Seth|cancelled||
 |01/12/2016|Hyunjik Kim|Sticking the Landing: A Simple Reduced-Variance Gradient for ADVI|[Paper](http://approximateinference.org/accepted/RoederEtAl2016.pdf)|
-
-## Suggested papers:
-
-* [Filtering Variational Objectives](https://arxiv.org/pdf/1705.09279.pdf)
-* [Reweighted Wake-Sleep](https://arxiv.org/pdf/1406.2751)
-* [The Neural Autoregressive Distribution Estimator](http://proceedings.mlr.press/v15/larochelle11a/larochelle11a.pdf)
-* [Annealed Importance Sampling](ftp://www.cs.toronto.edu/pub/radford/ais-rev.pdf) and [Parallel tempering](http://www.math.pitt.edu/~cbsg/Materials/Earl_ParallelTempering.pdf)
-* [Wasserstein GAN](https://arxiv.org/pdf/1701.07875.pdf)
 
 ## Old suggested papers:
 
