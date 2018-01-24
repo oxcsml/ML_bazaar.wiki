@@ -8,7 +8,15 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 * Contact: oxcsml-public+owner@googlegroups.com
 * Calendar: [web](https://calendar.google.com/calendar/embed?src=jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com&ctz=Europe/London) || [iCal](https://calendar.google.com/calendar/ical/jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com/public/basic.ics)
 
-# Talks for Michaelmas Term 2017
+# Talks for Hilary Term 2018
+Date | Time |           Location   | Speaker |  Topic                  |
+|----------------|----------------|-------------|------------------------|-----------|
+| 26 January 2018 | 3:30pm | small lecture theatre | [Jovana Mitrovic] (http://jovana-mitrovic.github.io) [Oxford Statistics] | Causal Inference via Kernel Deviance Measures |
+|  |  |[Kaspar Märtens] (http://csml.stats.ox.ac.uk/people/martens/) [Oxford Statistics] | Augmented Ensemble MCMC with applications to Factorial Hidden Markov Models |
+
+## Previous talks
+
+### Talks for Michaelmas Term 2017
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 13 October 2017 | 3:30pm | small lecture theatre | [Catalina Vallejos](https://sites.google.com/site/catalinavallejosmeneses/) [UCL and ATI] | BASiCS: dealing with technical and biological noise in single-cell expression data |
@@ -20,8 +28,6 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 24 November 2017 |  |  | No CSML seminar. [Department Distinguished Seminar](https://www.stats.ox.ac.uk/events/distinguished_seminars). | |
 | 1 December 2017 | 3:30pm | small lecture theatre | [Sara Wade](https://www2.warwick.ac.uk/fac/sci/statistics/staff/academic-research/wade/) [Warwick] | Adaptive truncation of a Bayesian nonparametric multivariate regression model for a study of fertility and partnership patterns of Colombian women |
 | 8 December 2017 | 3:30pm | small lecture theatre | [Rajen Shah](http://www.statslab.cam.ac.uk/~rds37/) [Cambridge] | The xyz algorithm for fast interaction search in high-dimensional data |
-
-## Previous talks
 
 ### Talks for Hilary Term 2017
 Date | Time |           Location   | Speaker |  Topic                  |
