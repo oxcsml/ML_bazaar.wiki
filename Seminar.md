@@ -11,8 +11,10 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 # Talks for Hilary Term 2018
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
-| 26 January 2018 | 3:30pm | small lecture theatre | [Jovana Mitrovic](http://jovana-mitrovic.github.io) [Oxford Statistics]\ | Causal Inference via Kernel Deviance Measures\ |
+| 26 January 2018 | 3:30pm | small lecture theatre | [Jovana Mitrovic](http://jovana-mitrovic.github.io) [Oxford Statistics] | Causal Inference via Kernel Deviance Measures |
 |  |  |  |[Kaspar Märtens](http://csml.stats.ox.ac.uk/people/martens/) [Oxford Statistics] | Augmented Ensemble MCMC with applications to Factorial Hidden Markov Models |
+| 2 February 2018 | 3:30pm | small lecture theatre | [Giuseppe Di Benedetto](http://csml.stats.ox.ac.uk/people/dibenedetto/) [Oxford Statistics] | TBA |
+|  |  |  | [Michael Golden](https://sites.google.com/site/cbiomichael/) [Oxford Statistics] | TBA |
 
 ## Previous talks
 
