@@ -12,7 +12,7 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 26 January 2018 | 3:30pm | small lecture theatre | [Jovana Mitrovic] (http://jovana-mitrovic.github.io) [Oxford Statistics] | Causal Inference via Kernel Deviance Measures |
-|  |  |[Kaspar Märtens] (http://csml.stats.ox.ac.uk/people/martens/) [Oxford Statistics] | Augmented Ensemble MCMC with applications to Factorial Hidden Markov Models |
+|  |  |  |[Kaspar Märtens] (http://csml.stats.ox.ac.uk/people/martens/) [Oxford Statistics] | Augmented Ensemble MCMC with applications to Factorial Hidden Markov Models |
 
 ## Previous talks
 
