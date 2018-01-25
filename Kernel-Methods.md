@@ -13,4 +13,4 @@ Tsarina: Qinyi
 ||Dino|Diving into the shallows: a computational perspective on large-scale shallow learning (NIPS 2017)|[paper](http://papers.nips.cc/paper/6968-diving-into-the-shallows-a-computational-perspective-on-large-scale-shallow-learning)|
 |02/03/2018|Jef|An Empirical Study on The Properties of Random Bases for Kernel Methods (NIPS 2017)|[paper](http://papers.nips.cc/paper/6869-an-empirical-study-on-the-properties-of-random-bases-for-kernel-methods)|
 ||Jovana|Demystifying MMD GANs|[paper](https://arxiv.org/abs/1801.01401)|
-|16/03/2018|Anthony|A Linear-Time Kernel Goodness-of-Fit Test (NIPS 2017)|[paper](http://papers.nips.cc/paper/6630-a-linear-time-kernel-goodness-of-fit-test)|
+|16/03/2018|Anthony|A Linear-Time Kernel Goodness-of-Fit Test (NIPS 2017)|[paper](http://papers.nips.cc/paper/6630-a-linear-time-kernel-goodness-of-fit-test),[podcast](https://twimlai.com/twiml-talk-100-linear-time-kernel-goodness-fit-test-wittawat-jitkrittum-zoltan-szabo-kenji-fukumizu-arthur-gretton-nips-best-paper-17/)|
