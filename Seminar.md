@@ -13,7 +13,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 26 January 2018 | 3:30pm | small lecture theatre | [Jovana Mitrovic](http://jovana-mitrovic.github.io) [Oxford Statistics] | Causal Inference via Kernel Deviance Measures |
 |  |  |  |[Kaspar Märtens](http://csml.stats.ox.ac.uk/people/martens/) [Oxford Statistics] | Augmented Ensemble MCMC with applications to Factorial Hidden Markov Models |
-| 2 February 2018 | 3:30pm | small lecture theatre | [Giuseppe Di Benedetto](http://csml.stats.ox.ac.uk/people/dibenedetto/) [Oxford Statistics] | TBA |
+| 2 February 2018 | 3:30pm | small lecture theatre | [Giuseppe Di Benedetto](http://csml.stats.ox.ac.uk/people/dibenedetto/) [Oxford Statistics] | Non-exchangeable random partition models for microclustering |
 |  |  |  | [Michael Golden](https://heingroupoxford.com/group-members/michael-golden/) [Oxford Statistics] | Probabilistic Inference of Nucleotide Coevolution |
 | 16 February 2018 | 3:30pm | small lecture theatre | [Matt Kusner](https://www.turing.ac.uk/research-fellows/) [Warwick and ATI] | TBA |
 | 23 February 2018 | 3:30pm | small lecture theatre | [Sam Livingstone](http://samueljlivingstone.wixsite.com/webpage/) [UCL] | TBA |
