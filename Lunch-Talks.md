@@ -17,12 +17,13 @@ Tsar: Yee Whye
 || **Hilary** |||
 | 19/1/2018 | Giuseppe | Beating the bookies with their own numbers | |
 | 26/1/2018 | Marco| | |
-| 2/2/2018 | AdamK | | |
+| 2/2/2018 | Maxime | | |
 | 9/2/2018 | Dominic | | |
 | 16/2/2018 | Chris | | |
 | 23/2/2018 | Xenia | | |
 | 2/3/2018 | Fadhel | | |
 | 9/3/2018 | Emile | | |
+| 16/3/2018 | AdamK | | |
 || **Trinity** || |
 | 27/4/2018 | Stefan | | |
 | 4/5/2018 | Dino | | |
