@@ -23,3 +23,4 @@ Organiser: [Adam F](mailto:a.evan.foster@gmail.com)
 |11/01/2018| Intractable models, (optional) Assignment 4 Q 2 | LG.04 | |
 |18/01/2018| Sampling, Assignment 4 Qs 1 & 3 [optional] Q2 | Meeting Room 3 | Adam |
 |25/01/2018| Factored Variational Approximations and Variational Bayes | Meeting Room 3 | Emile |
+|01/02/2018| Assignment 5 Q 1 | Meeting Room 3 | |
