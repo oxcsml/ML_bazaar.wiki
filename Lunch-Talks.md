@@ -17,7 +17,7 @@ Tsar: Yee Whye
 || **Hilary** |||
 | 19/1/2018 | Giuseppe | Beating the bookies with their own numbers | |
 | 26/1/2018 | Marco| | |
-| 2/2/2018 | Maxime | | |
+| 2/2/2018 | Maxime Rischard (invited) | | |
 | 9/2/2018 | Dominic | | |
 | 16/2/2018 | Chris | | |
 | 23/2/2018 | Xenia | | |
