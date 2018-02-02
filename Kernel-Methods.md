@@ -10,7 +10,7 @@ Tsarina: Qinyi
 |02/02/2018|Leon|Learning from Conditional Distributions via Dual Embeddings|[paper](https://arxiv.org/abs/1607.04579)| 
 ||Michael|FALKON: An Optimal Large Scale Kernel Method (NIPS 2017)|[paper](http://papers.nips.cc/paper/6978-falkon-an-optimal-large-scale-kernel-method)|
 |16/02/2018|Qinyi|Linearly constrained Gaussian processes (NIPS 2017)|[paper](http://papers.nips.cc/paper/6721-linearly-constrained-gaussian-processes)|
-||Dino|Diving into the shallows: a computational perspective on large-scale shallow learning (NIPS 2017)|[paper](http://papers.nips.cc/paper/6968-diving-into-the-shallows-a-computational-perspective-on-large-scale-shallow-learning)|
-|02/03/2018|Jef|An Empirical Study on The Properties of Random Bases for Kernel Methods (NIPS 2017)|[paper](http://papers.nips.cc/paper/6869-an-empirical-study-on-the-properties-of-random-bases-for-kernel-methods)|
 ||Jovana|Demystifying MMD GANs|[paper](https://arxiv.org/abs/1801.01401)|
-|16/03/2018|Anthony|A Linear-Time Kernel Goodness-of-Fit Test (NIPS 2017)|[paper](http://papers.nips.cc/paper/6630-a-linear-time-kernel-goodness-of-fit-test),[podcast](https://twimlai.com/twiml-talk-100-linear-time-kernel-goodness-fit-test-wittawat-jitkrittum-zoltan-szabo-kenji-fukumizu-arthur-gretton-nips-best-paper-17/)|
+|02/03/2018|Jef|An Empirical Study on The Properties of Random Bases for Kernel Methods (NIPS 2017)|[paper](http://papers.nips.cc/paper/6869-an-empirical-study-on-the-properties-of-random-bases-for-kernel-methods)|
+||Anthony|A Linear-Time Kernel Goodness-of-Fit Test (NIPS 2017)|[paper](http://papers.nips.cc/paper/6630-a-linear-time-kernel-goodness-of-fit-test),[podcast](https://twimlai.com/twiml-talk-100-linear-time-kernel-goodness-fit-test-wittawat-jitkrittum-zoltan-szabo-kenji-fukumizu-arthur-gretton-nips-best-paper-17/)|
+|16/03/2018|Dino|Diving into the shallows: a computational perspective on large-scale shallow learning (NIPS 2017)|[paper](http://papers.nips.cc/paper/6968-diving-into-the-shallows-a-computational-perspective-on-large-scale-shallow-learning)|
