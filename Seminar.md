@@ -18,10 +18,10 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 9 February 2018 | 3:30pm | small lecture theatre | [Michael Golden](https://heingroupoxford.com/group-members/michael-golden/) [Oxford Statistics] | Probabilistic Inference of Nucleotide Coevolution |
 | 16 February 2018 | 3:30pm | small lecture theatre | [Matt Kusner](https://www.turing.ac.uk/research-fellows/) [Warwick and ATI] | TBA |
 | 23 February 2018 | 3:30pm | small lecture theatre | [Sam Livingstone](http://samueljlivingstone.wixsite.com/webpage/) [UCL] | TBA |
-| 2 March 2018 | 3:30pm | small lecture theatre | [Owen Thomas] [University of Oslo] | TBA |
+| 2 March 2018 | 3:30pm | small lecture theatre | Owen Thomas [University of Oslo] | TBA |
 | 9 March 2018 |  |  | No CSML seminar. [Department Distinguished Seminar](https://www.stats.ox.ac.uk/news-events/events/distinguished-speaker-seminar-series/). | |
 | 16 March 2018 |  |  | No CSML seminar room available due to industry event |  |
-| 23 March 2018 | 3:30pm | small lecture theatre | [Stefano Favaro] (http://sites.carloalberto.org/favaro/) [University of Turin] | TBA |
+| 23 March 2018 | 3:30pm | small lecture theatre | [Stefano Favaro](http://sites.carloalberto.org/favaro/) [University of Turin] | TBA |
 
 
 ## Previous talks
