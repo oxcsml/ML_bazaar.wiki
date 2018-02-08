@@ -8,7 +8,8 @@ Tsars: Emile, Tom, Ben.
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |26/01/2018|Ben| Structured Stochastic Variational Inference | [Paper](https://arxiv.org/pdf/1404.4114.pdf) |
-|09/02/2018|TBD| TBD |  |
+|09/02/2018|None| None | (Cancelled because of ICML deadline) |
+|23/02/2018|TBD| TBD | |
 
 ## Suggested papers:
 
