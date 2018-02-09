@@ -16,7 +16,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2 February 2018 | 3:30pm | small lecture theatre | [Giuseppe Di Benedetto](http://csml.stats.ox.ac.uk/people/dibenedetto/) [Oxford Statistics] | Non-exchangeable random partition models for micro clustering |
 |  |  |  | [Maxime Rischard](https://statistics.fas.harvard.edu/people/maxime-rischard) [Harvard] | Addressing time of measurement bias in records of daily temperature extrema: a spatio-temporal imputation strategy |
 | 9 February 2018 | 3:30pm | small lecture theatre | [Michael Golden](https://heingroupoxford.com/group-members/michael-golden/) [Oxford Statistics] | Probabilistic Inference of Nucleotide Coevolution |
-| 16 February 2018 | 3:30pm | small lecture theatre | [Matt Kusner](https://www.turing.ac.uk/research-fellows/) [Warwick and ATI] | TBA |
+| 16 February 2018 | 3:30pm | small lecture theatre | [Matt Kusner](https://www.turing.ac.uk/research-fellows/) [Warwick and ATI] | Grammar Variational Autoencoder |
 | 23 February 2018 | 3:30pm | small lecture theatre | [Sam Livingstone](http://samueljlivingstone.wixsite.com/webpage/) [UCL] | TBA |
 | 2 March 2018 | 3:30pm | small lecture theatre | Owen Thomas [University of Oslo] | TBA |
 | 9 March 2018 |  |  | No CSML seminar. [Department Distinguished Seminar](https://www.stats.ox.ac.uk/news-events/events/distinguished-speaker-seminar-series/). | |
