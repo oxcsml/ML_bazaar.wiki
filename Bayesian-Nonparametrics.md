@@ -27,8 +27,8 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 19/01/2017 | Fadhel |  Book: Ghosal, Van der Vaart.   | Chapter 5  |
 | 26/01/2017 | Giuseppe |  Nguyen 2013    | http://dept.stat.lsa.umich.edu/~xuanlong/Papers/Nguyen-AOS-12.pdf |
 | 02/02/2017 | Judith |  Szabo, Van Zanten 2017   | https://arxiv.org/pdf/1711.03149.pdf |
-| 09/02/2017 | Clara |  Book: Ghosal, Van der Vaart.   | Chapter 6.1-6.2 |
-| 16/02/2017 | Xenia | Book: Ghosal, Van der Vaart. |  |
+| 09/02/2017 | Clara |  Book: Ghosal, Van der Vaart.   | Chapter 6.1 |
+| 16/02/2017 | Xenia | Orbanz 2017 | https://arxiv.org/pdf/1710.04217.pdf |
 | 23/02/2017 | |    |  |
 | 02/03/2017 |  |     |  |
 
