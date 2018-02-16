@@ -21,7 +21,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2 March 2018 | 3:30pm | small lecture theatre | Owen Thomas [University of Oslo] | TBA |
 | 9 March 2018 |  |  | No CSML seminar. [Department Distinguished Seminar](https://www.stats.ox.ac.uk/news-events/events/distinguished-speaker-seminar-series/). | |
 | 16 March 2018 |  |  | No CSML seminar room available due to industry event |  |
-| 23 March 2018 | 3:30pm | small lecture theatre | [Stefano Favaro](http://sites.carloalberto.org/favaro/) [University of Turin] | TBA |
+| 23 March 2018 | 3:30pm | small lecture theatre | [Miklos Racz](http://mracz.princeton.edu/) [Princeton University] | TBA |
 
 
 ## Previous talks
