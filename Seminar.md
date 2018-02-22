@@ -22,7 +22,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 7 March 2018 | 3:30pm | small lecture theatre | [John Cunningham](http://stat.columbia.edu/~cunningham/) [Columbia University] | TBA |
 | 9 March 2018 |  |  | No CSML seminar. [Department Distinguished Seminar](https://www.stats.ox.ac.uk/news-events/events/distinguished-speaker-seminar-series/). | |
 | 12 March 2018 | 3:30pm | small lecture theatre | [Sam Livingstone](http://samueljlivingstone.wixsite.com/webpage/) [UCL] | What we talk about when we talk about non-reversible MCMC |
-| 16 March 2018 |  |  | No CSML seminar room available due to industry event |  |
+| 16 March 2018 |  |  | No CSML seminar---room available due to industry event |  |
 | 23 March 2018 | 3:30pm | small lecture theatre | [Miklos Racz](http://mracz.princeton.edu/) [Princeton University] | TBA |
 
 
