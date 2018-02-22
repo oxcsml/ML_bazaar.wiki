@@ -19,6 +19,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 16 February 2018 | 3:30pm | small lecture theatre | [Matt Kusner](https://www.turing.ac.uk/research-fellows/) [Warwick and ATI] | Grammar Variational Autoencoder |
 | 2 March 2018 | 2pm | small lecture theatre | Owen Thomas [University of Oslo] | TBA |
 | 2 March 2018 | 3:30pm | small lecture theatre | [Ingo Steinwart](http://www.isa.uni-stuttgart.de/Steinwart/index.t?lang=en) [University of Stuttgart] | Learning with (Flexible) Kernels |
+| 7 March 2018 | 2pm | small lecture theatre | [John Cunningham](http://stat.columbia.edu/~cunningham/) [Columbia University] | TBA |
 | 9 March 2018 |  |  | No CSML seminar. [Department Distinguished Seminar](https://www.stats.ox.ac.uk/news-events/events/distinguished-speaker-seminar-series/). | |
 | 12 March 2018 | 3:30pm | small lecture theatre | [Sam Livingstone](http://samueljlivingstone.wixsite.com/webpage/) [UCL] | What we talk about when we talk about non-reversible MCMC |
 | 16 March 2018 |  |  | No CSML seminar room available due to industry event |  |
