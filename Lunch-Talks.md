@@ -19,17 +19,17 @@ Tsar: Yee Whye
 | 26/1/2018 | Marco| | |
 | 2/2/2018 | Maxime Rischard (invited) | | |
 | 16/2/2018 | Chris | | |
-| 23/2/2018 | Xenia | | |
 | 2/3/2018 | Fadhel | | |
 | 9/3/2018 | Emile | | |
 | 16/3/2018 | AdamK | | |
-| 23/2/2018 | Dominic | | |
+| 23/3/2018 | Dominic | | |
+| 30/3/2018 | AdamF | | |
 || **Trinity** || |
 | 27/4/2018 | Stefan | | |
 | 4/5/2018 | Dino | | |
 | 11/5/2018 | Tom | | |
 | 18/5/2018 | Ben | | |
-| 25/5/2018 | AdamF | | |
+| 25/5/2018 | Xenia | | |
 | 1/6/2018 | Frauke | | |
 | 8/6/2018 | Hyunjik | | |
 | 15/6/2018 |  Qinyi  | | |
