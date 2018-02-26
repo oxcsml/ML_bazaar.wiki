@@ -7,6 +7,8 @@ Organisers: Hyunjik
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |23/02/2018|Hyunjik|Towards a Neural Statistician|[arxiv](https://arxiv.org/abs/1606.02185)|
+|9/03/2018|Xiaoyu|TBD||
+|23/03/2018|Ben|TBD||
 
 ## Michaelmas term 2017/18
 | Date           | Presenter   | Topic                  | Materials |
