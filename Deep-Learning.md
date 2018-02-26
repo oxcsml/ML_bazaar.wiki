@@ -1,7 +1,13 @@
 
 The meetings are held in the **1st floor meeting room (1.13)**. We'll meet on a bi-weekly basis on Fridays 1pm-2pm.
 
-Organisers: Hyunjik, Jovana, Leonard
+Organisers: Hyunjik
+
+## Hilary term 2017/18
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+|23/02/2018|Hyunjik|Towards a Neural Statistician|[arxiv](https://arxiv.org/abs/1606.02185)|
+
 ## Michaelmas term 2017/18
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
