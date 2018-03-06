@@ -30,8 +30,9 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 09/02/2017 | Clara |  Book: Ghosal, Van der Vaart.   | Chapter 6.1 |
 | 16/02/2017 | Xenia | Orbanz 2017 | https://arxiv.org/pdf/1710.04217.pdf |
 | 23/02/2017 | Clara |  Book: Ghosal, Van der Vaart.  | Chapter 6.2 |
-| 02/03/2017 | Juho |   paper  |  |
-
+| 02/03/2017 | Juho |   Lee, James, Choi 2016. Lee et al. 2017 | https://arxiv.org/pdf/1702.08239.pdf  http://mlg.postech.ac.kr/~stonecold/papers/nips2016.pdf |
+| 09/03/2017 | Marco | Durante, Dunson, Vogelstein 2017 | https://amstat.tandfonline.com/doi/pdf/10.1080/01621459.2016.1219260?needAccess=true |
+| 16/03/2017 | Francois | | |
 
 ## Topic
 
