@@ -10,6 +10,7 @@ Tsars: Emile, Tom, Ben.
 |26/01/2018|Ben| Structured Stochastic Variational Inference | [Paper](https://arxiv.org/pdf/1404.4114.pdf) |
 |09/02/2018|None| None | (Cancelled because of ICML deadline) |
 |09/03/2018|Yuan| A Complete Recipe for Stochastic Gradient MCMC | [Paper](https://arxiv.org/abs/1506.04696) |
+|23/03/2018|Tom| Inference Trees | [Paper](http://approximateinference.org/2017/accepted/RainforthEtAl2017_poster.pdf) |
 
 ## Suggested papers:
 
@@ -18,7 +19,6 @@ Tsars: Emile, Tom, Ben.
 * [The Neural Autoregressive Distribution Estimator](http://proceedings.mlr.press/v15/larochelle11a/larochelle11a.pdf)
 * [Annealed Importance Sampling](ftp://www.cs.toronto.edu/pub/radford/ais-rev.pdf) and [Parallel tempering](http://www.math.pitt.edu/~cbsg/Materials/Earl_ParallelTempering.pdf)
 * [Wasserstein GAN](https://arxiv.org/pdf/1701.07875.pdf) or [A Geometric View of Optimal Transportation and Generative Model](https://arxiv.org/abs/1710.05488)
-* [Inference trees](http://approximateinference.org/2017/accepted/RainforthEtAl2017_poster.pdf)
 * [Stein Variational Gradient Descent: A General Purpose Bayesian Inference Algorithm](https://arxiv.org/abs/1608.04471)
 * [Detecting Parameter Symmetries in Probabilistic Models](https://arxiv.org/abs/1312.5386)
 * Multimodality:
