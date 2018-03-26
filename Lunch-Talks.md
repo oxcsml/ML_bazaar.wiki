@@ -23,7 +23,6 @@ Tsar: Yee Whye
 | 9/3/2018 | Emile | Paris Commune 1871: [Keynote](https://drive.google.com/open?id=18yuuiG2SdnfrAcoAqvVLdAfxfzL2PO8r) & [PPT](https://drive.google.com/open?id=1F-XUn9q2gFS22qlVxomBZhcdM-FsW1ue) | |
 | 16/3/2018 | AdamK | | |
 | 23/3/2018 | Dominic | | |
-| 30/3/2018 | AdamF | | |
 || **Trinity** || |
 | 27/4/2018 | Stefan | | |
 | 4/5/2018 | Dino | | |
@@ -33,6 +32,7 @@ Tsar: Yee Whye
 | 1/6/2018 | Frauke | | |
 | 8/6/2018 | Hyunjik | | |
 | 15/6/2018 |  Qinyi  | | |
+| 22/6/2018 | AdamF | | |
 
 ### Guidance notes:
 * should be <= 20 min
