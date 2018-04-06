@@ -19,7 +19,6 @@ Tsars: Emile, Tom, Ben.
 * [Reweighted Wake-Sleep](https://arxiv.org/pdf/1406.2751)
 * [The Neural Autoregressive Distribution Estimator](http://proceedings.mlr.press/v15/larochelle11a/larochelle11a.pdf)
 * [Annealed Importance Sampling](ftp://www.cs.toronto.edu/pub/radford/ais-rev.pdf) and [Parallel tempering](http://www.math.pitt.edu/~cbsg/Materials/Earl_ParallelTempering.pdf)
-* [Wasserstein GAN](https://arxiv.org/pdf/1701.07875.pdf) or [A Geometric View of Optimal Transportation and Generative Model](https://arxiv.org/abs/1710.05488)
 * [Stein Variational Gradient Descent: A General Purpose Bayesian Inference Algorithm](https://arxiv.org/abs/1608.04471)
 * [Detecting Parameter Symmetries in Probabilistic Models](https://arxiv.org/abs/1312.5386)
 * Multimodality:
