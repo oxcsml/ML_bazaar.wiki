@@ -21,6 +21,7 @@ Tsars: Emile, Tom, Ben.
 * [Annealed Importance Sampling](ftp://www.cs.toronto.edu/pub/radford/ais-rev.pdf) and [Parallel tempering](http://www.math.pitt.edu/~cbsg/Materials/Earl_ParallelTempering.pdf)
 * [Stein Variational Gradient Descent: A General Purpose Bayesian Inference Algorithm](https://arxiv.org/abs/1608.04471)
 * [Detecting Parameter Symmetries in Probabilistic Models](https://arxiv.org/abs/1312.5386)
+* [Improving Optimization in Models With Continuous Symmetry Breaking](https://arxiv.org/abs/1803.03234)
 * Multimodality:
 * [Deep Variational Information Bottleneck](https://arxiv.org/abs/1612.00410)
 
