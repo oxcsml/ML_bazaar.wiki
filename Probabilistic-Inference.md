@@ -11,7 +11,7 @@ Tsars: Emile, Tom, Ben.
 |09/02/2018|None| None | (Cancelled because of ICML deadline) |
 |09/03/2018|Yuan| A Complete Recipe for Stochastic Gradient MCMC | [Paper](https://arxiv.org/abs/1506.04696) |
 |23/03/2018|Tom| Inference Trees | [Paper](http://www.robots.ox.ac.uk/~twgr/assets/pdf/rainforth2017it.pdf) |
-|06/04/2018|TBD| Wasserstein GAN | [Paper](https://arxiv.org/pdf/1701.07875.pdf) |
+|20/04/2018|Emile| From optimal transport to generative modeling: the VEGAN cookbook | [Paper](https://arxiv.org/abs/1705.07642) |
 
 ## Suggested papers:
 
