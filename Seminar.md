@@ -8,7 +8,20 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 * Contact: oxcsml-public+owner@googlegroups.com
 * Calendar: [web](https://calendar.google.com/calendar/embed?src=jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com&ctz=Europe/London) || [iCal](https://calendar.google.com/calendar/ical/jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com/public/basic.ics)
 
-# Talks for Hilary Term 2018
+# Talks for Trinity Term 2018
+Date | Time |           Location   | Speaker |  Topic                  |
+|----------------|----------------|-------------|------------------------|-----------|
+| 23 April 2018 | 3:30pm | small lecture theatre | [Aaditya Ramdas](https://people.eecs.berkeley.edu/~aramdas/) [UC Berkeley] | Uniform, nonparametric, nonasymptotic confidence sequences (or: how to test if a coin is biased) |
+| 27 April 2018 | 3:30pm | small lecture theatre | [Benedict Leimkuhler](http://kac.maths.ed.ac.uk/~bl/) [University of Edinburgh] | Efficient algorithms for high-dimensional sampling based on extended stochastic dynamics |
+| 23 May 2018 | 3:30pm | small lecture theatre | [Volkan Cevher](https://lions.epfl.ch/) [EPFL] | TBA |
+| 25 May 2018 | 3:30pm | small lecture theatre | [Nick Whiteley](https://sites.google.com/view/nickwhiteley/) [Bristol] | TBA |
+| 31 May 2018 | 3:30pm | large lecture theatre | [Quentin Berthet](http://www.statslab.cam.ac.uk/~qb204/) [Cambridge] | TBA |
+| 1 June 2018 | 3:30pm | small lecture theatre | [Stefano Favaro](http://sites.carloalberto.org/favaro/) [Torino] | TBA |
+| 15 June 2018 | 3:30pm | small lecture theatre | [Ryota Tomioka](https://www.microsoft.com/en-us/research/people/ryoto/) [MSR] | TBA |
+
+## Previous talks
+
+### Talks for Hilary Term 2018
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 26 January 2018 | 3:30pm | small lecture theatre | [Jovana Mitrovic](http://jovana-mitrovic.github.io) [Oxford Statistics] | Causal Inference via Kernel Deviance Measures |
@@ -24,9 +37,6 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 12 March 2018 | 3:30pm | small lecture theatre | [Sam Livingstone](http://samueljlivingstone.wixsite.com/webpage/) [UCL] | What we talk about when we talk about non-reversible MCMC |
 | 16 March 2018 |  |  | No CSML seminar---room available due to industry event |  |
 | 23 March 2018 | 3:30pm | small lecture theatre | [Miklos Racz](http://mracz.princeton.edu/) [Princeton University] | High-dimensional random geometric graphs |
-
-
-## Previous talks
 
 ### Talks for Michaelmas Term 2017
 Date | Time |           Location   | Speaker |  Topic                  |
