@@ -12,6 +12,7 @@ Tsars: Emile, Tom, Ben.
 |09/03/2018|Yuan| A Complete Recipe for Stochastic Gradient MCMC | [Paper](https://arxiv.org/abs/1506.04696) |
 |23/03/2018|Tom| Inference Trees | [Paper](http://www.robots.ox.ac.uk/~twgr/assets/pdf/rainforth2017it.pdf) |
 |20/04/2018|Emile| From optimal transport to generative modeling: the VEGAN cookbook | [Paper](https://arxiv.org/abs/1705.07642) |
+|04/05/2018|Hyunjik| Review on disentanglement | [ELBO surgery](http://approximateinference.org/accepted/HoffmanJohnson2016.pdf), [Understanding disentangling in β-VAE](https://arxiv.org/abs/1804.03599), [Disentangling by Factorising](https://arxiv.org/abs/1802.05983) |
 
 ## Suggested papers:
 
