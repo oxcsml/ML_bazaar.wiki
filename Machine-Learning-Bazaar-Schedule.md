@@ -25,10 +25,12 @@ Time | Meeting|            Topic                |
 |F 12-1| [[Lunch talks]]| |
 |F 1-230| [[Deep Learning]]  |[Numerics of GANs](https://arxiv.org/abs/1705.10461) |
 |F 330-430| [[Seminar]]||
+|**Week of**| **Apr 30-May 4** ||
+|F 11-12| [[Probabilistic Inference]]   | [Review on disentanglement](https://arxiv.org/abs/1802.05983)  |
+
 
 There are a number of additional meetings as well:
 * Optimization for machine learning ([Patrick Rebeschini](http://csml.stats.ox.ac.uk/people/rebeschini/))
-* Reinforcement learning book by Csaba Szevespari ([Chris Maddison](http://csml.stats.ox.ac.uk/people/maddison/))
 * Probabilistic and unsupervised learning Gatsby course (Adam Foster)(http://www.gatsby.ucl.ac.uk/teaching/courses/ml1/)
 
 Other machine learning meetings across Oxford:
