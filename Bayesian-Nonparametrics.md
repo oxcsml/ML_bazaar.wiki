@@ -23,16 +23,22 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 01/12/2017 | Chris |  Carmona, Nieto-Barajas, Canale  | https://arxiv.org/pdf/1612.00083v2.pdf  |
 | 08/12/2017 | Francois |  Book: Ghosal, Van der Vaart.   | Chapter 4.3.4-4.4  |
 | 15/12/2017 | everybody |  review of some NIPS papers  |  |
-| 12/01/2017 | Marco |  Book: Ghosal, Van der Vaart. | Chapter 4.5-4.7  |
-| 19/01/2017 | Fadhel |  Book: Ghosal, Van der Vaart.   | Chapter 5  |
-| 26/01/2017 | Giuseppe |  Nguyen 2013    | http://dept.stat.lsa.umich.edu/~xuanlong/Papers/Nguyen-AOS-12.pdf |
-| 02/02/2017 | Judith |  Szabo, Van Zanten 2017   | https://arxiv.org/pdf/1711.03149.pdf |
-| 09/02/2017 | Clara |  Book: Ghosal, Van der Vaart.   | Chapter 6.1 |
-| 16/02/2017 | Xenia | Orbanz 2017 | https://arxiv.org/pdf/1710.04217.pdf |
-| 23/02/2017 | Clara |  Book: Ghosal, Van der Vaart.  | Chapter 6.2 |
-| 02/03/2017 | Juho |   Lee, James, Choi 2016. Lee et al. 2017 | https://arxiv.org/pdf/1702.08239.pdf  http://mlg.postech.ac.kr/~stonecold/papers/nips2016.pdf |
-| 09/03/2017 | Marco | Durante, Dunson, Vogelstein 2017 | https://amstat.tandfonline.com/doi/pdf/10.1080/01621459.2016.1219260?needAccess=true |
-| 13/04/2017 | Francois | scale-free networks and degree distributions | |
+| 12/01/2018 | Marco |  Book: Ghosal, Van der Vaart. | Chapter 4.5-4.7  |
+| 19/01/2018 | Fadhel |  Book: Ghosal, Van der Vaart.   | Chapter 5  |
+| 26/01/2018 | Giuseppe |  Nguyen 2013    | http://dept.stat.lsa.umich.edu/~xuanlong/Papers/Nguyen-AOS-12.pdf |
+| 02/02/2018 | Judith |  Szabo, Van Zanten 2017   | https://arxiv.org/pdf/1711.03149.pdf |
+| 09/02/2018 | Clara |  Book: Ghosal, Van der Vaart.   | Chapter 6.1 |
+| 16/02/2018 | Xenia | Orbanz 2017 | https://arxiv.org/pdf/1710.04217.pdf |
+| 23/02/2018 | Clara |  Book: Ghosal, Van der Vaart.  | Chapter 6.2 |
+| 02/03/2018 | Juho |   Lee, James, Choi 2016. Lee et al. 2017 | https://arxiv.org/pdf/1702.08239.pdf  http://mlg.postech.ac.kr/~stonecold/papers/nips2016.pdf |
+| 09/03/2018 | Marco | Durante, Dunson, Vogelstein 2017 | https://amstat.tandfonline.com/doi/pdf/10.1080/01621459.2016.1219260?needAccess=true |
+| 13/04/2018 | Francois | scale-free networks and degree distributions | |
+| 27/04/2018 | Fadehl | Zhang, Gao 2018 | https://arxiv.org/pdf/1712.02519.pdf |
+
+
+
+
+
 
 ## Topic
 
