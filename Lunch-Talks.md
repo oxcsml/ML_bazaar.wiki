@@ -24,7 +24,6 @@ Tsar: Yee Whye
 | 16/3/2018 | AdamK | | |
 | 23/3/2018 | Dominic | | |
 || **Trinity** || |
-| 27/4/2018 | Stefan | | |
 | 4/5/2018 | Dino | | |
 | 11/5/2018 | Tom | | |
 | 18/5/2018 | Ben | | |
@@ -33,6 +32,7 @@ Tsar: Yee Whye
 | 8/6/2018 | Hyunjik | | |
 | 15/6/2018 |  Qinyi  | | |
 | 22/6/2018 | AdamF | | |
+| 29/6/2018 | Stefan | | |
 
 ### Guidance notes:
 * should be <= 20 min
