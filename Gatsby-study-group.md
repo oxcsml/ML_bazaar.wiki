@@ -20,7 +20,14 @@ Organiser: [Adam F](mailto:a.evan.foster@gmail.com)
 |16/11/2017 1-2pm| Finish last week's work; questions for Yee Whye | Meeting Room 3 | |
 |23/11/2017| Graphical models lecture, Assignment 3 Q 2 | Meeting Room 3 | |
 |30/11/2017 4-5pm| Model selection & GPs lecture, Assignment 3 Q 3 | Meeting Room 3 | |
+
+## HT 2018
+| Date           | Prep                  | Location | Presenter |
+|----------------|------------------------|-----------|-----------|
 |11/01/2018| Intractable models, (optional) Assignment 4 Q 2 | LG.04 | |
 |18/01/2018| Sampling, Assignment 4 Qs 1 & 3 [optional] Q2 | Meeting Room 3 | Adam |
 |25/01/2018| Factored Variational Approximations and Variational Bayes | Meeting Room 3 | Emile |
 |01/02/2018| Assignment 5 Q 1 | Meeting Room 3 | |
+
+## TT 2018
+The study group is on pause for the moment: check back in a few weeks.
