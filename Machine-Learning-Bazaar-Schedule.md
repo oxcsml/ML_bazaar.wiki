@@ -9,7 +9,7 @@ Time | Meeting|            Topic                |
 |**Week of**| **Oct 23-27** ||
 |W 1-230| [[Reinforcement Learning]]  ||
 |Th 1030-12| [[Optimization]] ||
-|Th 330-430| [[Gatsby study group]] ||
+|Th 330-430| [[Gatsby study group]] || No study group this week
 |F 1030-12| [[Probabilistic Inference]]   | Tom on Probabilistic Programming Languages  |
 |F 1030-12| [[Bayesian Nonparametrics]]  |Ghosal and van der Vaart  |
 |F 12-1| [[Lunch talks]]| |
@@ -19,7 +19,7 @@ Time | Meeting|            Topic                |
 |W 1-230| [[Reinforcement Learning]]  ||
 |Th 1030-12| [[Optimization]] ||
 |Th 230-330| [[Kernel Methods]]  | |
-|Th 330-430| [[Gatsby study group]] ||
+|Th 330-430| [[Gatsby study group]] || No study group this week
 |F 1030-12| [[Probabilistic Inference]]   | [Design and Implementation of Probabilistic Programming Language Anglican](http://www.cs.ox.ac.uk/people/hongseok.yang/paper/ifl16-full.pdf)  |
 |F 1030-12| [[Bayesian Nonparametrics]]  |Ghosal and van der Vaart  |
 |F 12-1| [[Lunch talks]]| |
