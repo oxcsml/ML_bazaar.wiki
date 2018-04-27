@@ -7,8 +7,8 @@ Organisers: Hyunjik
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |23/02/2018|Hyunjik|Towards a Neural Statistician|[arxiv](https://arxiv.org/abs/1606.02185)|
-|9/03/2018|Xiaoyu|TBD||
-|23/03/2018|Ben|TBD||
+|23/03/2018|Xiaoyu|Deep Autoencoding Gaussian Mixture Model for Unsupervised Anomaly Detection|[pdf](https://openreview.net/pdf?id=BJJLHbb0-)|
+|04/05/2018|Valerio|A Likelihood-Free Inference Framework for Population Genetic Data using Exchangeable Neural Networks|[arxiv](https://arxiv.org/abs/1802.06153)|
 
 ## Michaelmas term 2017/18
 | Date           | Presenter   | Topic                  | Materials |
