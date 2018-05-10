@@ -34,7 +34,7 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 09/03/2018 | Marco | Durante, Dunson, Vogelstein 2017 | https://amstat.tandfonline.com/doi/pdf/10.1080/01621459.2016.1219260?needAccess=true |
 | 13/04/2018 | Francois | scale-free networks and degree distributions | |
 | 27/04/2018 | Fadehl | Zhang, Gao 2018 | https://arxiv.org/pdf/1712.02519.pdf |
-
+| 11/05/2018 | Judith | Jordan, Lee, Yang 2018 | https://arxiv.org/abs/1605.07689 |
 
 
 
