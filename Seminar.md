@@ -14,7 +14,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 23 April 2018 | 3:30pm | small lecture theatre | [Aaditya Ramdas](https://people.eecs.berkeley.edu/~aramdas/) [UC Berkeley] | Uniform, nonparametric, nonasymptotic confidence sequences (or: how to test if a coin is biased) |
 | 27 April 2018 | 3:30pm | small lecture theatre | [Benedict Leimkuhler](http://kac.maths.ed.ac.uk/~bl/) [University of Edinburgh] | Efficient algorithms for high-dimensional sampling based on extended stochastic dynamics |
 | 23 May 2018 | 11am | small lecture theatre | [Volkan Cevher](https://lions.epfl.ch/) [EPFL] | Mirrored Langevin Dynamics |
-| 25 May 2018 | 3:30pm | small lecture theatre | [Nick Whiteley](https://sites.google.com/view/nickwhiteley/) [Bristol] | TBA |
+| 25 May 2018 | 3:30pm | small lecture theatre | [Nick Whiteley](https://sites.google.com/view/nickwhiteley/) [Bristol] | The Viterbi process and parallelized estimation in high-dimensions |
 | 31 May 2018 | 3:30pm | large lecture theatre | [Quentin Berthet](http://www.statslab.cam.ac.uk/~qb204/) [Cambridge] | TBA |
 | 1 June 2018 | 3:30pm | small lecture theatre | [Stefano Favaro](http://sites.carloalberto.org/favaro/) [Torino] | TBA |
 | 15 June 2018 | 3:30pm | small lecture theatre | [Ryota Tomioka](https://www.microsoft.com/en-us/research/people/ryoto/) [MSR] | TBA |
