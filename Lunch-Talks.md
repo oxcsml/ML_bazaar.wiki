@@ -24,9 +24,9 @@ Tsar: Yee Whye
 | 16/3/2018 | AdamK | | |
 | 23/3/2018 | Dominic | | |
 || **Trinity** || |
-| 11/5/2018 | Tom | | |
+| 11/5/2018 | Xenia | | |
 | 18/5/2018 | Ben | | |
-| 25/5/2018 | Xenia | | |
+| 25/5/2018 | Tom | Highlights of Sigbovik 2018 | |
 | 1/6/2018 | Frauke | | |
 | 8/6/2018 | Hyunjik | | |
 | 15/6/2018 |  Qinyi  | | |
