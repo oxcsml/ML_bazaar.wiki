@@ -35,6 +35,7 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 13/04/2018 | Francois | scale-free networks and degree distributions | |
 | 27/04/2018 | Fadehl | Zhang, Gao 2018 | https://arxiv.org/pdf/1712.02519.pdf |
 | 11/05/2018 | Judith | Jordan, Lee, Yang 2018 | https://arxiv.org/abs/1605.07689 |
+| 25/05/2018 | Juho | Bollobas, Janson, Riordan 2006 | https://arxiv.org/abs/math/0504589 |
 
 
 
@@ -134,5 +135,4 @@ http://arxiv.org/abs/1211.4753
 |09/03/2017| Everyone | On the Consistency of Bayes Estimates | [Paper](http://statweb.stanford.edu/~cgates/PERSI/papers/freedman86.pdf)|
 |16/03/2017| Fadhel | Bayesian Poisson Calculus for Latent Feature Modeling via Generalized Indian Buffet Process Priors| [Paper](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=0ahUKEwihgfGOx8vSAhWlJMAKHdEwBNQQFggoMAE&url=http%3A%2F%2Fwww.e-publications.org%2Fims%2Fsubmission%2FAOS%2Fuser%2FsubmissionFile%2F22371%3Fconfirm%3D63e40b39&usg=AFQjCNFIuLNqEAkQmhvG2A3yeALJ-c0cSA&sig2=j8CyXaiFrt7WW-qHVyIu9A)|
 |23/03/2017| François |Bayesian inference on random simple graphs with power law degree distributions; Generating simple random graphs with prescribed degree distribution| [Lee et al.](https://arxiv.org/pdf/1702.08239.pdf);  [Britton et al.](https://arxiv.org/pdf/1509.06985.pdf) |
-
 
