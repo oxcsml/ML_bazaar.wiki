@@ -36,6 +36,7 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 27/04/2018 | Fadehl | Zhang, Gao 2018 | https://arxiv.org/pdf/1712.02519.pdf |
 | 11/05/2018 | Judith | Jordan, Lee, Yang 2018 | https://arxiv.org/abs/1605.07689 |
 | 25/05/2018 | Juho | Bollobas, Janson, Riordan 2006 | https://arxiv.org/abs/math/0504589 |
+| 01/06/2018 | Fadehl | on the missing mass estimation | |
 
 
 
