@@ -17,7 +17,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 25 May 2018 | 3:30pm | small lecture theatre | [Nick Whiteley](https://sites.google.com/view/nickwhiteley/) [Bristol] | The Viterbi process and parallelized estimation in high-dimensions |
 | 1 June 2018 | 2:00pm | small lecture theatre | [Quentin Berthet](http://www.statslab.cam.ac.uk/~qb204/) [Cambridge] | Optimal Link Prediction with Matrix Logistic Regression |
 | 1 June 2018 | 3:30pm | small lecture theatre | [Stefano Favaro](http://sites.carloalberto.org/favaro/) [Torino] | A Bayesian approach to disclosure risk assessment |
-| 15 June 2018 | 3:30pm | small lecture theatre | [Ryota Tomioka](https://www.microsoft.com/en-us/research/people/ryoto/) [MSR] | TBA |
+| 15 June 2018 | 3:30pm | small lecture theatre | [Ryota Tomioka](https://www.microsoft.com/en-us/research/people/ryoto/) [MSR] | Gaussian Embedding of Knowledge Bases and Application to Question Answering |
 
 ## Previous talks
 
