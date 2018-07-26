@@ -39,7 +39,7 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 01/06/2018 | Fadehl | on the missing mass estimation | |
 | 22/06/2018 | Xenia | Chen et al. 2013. Foti et al. 2012 | http://proceedings.mlr.press/v28/chen13i.pdf https://arxiv.org/pdf/1211.4753.pdf|
 | 06/07/2018 | Everyone | ICML 2018 |https://icml.cc/Conferences/2018/Schedule?type=Poster|
-
+| 27/07/2018 | Giuseppe | Knapik, Salomond 2014 | https://arxiv.org/abs/1407.0335 |
 
 
 
