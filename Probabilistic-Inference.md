@@ -16,6 +16,7 @@ Tsars: Emile, Tom, Ben.
 
 ## Suggested papers:
 
+* Gaussian processes and Bayesian neural networks
 * [Filtering Variational Objectives](https://arxiv.org/pdf/1705.09279.pdf)
 * [Reweighted Wake-Sleep](https://arxiv.org/pdf/1406.2751)
 * [The Neural Autoregressive Distribution Estimator](http://proceedings.mlr.press/v15/larochelle11a/larochelle11a.pdf)
