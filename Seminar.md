@@ -4,11 +4,21 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 
 * Time: Fridays at 3:30 p.m.
 * Venue: Small Lecture Theatre, 24 St Giles
-* Organisers: Jessie Wu, Ben Bloem-Reddy
+* Organisers: Tom Rainforth, Alex Shestopaloff
 * Contact: oxcsml-public+owner@googlegroups.com
 * Calendar: [web](https://calendar.google.com/calendar/embed?src=jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com&ctz=Europe/London) || [iCal](https://calendar.google.com/calendar/ical/jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com/public/basic.ics)
 
-# Talks for Trinity Term 2018
+
+
+# Talks for Michaelmas Term 2018
+Date | Time |           Location   | Speaker |  Topic                  |
+|----------------|----------------|-------------|------------------------|-----------|
+| 05 October 2018 | 3:30pm | small lecture theatre | [Song Liu](http://allmodelsarewrong.net/) [Bristol] | Model Inference with Stein Density Ratio Estimation |
+
+
+## Previous talks
+
+### Talks for Trinity Term 2018
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 23 April 2018 | 3:30pm | small lecture theatre | [Aaditya Ramdas](https://people.eecs.berkeley.edu/~aramdas/) [UC Berkeley] | Uniform, nonparametric, nonasymptotic confidence sequences (or: how to test if a coin is biased) |
@@ -18,8 +28,6 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 1 June 2018 | 2:00pm | small lecture theatre | [Quentin Berthet](http://www.statslab.cam.ac.uk/~qb204/) [Cambridge] | Optimal Link Prediction with Matrix Logistic Regression |
 | 1 June 2018 | 3:30pm | small lecture theatre | [Stefano Favaro](http://sites.carloalberto.org/favaro/) [Torino] | A Bayesian approach to disclosure risk assessment |
 | 15 June 2018 | 3:30pm | small lecture theatre | [Ryota Tomioka](https://www.microsoft.com/en-us/research/people/ryoto/) [MSR] | Gaussian Embedding of Knowledge Bases and Application to Question Answering |
-
-## Previous talks
 
 ### Talks for Hilary Term 2018
 Date | Time |           Location   | Speaker |  Topic                  |
