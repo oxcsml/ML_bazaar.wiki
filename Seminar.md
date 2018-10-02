@@ -13,7 +13,7 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 # Talks for Michaelmas Term 2018
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
-| 05 October 2018 | 3:30pm | small lecture theatre | [Song Liu](http://allmodelsarewrong.net/) [Bristol] | Model Inference with Stein Density Ratio Estimation |
+| 05 October 2018 | 3:30pm | __large lecture theatre__ | [Song Liu](http://allmodelsarewrong.net/) [Bristol] | Model Inference with Stein Density Ratio Estimation |
 
 
 ## Previous talks
