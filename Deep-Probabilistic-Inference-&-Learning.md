@@ -1,0 +1,34 @@
+This reading groups a merged of the [Probabilistic Inference](https://github.com/oxmlcs/ML_bazaar/wiki/Probabilistic-Inference) and [Deep Learning](https://github.com/oxmlcs/ML_bazaar/wiki/Deep-Learning) reading groups.
+
+
+The meetings are usually held in the 1st floor meeting room (1.13). We'll meet on a weekly basis on Fridays 1pm-2.30pm.
+
+Organisers: Emile & Hyunjik
+
+## MT 2018
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+|12/10/2018|Emile| Riemannian Geometry of deep generative models | [Paper](https://arxiv.org/abs/1710.11379) |
+|19/10/2018|TBD| TBD | TBD |
+
+## Suggested papers:
+
+
+## Introductory material:
+### Deep learning
+
+* Supervised Learning
+ * Feed-Forward Neural Networks
+    * Hugo Larochelle's lecture @ Deep Learning Summer School(DLSS) 2016 [[slides](https://dl.dropboxusercontent.com/u/19557502/cifar_dlss_2016.pdf)] [[video](http://videolectures.net/deeplearning2016_larochelle_neural_networks/)]
+    * Chapter 6 of Deep Learning Book by Goodfellow, Bengio & Courville [[pdf](http://www.deeplearningbook.org/contents/mlp.html)]
+    * Module 1: Neural Networks of Stanford CS231n course [[course website](http://cs231n.github.io/)]
+ * Convolutional Neural Networks (CNNs)
+    * Module 2: CNNs of Stanford CS231n course [[course website](http://cs231n.github.io/)]
+    * Chapter 9 of Deep Learning Book [[pdf](http://www.deeplearningbook.org/contents/convnets.html)]
+    * A guide to convolution arithmetic for deep learning [[pdf](https://arxiv.org/pdf/1603.07285v1.pdf)]
+ * Recurrent Neural Networks (RNNs)
+    * Yoshua Bengio's lecture @ DLSS 2016 [[slides](https://drive.google.com/file/d/0B_wzP_JlVFcKdlhTUG9KMTVjLVNhMlJKYnJybC1BcDJEVngw/view)] [[video](http://videolectures.net/deeplearning2016_bengio_neural_networks/)]
+    * Chapter 10 of Deep Learning Book [[pdf](http://www.deeplearningbook.org/contents/rnn.html)]
+* Unsupervised Learning
+ * Chapter 20 of Deep Learning Book [[pdf](http://www.deeplearningbook.org/contents/generative_models.html)]
+ * Ruslan Salakhutdinov's lecture @ DLSS 2016 [[slides](https://drive.google.com/file/d/0B_wzP_JlVFcKYXZKTkJWUWE2NjA/view)] [[video](http://videolectures.net/deeplearning2016_salakhutdinov_generative_models/)]
