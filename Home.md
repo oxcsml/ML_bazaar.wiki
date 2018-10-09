@@ -7,9 +7,9 @@ Most meetings take place on **Fridays** at the Department of Statistics [St Gile
 Time | Meeting|            Topic                |
 |----------------|-----------------|-----------------------------|
 |**Week of**| **Oct 8 - Oct 12** ||
-|F 1030-12| [[Bayesian Nonparametrics]]  |  |
+|F 10:30-12| [[Bayesian Nonparametrics]]  |  |
 |F 12-1| [[Lunch talks]]| |
-|F 1-230| [[Deep Learning and Probabilistic Inference]]  |Riemannian Geometry of Deep Generative Models|
+|F 1-2:30| [[Deep Learning and Probabilistic Inference]]  |Riemannian Geometry of Deep Generative Models|
 |F 4-5| Talk by Francis Bach in L1 of Mathematical Institute |
 
 Other machine learning meetings across Oxford:
