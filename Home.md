@@ -7,14 +7,10 @@ Most meetings take place on **Fridays** at the Department of Statistics [St Gile
 Time | Meeting|            Topic                |
 |----------------|-----------------|-----------------------------|
 |**Week of**| **Oct 8 - Oct 12** ||
-|F 1030-12| [[Bayesian Nonparametrics]]  |Ghosal and van der Vaart  |
+|F 1030-12| [[Bayesian Nonparametrics]]  |  |
 |F 12-1| [[Lunch talks]]| |
-|F 100-230| [[Kernel Methods]]  | |
 |F 100-230| [[Deep Learning and Probabilistic Inference]]  | |
-|F 330-430| [[Seminar]]||
-
-There are a number of additional meetings as well:
-* Probabilistic and unsupervised learning Gatsby course (Adam Foster)(http://www.gatsby.ucl.ac.uk/teaching/courses/ml1/)
+|F 400-500| Talk by Francis Bach in L1 of Mathematical Institute |
 
 Other machine learning meetings across Oxford:
 * Deep Reinforcement Learning reading group (CS)
