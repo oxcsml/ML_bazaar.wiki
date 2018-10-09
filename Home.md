@@ -10,7 +10,7 @@ Time | Meeting|            Topic                |
 |F 1030-12| [[Bayesian Nonparametrics]]  |Ghosal and van der Vaart  |
 |F 12-1| [[Lunch talks]]| |
 |F 100-230| [[Kernel Methods]]  | |
-|F 100-230| [[Deep Learning & Probabilistic Inference]]  | |
+|F 100-230| [[Deep Learning and Probabilistic Inference]]  | |
 |F 330-430| [[Seminar]]||
 
 There are a number of additional meetings as well:
