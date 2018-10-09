@@ -6,18 +6,11 @@ Most meetings take place on **Fridays** at the Department of Statistics [St Gile
   
 Time | Meeting|            Topic                |
 |----------------|-----------------|-----------------------------|
-|**Week of**| **Apr 30-May 04** ||
-|Th 1030-12| [[Optimization]] ||
-|F 11-12| [[Probabilistic Inference]]   | [Review on disentanglement](https://arxiv.org/abs/1802.05983)  |
-|F 1030-12| [[Bayesian Nonparametrics]]  |Ghosal and van der Vaart  |
-|F 12-1| [[Lunch talks]]| |
-|F 130-230| [[Deep Learning]]  |[A Likelihood-Free Inference Framework for Population Genetic Data using Exchangeable Neural Networks](https://arxiv.org/abs/1802.06153)|
-|F 330-430| [[Seminar]]||
-|**Week of**| **May 07-May 11** ||
-|Th 1030-12| [[Optimization]] ||
+|**Week of**| **Oct 8 - Oct 12** ||
 |F 1030-12| [[Bayesian Nonparametrics]]  |Ghosal and van der Vaart  |
 |F 12-1| [[Lunch talks]]| |
 |F 100-230| [[Kernel Methods]]  | |
+|F 100-230| [[Deep Learning & Probabilistic Inference]]  | |
 |F 330-430| [[Seminar]]||
 
 There are a number of additional meetings as well:
