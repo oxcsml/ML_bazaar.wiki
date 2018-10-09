@@ -3,7 +3,7 @@ This reading groups a merged of the [Probabilistic Inference](https://github.com
 
 The meetings are usually held in the 1st floor meeting room (1.13). We'll meet on a weekly basis on Fridays 1pm-2.30pm.
 
-Organisers: Emile & Hyunjik
+Organisers: Emile, Hyunjik and Adam
 
 ## MT 2018
 | Date           | Presenter   | Topic                  | Materials |
