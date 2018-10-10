@@ -41,6 +41,7 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 06/07/2018 | Everyone | ICML 2018 |https://icml.cc/Conferences/2018/Schedule?type=Poster|
 | 27/07/2018 | Giuseppe | Knapik, Salomond 2014 | https://arxiv.org/abs/1407.0335 |
 | 21/09/2018 | François | Krzakal et al. 2013 | http://www.pnas.org/content/pnas/early/2013/11/22/1312486110.full.pdf |
+| 12/10/2018 | Giuseppe | Corff et al. 2018 | https://arxiv.org/abs/1808.08104 |
 
 ## Topic
 
