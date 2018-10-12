@@ -14,10 +14,14 @@ Organisers: Emile, Adam F, Hyunjik, Yee Whye
 ## Plans
 
 Topics and papers:
+* mutual information estimation (adamfoster to suggest)
 * Doubly Reparameterised gradients (George Tucker, Chris Maddison et al)
 * Implicit Reparameterisation Trick (Figuernov et al)
+* invariances (Ben to give tutorial on this)
+* normalising flows and glows (joost, antony, adamgolinski)
+* natural gradient and kfac (emile)
+* neural processes and meta-learning
 * ICLR submissions overview
-* 
 
 Guest speakers:
 * Sam Smith
