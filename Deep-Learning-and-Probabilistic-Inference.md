@@ -1,9 +1,9 @@
 This reading groups a merged of the [Probabilistic Inference](https://github.com/oxmlcs/ML_bazaar/wiki/Probabilistic-Inference) and [Deep Learning](https://github.com/oxmlcs/ML_bazaar/wiki/Deep-Learning) reading groups.
 
 
-The meetings are usually held in the 1st floor meeting room (1.13). We'll meet on a weekly basis on Fridays 1pm-2.30pm.
+The meetings are held in LG.05 seminar room on lower ground floor. We'll meet on a weekly basis on Fridays 1pm-2.30pm.
 
-Organisers: Emile, Hyunjik and Adam
+Organisers: Emile, Yee Whye
 
 ## MT 2018
 | Date           | Presenter   | Topic                  | Materials |
@@ -11,7 +11,20 @@ Organisers: Emile, Hyunjik and Adam
 |12/10/2018|Emile| Riemannian Geometry of deep generative models | [Paper](https://arxiv.org/abs/1710.11379) |
 |19/10/2018|TBD| TBD | TBD |
 
-## Suggested papers:
+## Plans
+
+Topics and papers:
+* Doubly Reparameterised gradients (George Tucker, Chris Maddison et al)
+* Implicit Reparameterisation Trick (Figuernov et al)
+* ICLR submissions overview
+* 
+
+Guest speakers:
+* Sam Smith
+* Michalis Titsias
+
+Ideas:
+* Multitask learning as Multi-objective optimization
 
 
 ## Introductory material:
