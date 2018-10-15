@@ -9,7 +9,8 @@ Organisers: Emile, Adam F, Hyunjik, Yee Whye
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |12/10/2018|Emile| Riemannian Geometry of deep generative models | [Paper](https://arxiv.org/abs/1710.11379) |
-|19/10/2018|TBD| TBD | TBD |
+|19/10/2018|Adam F| Mutual Information Estimation |[Paper](https://arxiv.org/pdf/1801.04062.pdf) |
+|26/10/2018|TBD| ICLR reviews ? |  |
 
 ## Plans
 
