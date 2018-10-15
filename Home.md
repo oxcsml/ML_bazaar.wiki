@@ -9,7 +9,7 @@ Time | Meeting|            Topic                |
 |**Week of**| **Oct 15 - Oct 19** ||
 |F 10:30-12| [[Bayesian Nonparametrics]]  |  |
 |F 12-1| [[Lunch talks]]| |
-|F 1-2:30| [[Deep Learning and Probabilistic Inference]]  |Mutual Information estimations|
+|F 1-2:30| [[Deep Learning and Probabilistic Inference]]  |Mutual Information estimation|
 |**Week of**| **Oct 8 - Oct 12** ||
 |F 10:30-12| [[Bayesian Nonparametrics]]  |  |
 |F 12-1| [[Lunch talks]]| |
