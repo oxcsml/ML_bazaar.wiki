@@ -3,9 +3,13 @@ Welcome to the ML bazaar wiki!
 Below is the schedule for the upcoming weekly meetings of the [Statistical Machine Learning](http://csml.stats.ox.ac.uk/learning/) research group.
 
 Most meetings take place on **Fridays** at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB).
-  
+ 
 Time | Meeting|            Topic                |
 |----------------|-----------------|-----------------------------|
+|**Week of**| **Oct 15 - Oct 19** ||
+|F 10:30-12| [[Bayesian Nonparametrics]]  |  |
+|F 12-1| [[Lunch talks]]| |
+|F 1-2:30| [[Deep Learning and Probabilistic Inference]]  |Mutual Information estimations|
 |**Week of**| **Oct 8 - Oct 12** ||
 |F 10:30-12| [[Bayesian Nonparametrics]]  |  |
 |F 12-1| [[Lunch talks]]| |
