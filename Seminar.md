@@ -14,7 +14,7 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 05 October 2018 | 3:30pm | __large lecture theatre__ | [Song Liu](http://allmodelsarewrong.net/) [Bristol] | Model Inference with Stein Density Ratio Estimation |
-| 19 October 2018 | 3:30pm | __small lecture theatre__ | [Anthony Caterini / Lawrence Middleton] [Oxford] | Hamiltonian Variational Auto-Encoder / Parallelising particle MCMC through exact estimation |
+| 19 October 2018 | 3:30pm | __small lecture theatre__ | Anthony Caterini / Lawrence Middleton [Oxford] | Hamiltonian Variational Auto-Encoder / Parallelising particle MCMC through exact estimation |
 
 ## Previous talks
 
