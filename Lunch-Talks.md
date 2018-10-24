@@ -8,6 +8,7 @@ Tsars: Yee Whye, Ben
 |----------------|-------------|------------------------|-----------|
 || **Michaelmas** || |
 26/10/2018 | Emile Mathieu | Paris Commune 1871 | |
+2/11/2018 | Chris Maddison | Octopus Intelligence | |
 
 
 ### Guidance notes:
