@@ -1,12 +1,35 @@
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:00**.
  
-Tsar: Yee Whye
+Tsars: Yee Whye, Ben
 
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 || **Michaelmas** || |
+26/10/2018 | Emile Mathieu | Paris Commune 1871 | |
+
+
+### Guidance notes:
+* should be 20-30 min
+* topic: not technical and of broad interest
+* can be funny/off tangent/not about research
+* can be on topics outside of machine learning (science, technology, politics)
+* can use the screen, or just the whiteboard, or neither
+* If you find you cannot give a talk at your allocated date, try switching with others.
+* If you would like to discuss with somebody, or give a dry run, please contact Ben, Yee Whye, or Dino a few days/week in advance and we can meet to discuss.
+
+## Potential/future topics:
+* [Unbiased Markov chain Monte Carlo with couplings](https://arxiv.org/abs/1708.03625)  by Pierre E. Jacob, John O'Leary, Yves F. Atchadé. (Marco to present)
+* Chris on Men on Mars
+* Leon on logical fashion 
+* Uber michaelangelo? pyro?
+* DeepMind white paper on Neuroscience and AI
+* Neil Lawrence on Living Together: Mind and Machine Intelligence.
+
+## Past presentations:
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
 | 27/10/2017 | Yee Whye | A brief history of NIPS parties | |
 | 3/11/2017 | Anthony | When do TV shows go bad? | |
 | 10/11/2017 | Sebastian (replace Jovana) | Georges Seurat | |
@@ -32,29 +55,6 @@ Tsar: Yee Whye
 | 15/6/2018 |  Qinyi  | | |
 | 22/6/2018 | AdamF | | |
 | 29/6/2018 | Stefan | | |
-
-### Guidance notes:
-* should be <= 20 min
-* not technical
-* of broad interest
-* can be funny/off tangent/not about research
-* can be on topics outside of machine learning (science, technology, politics)
-* can use the screen, or just the whiteboard, or neither
-* If you find you cannot give a talk at your allocated date, try switching with others
-* If you would like to discuss with somebody, or give a dry run, please contact me or Dino a few days/week in advance and we can meet to discuss.
-
-## Potential/future topics:
-* [Unbiased Markov chain Monte Carlo with couplings](https://arxiv.org/abs/1708.03625)  by Pierre E. Jacob, John O'Leary, Yves F. Atchadé. (Marco to present)
-* Chris on Men on Mars
-* Leon on logical fashion 
-* Uber michaelangelo? pyro?
-* DeepMind white paper on Neuroscience and AI
-* Visualising neural networks distill.pub article by Chris Olah.
-* Neil Lawrence on Living Together: Mind and Machine Intelligence.
-
-## Past presentations:
-| Date           | Presenter   | Topic                  | Materials |
-|----------------|-------------|------------------------|-----------|
 |19/01/2017|Chris J. Maddison| The Generalized Reparameterization Gradient |[Paper](https://arxiv.org/abs/1610.02287)|
 |26/01/2017|Xenia| Completely Random Measures for modelling block structured networks|[Paper](https://arxiv.org/abs/1507.02925)|
 |02/02/2017|Giuseppe| ||
