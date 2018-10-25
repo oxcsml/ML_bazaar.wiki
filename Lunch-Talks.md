@@ -9,7 +9,33 @@ Tsars: Yee Whye, Ben
 || **Michaelmas** || |
 26/10/2018 | Emile Mathieu | Paris Commune 1871 | |
 2/11/2018 | Chris Maddison | Octopus Intelligence | |
-
+9/11/2018 | Tom Rainforth | | |
+16/11/2018 | Ben Bloem-Reddy | | |
+23/11/2018 | Giuseppe Di Benedetto | | |
+30/11/2018 | Fadhel Ayed | | |
+11/1/2019 | Anthony Caterini | | |
+25/1/2019 | Juho Lee | | |
+1/2/2019 | Yuan Zhou | | |
+8/2/2019 | David Rindt | | |
+15/2/2019 | Qinyi Zhang | | |
+22/2/2019 | Xenia Miscouridou | | |
+1/3/2019 | Jean-Francois Ton | | |
+8/3/2019 | Dominic Richards | | |
+15/3/2019 | Jean-Francois Ton | | |
+22/3/2019 | Zhu Li | | |
+29/3/2019 | Emilien Dupont | | |
+5/4/2019 | Adam Golinski | | |
+12/4/2019 | Adam Foster | | |
+19/4/2019 | Bradley Gram-Hansen | | |
+26/4/2019 | Leon Law | | |
+10/5/2019 | Adam Kosiorek | | |
+17/5/2019 | Tim Rudner | | |
+24/5/2019 | Aaron Jin Xu | | |
+31/5/2019 | Frauke Harms | | |
+7/6/2019 | Robert Hu | | |
+14/6/2019 | Aidan Gomez | | |
+21/6/2019 | Joost van Amersfoort | | |
+28/6/2019 | Charline Le Lan | | |
 
 ### Guidance notes:
 * should be 20-30 min
