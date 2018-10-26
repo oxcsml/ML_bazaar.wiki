@@ -16,7 +16,11 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 05 October 2018 | 3:30pm | __large lecture theatre__ | [Song Liu](http://allmodelsarewrong.net/) [Bristol] | Model Inference with Stein Density Ratio Estimation |
 | 19 October 2018 | 3:30pm | __small lecture theatre__ | Anthony Caterini / Lawrence Middleton [Oxford] | Hamiltonian Variational Auto-Encoder / Parallelising particle MCMC through exact estimation |
 | 26 October 2018 | 3:30pm | __small lecture theatre__ | Chris Maddison [Oxford] | Hamiltonian Descent Methods |
-| 2 November 2018 | 3:30pm | __TBA__ | Alexander Lvovsky [Oxford] | TBA |
+| 2 November 2018 | 3:30pm | __small lecture theatre__ | Alexander Lvovsky [Oxford] | Quantum optical Ising machines and their simulators for annealing and machine learning |
+| 9 November 2018 | 3:30pm | TBD | Aapo Hyvarinen [Gatsby] | Nonlinear independent component analysis: A principled framework for unsupervised deep learning |
+| 16 November 2018 | 3:30pm | __small lecture theatre__ | Brooks Paige [Turing] | TBD |
+| 23 November 2018 | 3:30pm | TBD | Ricardo Silva [UCL] | TBD |
+| 30 November 2018 | __1:30pm__ | TBD | Yi Yu [Bristol] | Optimal Change Point Detection and Localization in Sparse Dynamic Networks |
 
 ## Previous talks
 
