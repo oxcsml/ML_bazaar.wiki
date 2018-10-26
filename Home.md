@@ -12,7 +12,7 @@ Time | Meeting|            Topic                |
 |F 12-1| [[Lunch talks]]| |
 |F 1-2:30| [[Deep Learning and Probabilistic Inference]]  |Mutual Information estimation|
 |**Week of**| **Oct 8 - Oct 12** ||
-|T 12-1| [[Bayesian Nonparametrics]]  |  |
+|F 10:30-12| [[Bayesian Nonparametrics]]  |  |
 |F 12-1| [[Lunch talks]]| |
 |F 1-2:30| [[Deep Learning and Probabilistic Inference]]  |Riemannian Geometry of Deep Generative Models|
 |F 4-5| Talk by Francis Bach in L1 of Mathematical Institute |
