@@ -43,6 +43,12 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 21/09/2018 | François | Krzakal et al. 2013 | http://www.pnas.org/content/pnas/early/2013/11/22/1312486110.full.pdf |
 | 12/10/2018 | Giuseppe | Corff et al. 2018 | https://arxiv.org/abs/1808.08104 |
 | 18/10/2018 | Juho | Rosinski 2001 | http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.606.8241&rep=rep1&type=pdf |
+| 01/11/2018 | Francesca | Huggins et al. 2018 | https://arxiv.org/abs/1806.10234 |
+| 08/11/2018 | Sonia | TBD | TBD |
+| 15/11/2018 | François | TBD | TBD |
+| 22/11/2018 | Judith | TBD | TBD |
+| 29/11/2018 | Cian | TBD | TBD | 
+| 06/12/2018 | Fadhel | TBD | TBD |
 
 ## Topic
 
