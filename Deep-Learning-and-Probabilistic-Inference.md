@@ -11,8 +11,8 @@ Organisers: Emile, Adam F, Hyunjik, Yee Whye
 |12/10/2018|Emile| Riemannian Geometry of deep generative models | [Paper](https://arxiv.org/abs/1710.11379) |
 |19/10/2018|Adam F| Mutual Information Estimation |[Paper](https://arxiv.org/pdf/1801.04062.pdf) |
 |26/10/2018|| ICLR reviews|  |
-|2/11/2018|Hyunjik| Attentive Neural Processes|  |
-|9/11/2018|Jin & Emilien| Reparameterised gradients|  |
+|2/11/2018|Hyunjik| Attentive Neural Processes| [Paper](https://openreview.net/forum?id=SkE6PjC9KX) |
+|9/11/2018|Jin & Emilien| Reparameterised gradients||
 
 ## Plans
 
