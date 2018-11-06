@@ -13,19 +13,19 @@ Organisers: Emile, Adam F, Hyunjik, Yee Whye
 |26/10/2018|| ICLR reviews|  |
 |2/11/2018|Hyunjik| Attentive Neural Processes| [Paper](https://openreview.net/forum?id=SkE6PjC9KX) |
 |9/11/2018|Jin & Emilien| Reparameterised gradients|
-|16/11/2018|Hyeonwoo Noh| TBA||
+|16/11/2018|Hyeonwoo Noh| TBA|
+|23/11/2018| TBD | TBD|
+|30/11/2018| TBD | TBD||
 
 ## Plans
 
 Topics and papers:
-* mutual information estimation (adamfoster to suggest)
-* Doubly Reparameterised gradients (George Tucker, Chris Maddison et al)
-* Implicit Reparameterisation Trick (Figuernov et al)
 * invariances (Ben to give tutorial on this)
 * normalising flows and glows (joost, antony, adamgolinski)
 * natural gradient and kfac (emile)
-* neural processes and meta-learning
-* ICLR submissions overview
+* Sinkhorn Divergence (with review of distances for measure fitting: MLE, OT, MMD)
+* meta-learning
+* ICML 2019 submissions overview
 
 Guest speakers:
 * Sam Smith
