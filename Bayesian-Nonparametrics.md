@@ -3,8 +3,8 @@ In the BNP meetings, we will alternate one week reading the new book on BNP by G
 The meetings on the book will overlap with the topical meetings on deep learning, while for those on papers there won't be any overlapping with other reading groups.
 
 
-* **When?** Every Fridays **10.30am-noon** 
-* **Where?** Department of Statistics, third floor meeting room
+* **When?** Every Thursdays **12.00pm-13:00pm** 
+* **Where?** Department of Statistics, usually the first floor meeting room
 
 
 ## Schedule
