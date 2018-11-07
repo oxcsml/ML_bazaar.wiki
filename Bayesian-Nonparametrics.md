@@ -44,7 +44,7 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 12/10/2018 | Giuseppe | Corff et al. 2018 | https://arxiv.org/abs/1808.08104 |
 | 18/10/2018 | Juho | Rosinski 2001 | http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.606.8241&rep=rep1&type=pdf |
 | 01/11/2018 | Francesca | Huggins et al. 2018 | https://arxiv.org/abs/1806.10234 |
-| 08/11/2018 | Sonia | TBD | TBD |
+| 08/11/2018 | Sonia | Caldarelli et al. 2013, Aletti et al. 2017 | https://journals.aps.org/pre/abstract/10.1103/PhysRevE.87.020106, https://projecteuclid.org/euclid.aoap/1513328714 |
 | 15/11/2018 | François | TBD | TBD |
 | 22/11/2018 | Judith | TBD | TBD |
 | 29/11/2018 | Cian | TBD | TBD | 
