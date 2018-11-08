@@ -13,7 +13,7 @@ Organisers: Emile, Adam F, Hyunjik, Yee Whye
 |26/10/2018|| ICLR reviews|  |
 |2/11/2018|Hyunjik| Attentive Neural Processes| [Paper](https://openreview.net/forum?id=SkE6PjC9KX) |
 |9/11/2018|Jin & Emilien| Reparameterised gradients|
-|16/11/2018|Hyeonwoo Noh| TBA|
+|16/11/2018|Hyeonwoo Noh| Transfer Learning | [Paper1](http://proceedings.mlr.press/v80/sun18a.html)&[Paper2](https://arxiv.org/abs/1810.02358)
 |23/11/2018| TBD | TBD|
 |30/11/2018| TBD | TBD||
 
