@@ -18,7 +18,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 26 October 2018 | 3:30pm | __small lecture theatre__ | Chris Maddison [Oxford] | Hamiltonian Descent Methods |
 | 2 November 2018 | 3:30pm | __small lecture theatre__ | Alexander Lvovsky [Oxford] | Quantum optical Ising machines and their simulators for annealing and machine learning |
 | 9 November 2018 | 3:30pm | __large lecture theatre__ | Aapo Hyvarinen [Gatsby] | Nonlinear independent component analysis: A principled framework for unsupervised deep learning |
-| 16 November 2018 | 3:30pm | TBD | Brooks Paige [Turing] | TBD |
+| 16 November 2018 | 3:30pm | __large lecture theatre__ | Brooks Paige [Turing] | Semi-interpretable probabilistic models |
 | 23 November 2018 | 3:30pm | TBD | Ricardo Silva [UCL] | TBD |
 | 30 November 2018 | __1:30pm__ | TBD | Yi Yu [Bristol] | Optimal Change Point Detection and Localization in Sparse Dynamic Networks |
 
