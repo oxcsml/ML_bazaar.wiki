@@ -9,8 +9,8 @@ Tsars: Yee Whye, Ben
 || **Michaelmas** || |
 26/10/2018 | Emile Mathieu | Paris Commune 1871 | |
 2/11/2018 | Chris Maddison | Octopus Intelligence | |
-9/11/2018 | Tom Rainforth | | |
-16/11/2018 | Ben Bloem-Reddy | | |
+9/11/2018 | Tom Rainforth | NIPS Reviewing Experiment | |
+16/11/2018 | Ben Bloem-Reddy | Culture and Objectives in Stats and ML | |
 23/11/2018 | Giuseppe Di Benedetto | | |
 30/11/2018 | Fadhel Ayed | | |
 11/1/2019 | Anthony Caterini | | |
