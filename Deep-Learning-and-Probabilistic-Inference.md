@@ -14,7 +14,7 @@ Organisers: Emile, Adam F, Hyunjik, Yee Whye
 |2/11/2018|Hyunjik| Attentive Neural Processes| [Paper](https://openreview.net/forum?id=SkE6PjC9KX) |
 |9/11/2018|Jin, Charline & Emilien| Reparameterised gradients| Papers: [rebar](https://arxiv.org/abs/1703.07370), [implicit](https://arxiv.org/abs/1805.08498), [doubly-reparameterised](https://arxiv.org/abs/1810.04152)
 |16/11/2018|Hyeonwoo Noh| Transfer Learning | [Paper1](http://proceedings.mlr.press/v80/sun18a.html)&[Paper2](https://arxiv.org/abs/1810.02358)
-|23/11/2018| TBD | TBD|
+|23/11/2018| Several | NIPS 2018 OxCSML accepted papers |
 |30/11/2018| TBD | TBD||
 
 ## Plans
