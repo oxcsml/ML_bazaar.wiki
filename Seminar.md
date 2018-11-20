@@ -19,7 +19,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2 November 2018 | 3:30pm | __small lecture theatre__ | Alexander Lvovsky [Oxford] | Quantum optical Ising machines and their simulators for annealing and machine learning |
 | 9 November 2018 | 3:30pm | __large lecture theatre__ | Aapo Hyvarinen [Gatsby] | Nonlinear independent component analysis: A principled framework for unsupervised deep learning |
 | 16 November 2018 | 3:30pm | __large lecture theatre__ | Brooks Paige [Turing] | Semi-interpretable probabilistic models |
-| 23 November 2018 | 3:30pm | TBD | Ricardo Silva [UCL] | TBD |
+| 23 November 2018 | 3:30pm | __large lecture theatre__ | Ricardo Silva [UCL] | Neural Networks and Graphical Models for Constructing and Fitting Cumulative Distribution Functions |
 | 30 November 2018 | __1:30pm__ | TBD | Yi Yu [Bristol] | Optimal Change Point Detection and Localization in Sparse Dynamic Networks |
 
 ## Previous talks
