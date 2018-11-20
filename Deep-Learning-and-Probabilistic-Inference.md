@@ -23,7 +23,7 @@ Topics and papers:
 * invariances (Ben to give tutorial on this)
 * normalising flows and glows (joost, antony, adamgolinski)
 * natural gradient and kfac (emile)
-* Sinkhorn Divergence (with review of distances for measure fitting: MLE, OT, MMD)
+* Distances between measures: f-divergence, OT, Sinkhorn, MMD
 * meta-learning
 * ICML 2019 submissions overview
 
