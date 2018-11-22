@@ -11,7 +11,7 @@ Tsars: Yee Whye, Ben
 2/11/2018 | Chris Maddison | Octopus Intelligence | |
 9/11/2018 | Tom Rainforth | NIPS Reviewing Experiment | |
 16/11/2018 | Ben Bloem-Reddy | Culture and Objectives in Stats and ML | [Slides](http://www.stats.ox.ac.uk/~bloemred/assets/slides/stats-ml-lunch-talk.pdf) |
-23/11/2018 | Giuseppe Di Benedetto | | |
+23/11/2018 | Bradley Gram-Hansen | AI for social good | |
 30/11/2018 | Fadhel Ayed | | |
 11/1/2019 | Anthony Caterini | | |
 25/1/2019 | Juho Lee | | |
@@ -26,7 +26,7 @@ Tsars: Yee Whye, Ben
 29/3/2019 | Emilien Dupont | | |
 5/4/2019 | Adam Golinski | | |
 12/4/2019 | Adam Foster | | |
-19/4/2019 | Bradley Gram-Hansen | | |
+19/4/2019 | Giuseppe Di Benedetto | | |
 26/4/2019 | Leon Law | | |
 10/5/2019 | Adam Kosiorek | | |
 17/5/2019 | Tim Rudner | | |
