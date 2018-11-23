@@ -19,7 +19,6 @@ Tsars: Yee Whye, Ben
 8/2/2019 | David Rindt | | |
 15/2/2019 | Qinyi Zhang | | |
 22/2/2019 | Xenia Miscouridou | | |
-1/3/2019 | Jean-Francois Ton | | |
 8/3/2019 | Dominic Richards | | |
 15/3/2019 | Jean-Francois Ton | | |
 22/3/2019 | Zhu Li | | |
