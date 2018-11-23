@@ -15,7 +15,7 @@ Organisers: Emile, Adam F, Hyunjik, Yee Whye
 |9/11/2018|Jin, Charline & Emilien| Reparameterised gradients| Papers: [rebar](https://arxiv.org/abs/1703.07370), [implicit](https://arxiv.org/abs/1805.08498), [doubly-reparameterised](https://arxiv.org/abs/1810.04152)
 |16/11/2018|Hyeonwoo Noh| Transfer Learning | [Paper1](http://proceedings.mlr.press/v80/sun18a.html)&[Paper2](https://arxiv.org/abs/1810.02358)
 |23/11/2018| Several | NIPS 2018 OxCSML accepted papers |
-|30/11/2018| TBD | TBD||
+|30/11/2018| Several | NIPS 201 accepted papers ||
 
 ## Plans
 
@@ -23,7 +23,7 @@ Topics and papers:
 * invariances (Ben to give tutorial on this)
 * normalising flows and glows (joost, antony, adamgolinski)
 * natural gradient and kfac (emile)
-* Distances between measures: f-divergence, OT, Sinkhorn, MMD
+* Distances between measures (f-divergence, OT, Sinkhorn, MMD) and their properties: [f-GAN](https://www.semanticscholar.org/paper/f-GAN%3A-Training-Generative-Neural-Samplers-using-Nowozin-Cseke/6a4291dd236edde57558206981ecf0cbf5123804), [Wasserstein GAN](https://arxiv.org/pdf/1701.07875.pdf), [Learning Generative Models with Sinkhorn Divergences](https://arxiv.org/abs/1706.00292), [Parametric Adversarial Divergences are Good Task Losses for Generative Modeling](https://arxiv.org/abs/1708.02511), [Approximation and Convergence Properties of Generative Adversarial Learning](arxiv.org/abs/1705.08991v1)
 * meta-learning
 * ICML 2019 submissions overview
 
