@@ -33,10 +33,10 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 02/03/2018 | Juho |   Lee, James, Choi 2016. Lee et al. 2017 | https://arxiv.org/pdf/1702.08239.pdf  http://mlg.postech.ac.kr/~stonecold/papers/nips2016.pdf |
 | 09/03/2018 | Marco | Durante, Dunson, Vogelstein 2017 | https://amstat.tandfonline.com/doi/pdf/10.1080/01621459.2016.1219260?needAccess=true |
 | 13/04/2018 | Francois | scale-free networks and degree distributions | |
-| 27/04/2018 | Fadehl | Zhang, Gao 2018 | https://arxiv.org/pdf/1712.02519.pdf |
+| 27/04/2018 | Fadhel | Zhang, Gao 2018 | https://arxiv.org/pdf/1712.02519.pdf |
 | 11/05/2018 | Judith | Jordan, Lee, Yang 2018 | https://arxiv.org/abs/1605.07689 |
 | 25/05/2018 | Juho | Bollobas, Janson, Riordan 2006 | https://arxiv.org/abs/math/0504589 |
-| 01/06/2018 | Fadehl | on the missing mass estimation | |
+| 01/06/2018 | Fadhel | on the missing mass estimation | |
 | 22/06/2018 | Xenia | Chen et al. 2013. Foti et al. 2012 | http://proceedings.mlr.press/v28/chen13i.pdf https://arxiv.org/pdf/1211.4753.pdf|
 | 06/07/2018 | Everyone | ICML 2018 |https://icml.cc/Conferences/2018/Schedule?type=Poster|
 | 27/07/2018 | Giuseppe | Knapik, Salomond 2014 | https://arxiv.org/abs/1407.0335 |
@@ -50,8 +50,23 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 29/11/2018 | Cian | TBD | TBD | 
 | 06/12/2018 | Fadhel | TBD | TBD |
 
-## Topic
+## Potential papers/topics/books
 
+* Chao Gao and Zongmin Ma. Minimax Rates in Network Analysis: Graphon Estimation, Community Detection and Hypothesis Testing. Nov. 2018. https://arxiv.org/pdf/1811.06055.pdf
+* Chao Gao, Jiyi Liu, Yuan Yao, Weizhi Zhu. Robust Estimation and Generative Adversarial Nets. Oct. 2018. https://arxiv.org/pdf/1810.02030.pdf
+* Barthelmé, S., and Chopin, N. The Poisson transform for unnormalised statistical models. Statistical Computing, 2015. https://arxiv.org/pdf/1406.2839.pdf
+* Jim Griffin and Fabrizio Leisen. Modelling and Computation Using NCoRM Mixtures for Density Regression. Bayesian Analysis 2018. https://projecteuclid.org/download/pdfview_1/euclid.ba/1508983454
+* S. Xiao et al. Wasserstein Learning of Deep Generative Point Process Models. NIPS 2017. https://papers.nips.cc/paper/6917-wasserstein-learning-of-deep-generative-point-process-models
+* M. Farajtabar et al. Fake News Mitigation via Point Process Based Intervention. ICML 2017.  https://arxiv.org/pdf/1703.07823.pdf
+* V. Veitch, M. Austern, W. Zhou, D. Blei. Empirical Risk Minimization and Stochastic Gradient Descent for Relational Data. June 2018. https://arxiv.org/pdf/1806.10701
+* A. Bojchevski et al. NetGAN: Generating Graphs via Random Walks. ICML 2018. https://arxiv.org/pdf/1803.00816.pdf
+* K. Bringmann et al. Geometric inhomogeneous random graphs. Theoretical Computer Science. 2018. https://www.sciencedirect.com/science/article/pii/S0304397518305309
+* J. Komjathy, Bas Lodewijks. Explosion in weighted Hyperbolic Random Graphs and Geometric Inhomogeneous Random Graphs. 2018. https://arxiv.org/abs/1803.04897
+* Remco van der Hofstad, Pim van der Hoorn, Nelly Litvak, Clara Stegehuis. Limit theorems for assortativity and clustering in null models for scale-free networks. June 2018. https://arxiv.org/pdf/1712.08097.pdf
+* R. van der Hoftstad. Book on Random Graphs and Complex Networks. 
+* Last and Penrose. Book on Poisson processes.
+* Kallenberg. Book on Random measures. 
+* Resnick. Book on Extreme Values, Regular Variation and Point Processes.
 * Ghosal, Van der Vaart. Fundamentals of Nonparametric Bayesian Inference.
 * M. Zhou, S. Favaro, S. G. Walker, "Frequency of frequencies distributions and size dependent exchangeable random partitions," to appear in Journal of the American Statistical Association (Theory and Methods). 
 * Chen et al. Posterior Contraction Rates of Phylogenetic Indian Buffet Processes. Bayesian Analysis.
