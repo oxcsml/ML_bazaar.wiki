@@ -1,7 +1,7 @@
 This reading groups a merged of the [Probabilistic Inference](https://github.com/oxmlcs/ML_bazaar/wiki/Probabilistic-Inference) and [Deep Learning](https://github.com/oxmlcs/ML_bazaar/wiki/Deep-Learning) reading groups.
 
 
-The meetings are held in LG.05 seminar room on lower ground floor. We'll meet on a weekly basis on Fridays 1030-1200.
+The meetings are held in LG.05 seminar room (or LG.03) on lower ground floor. We'll meet on a weekly basis on Fridays 1030-1200.
 
 Organisers: Emile, Adam F, Hyunjik, Yee Whye
 
