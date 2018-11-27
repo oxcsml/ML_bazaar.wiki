@@ -42,9 +42,10 @@ Sessions (To be updated):
      * Wasserstein space (metric space) - weak topology
      * Wasserstein metric tensor and the density space
 
-- Gradient flow in the Wasserstein metric ?
+- Gradient flow in probability measures spaces
      * Gradient flows
      * Discretization
+     * Fisher-Rao gradient flow
      * Wasserstein gradient flows
 
 Ressources:
