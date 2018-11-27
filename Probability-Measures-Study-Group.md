@@ -63,3 +63,7 @@ Ressources:
 
 * Space of probability measure:
   - [slides](https://math.berkeley.edu/~lott/lottsinger.pdf)
+
+* Gradient flows:
+   - [Gradient Flows in Metric Spaces and in the Spaces
+of Probability Measures](https://www-dimat.unipv.it/savare/research/optimal_transportation/Introduction.pdf)
