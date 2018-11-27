@@ -46,7 +46,7 @@ Sessions (To be updated):
      * Sample complexity
      * Deep Generative Models Fitting
 
-References:
+Ressources:
 - [Introduction to OT (gold!)](https://optimaltransport.github.io/slides/)
 - [NIPS 2017 OT workshop](http://otml17.marcocuturi.net/schedule/)
 - [Computational Optimal Transport](https://arxiv.org/abs/1803.00567)
