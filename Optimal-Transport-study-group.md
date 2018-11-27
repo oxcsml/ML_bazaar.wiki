@@ -1,14 +1,8 @@
-# Optimal Transport (OT) study group
-## Geometry, optimisation and applications in Machine Learning
+# Geometry in Machine Learning study group
+## Optimal Transport, optimisation and applications
 
 Organisers:
 Adam & Emile ?
-
-Abstract:
-
-Optimal transport (OT) provides a powerful and flexible way to compare probability measures, of all shapes: absolutely continuous, degenerate, or discrete. This includes of course point clouds, histograms of features, and more generally datasets, parametric densities or generative models. Originally proposed by Monge in the eighteenth century, this theory later led to Nobel Prizes for Koopmans and Kantorovich as well as Villani’s Fields Medal in 2010.
-After having attracted the interest of mathematicians for several years, OT has recently reached the machine learning community, because it can now tackle (both in theory and numerically) challenging learning scenarios, including for instance dimensionality reduction and structured prediction problems that involve histograms or point clouds, and estimation of parametric densities or generative models in highly degenerate / high-dimensional problems.
-
 
 Sessions (To be updated):
 
@@ -24,27 +18,26 @@ Sessions (To be updated):
      * Equivalence between formulations, existence, uniqueness
      * Real line case
 
-3. Computational Optimal Transport
-     * Linear Programming
-     * Semi-discrete
-     * Entropy regularisation: Sinkhorn
-
-4. Geometry of Optimal Transport
+3. Geometry of Optimal Transport
      * Refreshing on Riemannian geometry: Gauss/sectional/Ricci curvature (analytic & synthetic), tangent space, metric tensor
      * Fisher-Rao (information) geometry of parametric densities
      * Wasserstein metric tensor and the density space
 
-5. Gradient flow in the Wasserstein metric
+4. Gradient flow in the Wasserstein metric
      * Gradient flows
      * Discretization
      * Wasserstein gradient flows
 
-6. Density fitting
+5. Density fitting
      * Weak vs strong convergence
      * Csiszar Divergences -  Metrization of topology
      * Loss Functions for Measures
      * Sample complexity
      * Deep Generative Models Fitting
+
+6. Optimisation on manifold
+     * geodetically convex / strongly convex / Lipschitz / smooth
+     * First-order / Nesterov acceleration
 
 Ressources:
 - [Introduction to OT (gold!)](https://optimaltransport.github.io/slides/)
