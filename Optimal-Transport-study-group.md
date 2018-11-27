@@ -1,5 +1,5 @@
 # Optimal Transport (OT) study group
-## G# eometry, optimisation and applications in Machine Learning
+## Geometry, optimisation and applications in Machine Learning
 
 Organisers:
 Adam & Emile ?
