@@ -1,4 +1,3 @@
-# Geometry in Machine Learning study group
 ## Optimal Transport, optimisation and applications
 
 Organisers:
