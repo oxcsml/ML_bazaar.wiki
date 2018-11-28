@@ -47,7 +47,7 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 08/11/2018 | Sonia | Caldarelli et al. 2013, Aletti et al. 2017 | https://journals.aps.org/pre/abstract/10.1103/PhysRevE.87.020106, https://projecteuclid.org/euclid.aoap/1513328714 |
 | 15/11/2018 | François | Voitalov et al. 2018 | https://arxiv.org/abs/1811.02071 |
 | 22/11/2018 | Judith | Gao and Lafferty 2017 | https://arxiv.org/abs/1710.00862 |
-| 29/11/2018 | Cian | TBD | TBD | 
+| 29/11/2018 | Cian | Farajtabar et al. 2017 | https://arxiv.org/abs/1703.07823 | 
 | 06/12/2018 | Fadhel | TBD | TBD |
 
 ## Potential papers/topics/books
