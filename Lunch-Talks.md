@@ -13,7 +13,7 @@ Tsars: Yee Whye, Ben
 16/11/2018 | Ben Bloem-Reddy | Culture and Objectives in Stats and ML | [Slides](http://www.stats.ox.ac.uk/~bloemred/assets/slides/stats-ml-lunch-talk.pdf) |
 23/11/2018 | Bradley Gram-Hansen | AI for social good | |
 30/11/2018 | Fadhel Ayed | | |
-11/1/2019 | Anthony Caterini | | |
+18/1/2019 | Anthony Caterini | | |
 25/1/2019 | Juho Lee | | |
 1/2/2019 | Yuan Zhou | | |
 8/2/2019 | David Rindt | | |
