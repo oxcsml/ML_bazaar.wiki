@@ -20,11 +20,17 @@ Organisers: Emile, Adam F, Hyunjik, Yee Whye
 ## Plans
 
 Topics and papers:
-* invariances (Ben to give tutorial on this)
-* normalising flows and glows (joost, antony, adamgolinski)
-* Distances between measures (f-divergence, OT, Sinkhorn, MMD) and their properties: [f-GAN](https://www.semanticscholar.org/paper/f-GAN%3A-Training-Generative-Neural-Samplers-using-Nowozin-Cseke/6a4291dd236edde57558206981ecf0cbf5123804), [Wasserstein GAN](https://arxiv.org/pdf/1701.07875.pdf), [Learning Generative Models with Sinkhorn Divergences](https://arxiv.org/abs/1706.00292), [Parametric Adversarial Divergences are Good Task Losses for Generative Modeling](https://arxiv.org/abs/1708.02511), [Approximation and Convergence Properties of Generative Adversarial Learning](arxiv.org/abs/1705.08991v1)
-* meta-learning
-* ICML 2019 submissions overview
+* ICML 2019 submissions (AdamG, Emile, Edwin, Bradley (later))
+* invariances (Ben to give tutorial on this) 
+* Mike Osborne's students to give talks (Tom)
+* GraphNNs
+* normalising flows and glows (joost, antony, adamgolinski, adamkosiorek), revnets
+* neural ODE, FFJORD (Emilien)
+* Distances between measures (Emile, Xenia, Antony, AdamK) (f-divergence, OT, Sinkhorn, MMD) and their properties: [f-GAN](https://www.semanticscholar.org/paper/f-GAN%3A-Training-Generative-Neural-Samplers-using-Nowozin-Cseke/6a4291dd236edde57558206981ecf0cbf5123804), [Wasserstein GAN](https://arxiv.org/pdf/1701.07875.pdf), [Learning Generative Models with Sinkhorn Divergences](https://arxiv.org/abs/1706.00292), [Parametric Adversarial Divergences are Good Task Losses for Generative Modeling](https://arxiv.org/abs/1708.02511), [Approximation and Convergence Properties of Generative Adversarial Learning](arxiv.org/abs/1705.08991v1)
+* meta-learning, neural processes (Jef, Jin)
+* Likelihood-free inference (AdamF, Bradley)
+* State-space models and TDVAE (AdamK)
+* Theo Weber's big paper on credit assignment (Theo?)
 
 Guest speakers:
 * Sam Smith
