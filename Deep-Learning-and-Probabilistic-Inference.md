@@ -3,7 +3,7 @@ This reading groups a merged of the [Probabilistic Inference](https://github.com
 
 The meetings are held in LG.05 seminar room (or LG.05) on lower ground floor. We'll meet on a weekly basis on ***Wednesdays 1100-1230***.
 
-Organisers: Emile, Adam F, Hyunjik, Yee Whye
+Organisers: Yee Whye
 
 ## MT 2018
 | Date           | Presenter   | Topic                  | Materials |
