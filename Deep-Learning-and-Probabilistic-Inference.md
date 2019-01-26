@@ -16,13 +16,15 @@ Organisers: Yee Whye
 Topics and papers:
 * recent submissions (AdamG, Emile, Edwin, Bradley (later))
 * invariances (Ben to give tutorial on this) 
+  * it'd be good to have Fabian Fuchs or Ed Wagstaff from Ingmar's and Mike's groups give a talk on their ICML paper about this (adamk)
 * Mike Osborne's students to give talks (Tom)
 * GraphNNs
-* normalising flows and glows (joost, antony, adamgolinski, adamkosiorek), revnets
+* normalising flows and glows (joost, antony, adamgolinski, adamkosiorek), revnets and [i-revnets](https://arxiv.org/abs/1802.07088) 
+* learning [CDFs](https://arxiv.org/abs/1811.00974) and [inverse CDFs](https://arxiv.org/abs/1806.05575) (adamk)
 * neural ODE, FFJORD (Emilien)
 * Distances between measures (Emile, Xenia, Antony, AdamK) (f-divergence, OT, Sinkhorn, MMD) and their properties: [f-GAN](https://www.semanticscholar.org/paper/f-GAN%3A-Training-Generative-Neural-Samplers-using-Nowozin-Cseke/6a4291dd236edde57558206981ecf0cbf5123804), [Wasserstein GAN](https://arxiv.org/pdf/1701.07875.pdf), [Learning Generative Models with Sinkhorn Divergences](https://arxiv.org/abs/1706.00292), [Parametric Adversarial Divergences are Good Task Losses for Generative Modeling](https://arxiv.org/abs/1708.02511), [Approximation and Convergence Properties of Generative Adversarial Learning](arxiv.org/abs/1705.08991v1)
 * meta-learning, neural processes (Jef, Jin)
-* Likelihood-free inference (AdamF, Bradley)
+* Likelihood-free inference e.g. [this](https://arxiv.org/abs/1805.07226) (AdamF, Bradley)
 * State-space models and TDVAE (AdamK)
 * Theo Weber's big paper on credit assignment (Theo?)
 
