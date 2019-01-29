@@ -10,7 +10,7 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 
 
 
-# Talks for Michaelmas Term 2018
+# Talks for Hilary Term 2019
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 1 February 2019 | 3:30pm | __small lecture theatre__ | Tamara Fernandez [UCL] | A maximum-mean-discrepancy goodness-of-fit test for censored data |
