@@ -50,6 +50,7 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 29/11/2018 | Cian | Farajtabar et al. 2017 | https://arxiv.org/abs/1703.07823 | 
 | 06/12/2018 | Fadhel | Nonnegative Bayesian nonparametric factor models |  |
 | 13/12/2018 | Everyone | NeurIPS 2018 | https://papers.nips.cc/book/advances-in-neural-information-processing-systems-31-2018 |
+| 31/12/2018 | Juho | Arrival time augmentation for CRM | |
 
 ## Potential papers/topics/books
 
