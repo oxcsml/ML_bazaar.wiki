@@ -13,6 +13,18 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 # Talks for Michaelmas Term 2018
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
+| 1 February 2019 | 3:30pm | __small lecture theatre__ | Tamara Fernandez [UCL] | A maximum-mean-discrepancy goodness-of-fit test for censored data |
+| 8 February 2019 | 3:30pm | __small lecture theatre__ | Olga Isupova [Oxford] | TBD |
+| 15 February 2019 | 3:30pm | __small lecture theatre__ | Lorenzo Rosasco [Genova and MIT] | TBD  |
+| 22 February 2019 | 3:30pm | __small lecture theatre__ | Richard Wilkinson [Sheffield] | TBD  |
+| 1 March 2019 | 3:30pm | __small lecture theatre__ | Jose-Miguel Hernandez Lobato [Cambridge] | TBD  |
+| 15 March 2019 | 3:30pm | __small lecture theatre__ | Shimon Whiteson [Oxford] | TBD  |
+
+## Previous talks
+
+# Talks for Michaelmas Term 2018
+Date | Time |           Location   | Speaker |  Topic                  |
+|----------------|----------------|-------------|------------------------|-----------|
 | 05 October 2018 | 3:30pm | __large lecture theatre__ | [Song Liu](http://allmodelsarewrong.net/) [Bristol] | Model Inference with Stein Density Ratio Estimation |
 | 19 October 2018 | 3:30pm | __small lecture theatre__ | Anthony Caterini / Lawrence Middleton [Oxford] | Hamiltonian Variational Auto-Encoder / Parallelising particle MCMC through exact estimation |
 | 26 October 2018 | 3:30pm | __small lecture theatre__ | Chris Maddison [Oxford] | Hamiltonian Descent Methods |
@@ -21,8 +33,6 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 16 November 2018 | 3:30pm | __large lecture theatre__ | Brooks Paige [Turing] | Semi-interpretable probabilistic models |
 | 23 November 2018 | 3:30pm | __large lecture theatre__ | Ricardo Silva [UCL] | Neural Networks and Graphical Models for Constructing and Fitting Cumulative Distribution Functions |
 | 30 November 2018 | __1:30pm__ | TBD | Yi Yu [Bristol] | Optimal Change Point Detection and Localization in Sparse Dynamic Networks |
-
-## Previous talks
 
 ### Talks for Trinity Term 2018
 Date | Time |           Location   | Speaker |  Topic                  |
