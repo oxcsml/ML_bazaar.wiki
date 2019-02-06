@@ -9,6 +9,8 @@ Organisers: Yee Whye
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |30/1/2019|AdamGolinski, Emile, Edwin, Tom| ICML Submissions | |
+|6/2/2019|Rob Cornish, Antony, AdamG, AdamK| ICML Submission (Rob), Flows | |
+|13/2/2019| | Neural ODE, Ffjord | |
 
 
 ## Plans
