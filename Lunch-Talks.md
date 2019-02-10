@@ -17,7 +17,7 @@ Tsars: Yee Whye, Ben
 25/1/2019 | Juho Lee | | |
 1/2/2019 | Yuan Zhou | | |
 8/2/2019 | David Rindt | | |
-15/2/2019 | Qinyi Zhang | | |
+15/2/2019 | Aaron Jin Xu | | |
 22/2/2019 | Xenia Miscouridou | | |
 8/3/2019 | Dominic Richards | | |
 15/3/2019 | Jean-Francois Ton | | |
@@ -29,7 +29,7 @@ Tsars: Yee Whye, Ben
 26/4/2019 | Leon Law | | |
 10/5/2019 | Adam Kosiorek | | |
 17/5/2019 | Tim Rudner | | |
-24/5/2019 | Aaron Jin Xu | | |
+24/5/2019 | Qinyi Zhang | | |
 31/5/2019 | Frauke Harms | | |
 7/6/2019 | Robert Hu | | |
 14/6/2019 | Aidan Gomez | | |
