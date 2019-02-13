@@ -51,11 +51,21 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 06/12/2018 | Fadhel | Nonnegative Bayesian nonparametric factor models |  |
 | 13/12/2018 | Everyone | NeurIPS 2018 | https://papers.nips.cc/book/advances-in-neural-information-processing-systems-31-2018 |
 | 31/12/2018 | Juho | Arrival time augmentation for CRM | |
-| 01/02/2019 | Xenia | Modelling, Sparsity, Heterogeneity and Community Structure in Temporal Interaction Data | http://papers.nips.cc/paper/7502-modelling-sparsity-heterogeneity-reciprocity-and-community-structure-in-temporal-interaction-data |
+| 07/02/2019 | Xenia | Modelling, Sparsity, Heterogeneity and Community Structure in Temporal Interaction Data | http://papers.nips.cc/paper/7502-modelling-sparsity-heterogeneity-reciprocity-and-community-structure-in-temporal-interaction-data |
+| 14/02/2019 | Chris C | Learning of Weighted Dynamic Multi-layer Networks via Latent Gaussian Processes ||
+| 21/02/2019 | Fadhel | |
+| 28/02/2019 |  Judith | |
+| 07/03/2019 | Giuseppe | |
+| 14/03/2019 | François | |
+| 21/03/2019 | Francesca ||
+| 28/03/2019 |  ||
 
 
 ## Potential papers/topics/books
 
+* Emmanuel Abbe and Colin Sandon: Achieving the KS threshold in the general stochastic block model with linearized acyclic belief propagation. https://papers.nips.cc/paper/6365-achieving-the-ks-threshold-in-the-general-stochastic-block-model-with-linearized-acyclic-belief-propagation.pdf
+* Aurelien Decelle, Florent Krzakala, Cristopher Moore, Lenka Zdeborová: Asymptotic analysis of the stochastic block model for modular networks and its algorithmic applications. https://arxiv.org/abs/1109.3041
+* Benjamin Bloem-Reddy, Adam Foster, Emile Mathieu, Yee Whye Teh: Sampling and Inference for Beta Neutral-to-the-Left Models of Sparse Networks https://arxiv.org/abs/1807.03113
 * Chao Gao and Zongmin Ma. Minimax Rates in Network Analysis: Graphon Estimation, Community Detection and Hypothesis Testing. Nov. 2018. https://arxiv.org/pdf/1811.06055.pdf
 * Chao Gao, Jiyi Liu, Yuan Yao, Weizhi Zhu. Robust Estimation and Generative Adversarial Nets. Oct. 2018. https://arxiv.org/pdf/1810.02030.pdf
 * BarthelmÃ©, S., and Chopin, N. The Poisson transform for unnormalised statistical models. Statistical Computing, 2015. https://arxiv.org/pdf/1406.2839.pdf
