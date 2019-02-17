@@ -29,10 +29,11 @@ Topics and papers:
 * Likelihood-free inference e.g. [this](https://arxiv.org/abs/1805.07226) (AdamF, Bradley)
 * State-space models and TDVAE (AdamK)
 * Theo Weber's big paper on credit assignment (Theo?)
-* [A systematic review shows no performance benefit of machine learning over logistic regression for clinical prediction models](https://www.sciencedirect.com/science/article/pii/S0895435618310813)?
 * Soufiane Hayou [On the Selection of Initialization and Activation Function for Deep Neural Networks](https://arxiv.org/abs/1805.08266) and a number of deep NNs as GPs. Neural Tangent Kernels.
 * Gauge CNNs (Taco Cohen, Max Welling)
 * Phillip?
+* nonlinear ICA, self-supervised learning and contrastive predictive coding.
+
 
 Past:
 * normalising flows and glows (joost, antony, adamgolinski, adamkosiorek), revnets and [i-revnets](https://arxiv.org/abs/1802.07088) 
