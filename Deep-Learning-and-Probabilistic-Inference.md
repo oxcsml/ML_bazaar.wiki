@@ -32,7 +32,8 @@ Topics and papers:
 * Soufiane Hayou [On the Selection of Initialization and Activation Function for Deep Neural Networks](https://arxiv.org/abs/1805.08266) and a number of deep NNs as GPs. Neural Tangent Kernels.
 * Gauge CNNs (Taco Cohen, Max Welling)
 * Phillip?
-* nonlinear ICA, self-supervised learning and contrastive predictive coding.
+* nonlinear ICA, self-supervised learning and contrastive predictive coding. 
+* mutual information estimation: AdamF? http://bayesiandeeplearning.org/2018/papers/136.pdf
 
 
 Past:
