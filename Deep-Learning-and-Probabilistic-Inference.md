@@ -34,7 +34,7 @@ Topics and papers:
 * Phillip?
 * nonlinear ICA, self-supervised learning and contrastive predictive coding. 
 * mutual information estimation: AdamF? http://bayesiandeeplearning.org/2018/papers/136.pdf
-
+* [Lagging inference network](https://openreview.net/forum?id=rylDfnCqF7), [BIVA](https://arxiv.org/abs/1902.02102)
 
 Past:
 * normalising flows and glows (joost, antony, adamgolinski, adamkosiorek), revnets and [i-revnets](https://arxiv.org/abs/1802.07088) 
