@@ -3,32 +3,44 @@ This reading groups a merged of the [Probabilistic Inference](https://github.com
 
 The meetings are held in LG.05 seminar room (or LG.05) on lower ground floor. We'll meet on a weekly basis on ***Wednesdays 1100-1230***.
 
-Organisers: Yee Whye
+Organisers: Yee Whye, Emile
 
 ## Hilary 2019
-| Date           | Presenter   | Topic                  | Materials |
+| Date           | Presenter   | Topic                  | Material |
 |----------------|-------------|------------------------|-----------|
 |30/1/2019|AdamGolinski, Emile, Edwin, Tom| ICML Submissions | |
 |6/2/2019|Rob Cornish, Antony, AdamG, AdamK| ICML Submission (Rob), Flows | |
-|13/2/2019| | Neural ODE, Ffjord | |
+|13/2/2019|Espen Bernton | [Langevin Monte Carlo and JKO splitting](http://proceedings.mlr.press/v75/bernton18a/bernton18a.pdf) | |
+|13/2/2019| Emilien | [Neural ODEs](https://arxiv.org/abs/1806.07366), [FFJORD](https://arxiv.org/abs/1810.01367) | |
+|20/2/2019|  |  | |
 
 
 ## Plans
 
 Topics and papers:
-* recent submissions (AdamG, Emile, Edwin, Bradley (later))
+* recent submissions (Bradley)
 * invariances (Ben to give tutorial on this) 
-  * it'd be good to have Fabian Fuchs or Ed Wagstaff from Ingmar's and Mike's groups give a talk on their ICML paper about this (adamk)
+  * it'd be good to have Fabian Fuchs or Ed Wagstaff from Ingmar's and Mike's groups give a talk on their ICML paper about this (Tom)
 * Mike Osborne's students to give talks (Tom)
 * GraphNNs
-* normalising flows and glows (joost, antony, adamgolinski, adamkosiorek), revnets and [i-revnets](https://arxiv.org/abs/1802.07088) 
 * learning [CDFs](https://arxiv.org/abs/1811.00974) and [inverse CDFs](https://arxiv.org/abs/1806.05575) (adamk)
-* neural ODE, FFJORD (Emilien)
 * Distances between measures (Emile, Xenia, Antony, AdamK) (f-divergence, OT, Sinkhorn, MMD) and their properties: [f-GAN](https://www.semanticscholar.org/paper/f-GAN%3A-Training-Generative-Neural-Samplers-using-Nowozin-Cseke/6a4291dd236edde57558206981ecf0cbf5123804), [Wasserstein GAN](https://arxiv.org/pdf/1701.07875.pdf), [Learning Generative Models with Sinkhorn Divergences](https://arxiv.org/abs/1706.00292), [Parametric Adversarial Divergences are Good Task Losses for Generative Modeling](https://arxiv.org/abs/1708.02511), [Approximation and Convergence Properties of Generative Adversarial Learning](arxiv.org/abs/1705.08991v1)
 * meta-learning, neural processes (Jef, Jin)
 * Likelihood-free inference e.g. [this](https://arxiv.org/abs/1805.07226) (AdamF, Bradley)
 * State-space models and TDVAE (AdamK)
 * Theo Weber's big paper on credit assignment (Theo?)
+* Soufiane Hayou [On the Selection of Initialization and Activation Function for Deep Neural Networks](https://arxiv.org/abs/1805.08266) and a number of deep NNs as GPs. Neural Tangent Kernels.
+* Gauge CNNs (Taco Cohen, Max Welling)
+* Phillip?
+* nonlinear ICA, self-supervised learning and contrastive predictive coding. 
+* mutual information estimation: AdamF? http://bayesiandeeplearning.org/2018/papers/136.pdf
+* Gauge equivariant CNNs https://arxiv.org/abs/1902.04615
+* [Lagging inference network](https://openreview.net/forum?id=rylDfnCqF7), [BIVA](https://arxiv.org/abs/1902.02102)
+
+Past:
+* normalising flows and glows (joost, antony, adamgolinski, adamkosiorek), revnets and [i-revnets](https://arxiv.org/abs/1802.07088) 
+* neural ODE, FFJORD (Emilien)
+
 
 Guest speakers:
 * Sam Smith
