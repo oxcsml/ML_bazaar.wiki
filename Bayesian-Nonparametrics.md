@@ -53,12 +53,16 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 31/12/2018 | Juho | Arrival time augmentation for CRM | |
 | 07/02/2019 | Xenia | Miscouridou, Caron, Teh. NeurIPS 2018 | http://papers.nips.cc/paper/7502-modelling-sparsity-heterogeneity-reciprocity-and-community-structure-in-temporal-interaction-data |
 | 14/02/2019 | Chris C | Learning of Weighted Dynamic Multi-layer Networks via Latent Gaussian Processes ||
-| 21/02/2019 | Ben | | http://www.stats.ox.ac.uk/~bloemred/assets/papers/prob-symm-nn-bbr-teh.pdf
+| 21/02/2019 | Ben | Bloem-Reddy and Teh | http://www.stats.ox.ac.uk/~bloemred/assets/papers/prob-symm-nn-bbr-teh.pdf
 | 28/02/2019 |  Giuseppe | |
 | 07/03/2019 | Fadhel | |
 | 14/03/2019 | François | |
 | 21/03/2019 | Francesca ||
 | 28/03/2019 | Cian ||
+|   |  ||
+| 20/06/2019 |  Jung, Lee, Staton, Yang  2018 || https://arxiv.org/abs/1812.06282
+
+
 
 
 ## Potential papers/topics/books
