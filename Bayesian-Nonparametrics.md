@@ -54,7 +54,7 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 07/02/2019 | Xenia | Miscouridou, Caron, Teh. NeurIPS 2018 | http://papers.nips.cc/paper/7502-modelling-sparsity-heterogeneity-reciprocity-and-community-structure-in-temporal-interaction-data |
 | 14/02/2019 | Chris C | Learning of Weighted Dynamic Multi-layer Networks via Latent Gaussian Processes ||
 | 21/02/2019 | Ben | Bloem-Reddy and Teh | http://www.stats.ox.ac.uk/~bloemred/assets/papers/prob-symm-nn-bbr-teh.pdf
-| 28/02/2019 |  Giuseppe | |
+| 28/02/2019 |  Giuseppe | ICLR 19 | https://openreview.net/pdf?id=BJgRDjR9tQ 
 | 07/03/2019 | Fadhel | |
 | 14/03/2019 | François | |
 | 21/03/2019 | Francesca ||
