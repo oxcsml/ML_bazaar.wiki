@@ -46,12 +46,11 @@ Tsars: Yee Whye, Ben
 * If you would like to discuss with somebody, or give a dry run, please contact Ben, Yee Whye, or Dino a few days/week in advance and we can meet to discuss.
 
 ## Potential/future topics:
-* [Unbiased Markov chain Monte Carlo with couplings](https://arxiv.org/abs/1708.03625)  by Pierre E. Jacob, John O'Leary, Yves F. Atchadé. (Marco to present)
 * Chris on Men on Mars
-* Leon on logical fashion 
-* Uber michaelangelo? pyro?
 * DeepMind white paper on Neuroscience and AI
 * Neil Lawrence on Living Together: Mind and Machine Intelligence.
+* De novo evolution of multi-cellularity https://www.nature.com/articles/s41598-019-39558-8
+* 
 
 ## Past presentations:
 | Date           | Presenter   | Topic                  | Materials |

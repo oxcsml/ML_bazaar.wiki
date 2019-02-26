@@ -17,7 +17,8 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 8 February 2019 | 3:30pm | __small lecture theatre__ | Olga Isupova [Oxford] | TBD |
 | 15 February 2019 | 3:30pm | __small lecture theatre__ | Lorenzo Rosasco [Genova and MIT] | TBD  |
 | 22 February 2019 | 3:30pm | __small lecture theatre__ | Richard Wilkinson [Sheffield] | TBD  |
-| 1 March 2019 | 3:30pm | __small lecture theatre__ | Jose-Miguel Hernandez Lobato [Cambridge] | TBD  |
+| 1 March 2019 | __3:00pm__ | __large lecture theatre__ | Jose-Miguel Hernandez Lobato [Cambridge] | Advances in machine learning for molecules  |
+| 8 March 2019 | 3:30pm | __small lecture theatre__ | David Martínez [Oxford] | TBD  |
 | 15 March 2019 | 3:30pm | __small lecture theatre__ | Shimon Whiteson [Oxford] | TBD  |
 
 ## Previous talks
