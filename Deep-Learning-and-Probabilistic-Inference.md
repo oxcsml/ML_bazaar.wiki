@@ -37,6 +37,8 @@ Topics and papers:
 * mutual information estimation: AdamF? http://bayesiandeeplearning.org/2018/papers/136.pdf
 * Gauge equivariant CNNs https://arxiv.org/abs/1902.04615
 * [Lagging inference network](https://openreview.net/forum?id=rylDfnCqF7), [BIVA](https://arxiv.org/abs/1902.02102)
+* Privacy preserving methods (Judith)
+* NNs and bias/variance old paper http://delta-apache-vm.cs.tau.ac.il/~nin/Courses/NC06/VarbiasBiasGeman.pdf
 
 Past:
 * normalising flows and glows (joost, antony, adamgolinski, adamkosiorek), revnets and [i-revnets](https://arxiv.org/abs/1802.07088) 
