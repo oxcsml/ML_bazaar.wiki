@@ -12,7 +12,8 @@ Organisers: Yee Whye
 |6/2/2019|Rob Cornish, Antony, AdamG, AdamK| ICML Submission (Rob), Flows | |
 |13/2/2019|Espen Bernton | [Langevin Monte Carlo and JKO splitting](http://proceedings.mlr.press/v75/bernton18a/bernton18a.pdf) | |
 |13/2/2019| Emilien | [Neural ODEs](https://arxiv.org/abs/1806.07366), [FFJORD](https://arxiv.org/abs/1810.01367) | |
-|20/2/2019|  |  | |
+|20/2/2019| Soufiane | [On Selection of Initialisation and Activation Function of Deep NNs](https://arxiv.org/abs/1805.08266) | |
+|20/3/2019| ? | [Graph NNs](https://arxiv.org/abs/1806.01261) | |
 
 
 ## Plans
