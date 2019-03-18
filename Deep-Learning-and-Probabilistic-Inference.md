@@ -3,7 +3,7 @@ This reading groups a merged of the [Probabilistic Inference](https://github.com
 
 The meetings are held in LG.05 seminar room (or LG.05) on lower ground floor. We'll meet on a weekly basis on ***Wednesdays 1100-1230***.
 
-Organisers: Yee Whye, Emile
+Organisers: Yee Whye
 
 ## Hilary 2019
 | Date           | Presenter   | Topic                  | Material |
@@ -12,7 +12,8 @@ Organisers: Yee Whye, Emile
 |6/2/2019|Rob Cornish, Antony, AdamG, AdamK| ICML Submission (Rob), Flows | |
 |13/2/2019|Espen Bernton | [Langevin Monte Carlo and JKO splitting](http://proceedings.mlr.press/v75/bernton18a/bernton18a.pdf) | |
 |13/2/2019| Emilien | [Neural ODEs](https://arxiv.org/abs/1806.07366), [FFJORD](https://arxiv.org/abs/1810.01367) | |
-|20/2/2019|  |  | |
+|20/2/2019| Soufiane | [On Selection of Initialisation and Activation Function of Deep NNs](https://arxiv.org/abs/1805.08266) | |
+|20/3/2019| ? | [Graph NNs](https://arxiv.org/abs/1806.01261) | |
 
 
 ## Plans
@@ -37,6 +38,8 @@ Topics and papers:
 * mutual information estimation: AdamF? http://bayesiandeeplearning.org/2018/papers/136.pdf
 * Gauge equivariant CNNs https://arxiv.org/abs/1902.04615
 * [Lagging inference network](https://openreview.net/forum?id=rylDfnCqF7), [BIVA](https://arxiv.org/abs/1902.02102)
+* Privacy preserving methods (Judith)
+* NNs and bias/variance old paper http://delta-apache-vm.cs.tau.ac.il/~nin/Courses/NC06/VarbiasBiasGeman.pdf
 
 Past:
 * normalising flows and glows (joost, antony, adamgolinski, adamkosiorek), revnets and [i-revnets](https://arxiv.org/abs/1802.07088) 
