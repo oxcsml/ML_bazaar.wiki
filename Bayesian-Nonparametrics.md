@@ -55,8 +55,8 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 14/02/2019 | Chris C | Learning of Weighted Dynamic Multi-layer Networks via Latent Gaussian Processes ||
 | 21/02/2019 | Ben | Bloem-Reddy and Teh | http://www.stats.ox.ac.uk/~bloemred/assets/papers/prob-symm-nn-bbr-teh.pdf
 | 28/02/2019 |  Giuseppe | ICLR 19 | https://openreview.net/pdf?id=BJgRDjR9tQ 
-| 07/03/2019 | Fadhel | |
-| 14/03/2019 | François | |
+| 07/03/2019 | Cedric Archambeau's talk | | Learning Representations to Accelerate Hyperparameter Tuning
+| 14/03/2019 | Fadhel | | https://arxiv.org/abs/1902.04714?fbclid=IwAR3N8M6oPcVSIr7fOBddlNi2bEqIF3sN0_ZJleMDkigLlpvEchXlUMBQEmg
 | 21/03/2019 | Francesca ||
 | 28/03/2019 | Cian ||
 |   |  ||
