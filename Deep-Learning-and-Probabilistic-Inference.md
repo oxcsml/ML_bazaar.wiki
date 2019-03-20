@@ -1,7 +1,7 @@
 This reading groups a merged of the [Probabilistic Inference](https://github.com/oxmlcs/ML_bazaar/wiki/Probabilistic-Inference) and [Deep Learning](https://github.com/oxmlcs/ML_bazaar/wiki/Deep-Learning) reading groups.
 
 
-The meetings are held in LG.05 seminar room (or LG.05) on lower ground floor. We'll meet on a weekly basis on ***Wednesdays 1100-1230***.
+The meetings are held on lower ground floor (either LG.05 or LG.03). We'll meet on a weekly basis on ***Wednesdays 1100-1230***.
 
 Organisers: Yee Whye
 
@@ -13,7 +13,8 @@ Organisers: Yee Whye
 |13/2/2019|Espen Bernton | [Langevin Monte Carlo and JKO splitting](http://proceedings.mlr.press/v75/bernton18a/bernton18a.pdf) | |
 |13/2/2019| Emilien | [Neural ODEs](https://arxiv.org/abs/1806.07366), [FFJORD](https://arxiv.org/abs/1810.01367) | |
 |20/2/2019| Soufiane | [On Selection of Initialisation and Activation Function of Deep NNs](https://arxiv.org/abs/1805.08266) | |
-|20/3/2019| ? | [Graph NNs](https://arxiv.org/abs/1806.01261) | |
+|20/3/2019| Jef, Jin, AdamF | [Graph NNs](https://arxiv.org/abs/1806.01261) | |
+| |  |  | |
 
 
 ## Plans
