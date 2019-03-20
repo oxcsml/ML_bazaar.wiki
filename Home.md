@@ -5,17 +5,12 @@ Below is the schedule for the upcoming weekly meetings of the [Statistical Machi
 
 Most meetings take place on **Fridays** at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB).
  
-Time | Meeting|            Topic                |
-|----------------|-----------------|-----------------------------|
-|**Week of**| **Oct 15 - Oct 19** ||
-|T 12-1| [[Bayesian Nonparametrics]]  |  |
-|F 12-1| [[Lunch talks]]| |
-|F 1-2:30| [[Deep Learning and Probabilistic Inference]]  |Mutual Information estimation|
-|**Week of**| **Oct 8 - Oct 12** ||
-|T 12-1| [[Bayesian Nonparametrics]]  |  |
-|F 12-1| [[Lunch talks]]| |
-|F 1-2:30| [[Deep Learning and Probabilistic Inference]]  |Riemannian Geometry of Deep Generative Models|
-|F 4-5| Talk by Francis Bach in L1 of Mathematical Institute |
+Time | Meeting|                           
+|----------------|-----------------|
+|W 1100-1230| [[Deep Learning and Probabilistic Inference]]  |
+|T 1200-1300| [[Bayesian Nonparametrics]]  | 
+|F 1200-1300| [[Lunch talk]]| |
+|F 1530-1630| [[Seminar]] |
 
 Other machine learning meetings across Oxford:
 * Deep Reinforcement Learning reading group (CS)
