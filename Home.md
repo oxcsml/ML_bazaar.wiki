@@ -9,7 +9,7 @@ Time | Meeting|
 |----------------|-----------------|
 |W 1100-1230| [[Deep Learning and Probabilistic Inference]]  |
 |T 1200-1300| [[Bayesian Nonparametrics]]  | 
-|F 1200-1300| [[Lunch talk]]| |
+|F 1200-1300| [[Lunch talks]]| |
 |F 1530-1630| [[Seminar]] |
 
 Other machine learning meetings across Oxford:
