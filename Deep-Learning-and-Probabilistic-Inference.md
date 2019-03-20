@@ -14,7 +14,7 @@ Organisers: Yee Whye
 |13/2/2019| Emilien | [Neural ODEs](https://arxiv.org/abs/1806.07366), [FFJORD](https://arxiv.org/abs/1810.01367) | |
 |20/2/2019| Soufiane | [On Selection of Initialisation and Activation Function of Deep NNs](https://arxiv.org/abs/1805.08266) | |
 |20/3/2019| Jef, Jin, AdamF | [Graph NNs](https://arxiv.org/abs/1806.01261) | |
-|27/3/2019 | Anthony, ? | Neural Tangent Kernel, Reasoning and deep learning | |
+|27/3/2019 | Anthony, Ralph Abboud | [Neural Tangent Kernel](https://arxiv.org/abs/1806.07572), Reasoning and deep learning | |
 
 
 ## Plans
