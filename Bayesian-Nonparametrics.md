@@ -62,7 +62,7 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 04/04/2019  | NO MEETING ||
 | 04/04/2019  | NO MEETING  ||
 | 11/04/2019  | NO MEETING  ||
-| 18 and 25/04/2019  | off ||
+|   |    ||
 | 20/06/2019 |  Jung, Lee, Staton, Yang  2018 || https://arxiv.org/abs/1812.06282
 
 
