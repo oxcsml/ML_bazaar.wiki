@@ -57,9 +57,12 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 28/02/2019 |  Giuseppe | ICLR 19 | https://openreview.net/pdf?id=BJgRDjR9tQ 
 | 07/03/2019 | Cedric Archambeau's talk | | Learning Representations to Accelerate Hyperparameter Tuning
 | 14/03/2019 | Fadhel | | https://arxiv.org/abs/1902.04714?fbclid=IwAR3N8M6oPcVSIr7fOBddlNi2bEqIF3sN0_ZJleMDkigLlpvEchXlUMBQEmg
-| 21/03/2019 | Francesca ||
-| 28/03/2019 | Cian ||
-|   |  ||
+| 21/03/2019 | Francesca | | https://arxiv.org/pdf/1803.00816.pdf?fbclid=IwAR2dus1S_-4Qatj6-9q31vWT2F3jVduWTh3oQv0CSmHqHjc18KiFGM0MpHc
+| 28/03/2019 | Cian || https://arxiv.org/abs/1608.00874?fbclid=IwAR1bIiD8DTIja9pG7JAcgixFTcjUkImhKrGaDDBsrpv21A3QcW9ruSMSGWs
+| 04/04/2019  | NO MEETING ||
+| 04/04/2019  | NO MEETING  ||
+| 11/04/2019  | NO MEETING  ||
+| 18 and 25/04/2019  | off ||
 | 20/06/2019 |  Jung, Lee, Staton, Yang  2018 || https://arxiv.org/abs/1812.06282
 
 
