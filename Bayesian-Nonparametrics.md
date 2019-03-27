@@ -60,8 +60,8 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 21/03/2019 | Francesca | | https://arxiv.org/pdf/1803.00816.pdf?fbclid=IwAR2dus1S_-4Qatj6-9q31vWT2F3jVduWTh3oQv0CSmHqHjc18KiFGM0MpHc
 | 28/03/2019 | Cian || https://arxiv.org/abs/1608.00874?fbclid=IwAR1bIiD8DTIja9pG7JAcgixFTcjUkImhKrGaDDBsrpv21A3QcW9ruSMSGWs
 | 04/04/2019  | NO MEETING ||
-| 04/04/2019  | NO MEETING  ||
 | 11/04/2019  | NO MEETING  ||
+| 18/04/2019  | NO MEETING  ||
 |   |    ||
 | 20/06/2019 |  Jung, Lee, Staton, Yang  2018 || https://arxiv.org/abs/1812.06282
 
