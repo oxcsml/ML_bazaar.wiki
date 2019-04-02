@@ -24,8 +24,8 @@ Tsars: Yee Whye, Ben
 22/3/2019 | Zhu Li | | |
 29/3/2019 | Emilien Dupont | | |
 5/4/2019 | Adam Golinski | | |
-12/4/2019 | Adam Foster | | |
-19/4/2019 | Giuseppe Di Benedetto | | |
+12/4/2019 | Giuseppe Di Benedetto | | |
+19/4/2019 | Adam Foster | | |
 26/4/2019 | Leon Law | | |
 10/5/2019 | Adam Kosiorek | | |
 17/5/2019 | Tim Rudner | | |
