@@ -15,7 +15,8 @@ Organisers: Yee Whye
 |20/2/2019| Soufiane | [On Selection of Initialisation and Activation Function of Deep NNs](https://arxiv.org/abs/1805.08266) | |
 |20/3/2019| Jef, Jin, AdamF | [Graph NNs](https://arxiv.org/abs/1806.01261) | |
 |27/3/2019 | Anthony, Ralph Abboud | [Neural Tangent Kernel](https://arxiv.org/abs/1806.07572), Reasoning and deep learning | |
-|27/3/2019 | Anthony, Bobby, Joost | [Neural Tangent Kernel](https://arxiv.org/abs/1806.07572) cont, [invariance and adversarial robustness in iRevNet](https://openreview.net/forum?id=BkfbpsAcF7) | |
+|3/4/2019 | Anthony, Bobby, Joost | [Neural Tangent Kernel](https://arxiv.org/abs/1806.07572) cont, [invariance and adversarial robustness in iRevNet](https://openreview.net/forum?id=BkfbpsAcF7) | |
+|24/4/2019| Emile, AdamF, Bradley/Yuan | UAI submissions and [Low-level First-order PPL](https://arxiv.org/abs/1903.02482) | |
 
 
 ## Plans
