@@ -25,7 +25,6 @@ Topics and papers:
 * invariances (Ben to give tutorial on this) 
   * it'd be good to have Fabian Fuchs or Ed Wagstaff from Ingmar's and Mike's groups give a talk on their ICML paper about this (Tom)
 * Mike Osborne's students to give talks (Tom)
-* GraphNNs
 * learning [CDFs](https://arxiv.org/abs/1811.00974) and [inverse CDFs](https://arxiv.org/abs/1806.05575) (adamk)
 * Distances between measures (Emile, Xenia, Antony, AdamK) (f-divergence, OT, Sinkhorn, MMD) and their properties: [f-GAN](https://www.semanticscholar.org/paper/f-GAN%3A-Training-Generative-Neural-Samplers-using-Nowozin-Cseke/6a4291dd236edde57558206981ecf0cbf5123804), [Wasserstein GAN](https://arxiv.org/pdf/1701.07875.pdf), [Learning Generative Models with Sinkhorn Divergences](https://arxiv.org/abs/1706.00292), [Parametric Adversarial Divergences are Good Task Losses for Generative Modeling](https://arxiv.org/abs/1708.02511), [Approximation and Convergence Properties of Generative Adversarial Learning](arxiv.org/abs/1705.08991v1)
 * meta-learning, neural processes (Jef, Jin)
@@ -33,20 +32,13 @@ Topics and papers:
 * State-space models and TDVAE (AdamK)
 * Theo Weber's big paper on credit assignment (Theo?)
 * Soufiane Hayou [On the Selection of Initialization and Activation Function for Deep Neural Networks](https://arxiv.org/abs/1805.08266) 
-* Deep NNs as GPs. Neural Tangent Kernels. https://arxiv.org/pdf/1902.06720.pdf
-* Gauge CNNs (Taco Cohen, Max Welling)
+* Gauge CNNs (Taco Cohen, Max Welling) https://arxiv.org/abs/1902.04615
 * Phillip?
 * nonlinear ICA, self-supervised learning and contrastive predictive coding. 
 * mutual information estimation: AdamF? http://bayesiandeeplearning.org/2018/papers/136.pdf
-* Gauge equivariant CNNs https://arxiv.org/abs/1902.04615
 * [Lagging inference network](https://openreview.net/forum?id=rylDfnCqF7), [BIVA](https://arxiv.org/abs/1902.02102)
 * Privacy preserving methods (Judith)
 * NNs and bias/variance old paper http://delta-apache-vm.cs.tau.ac.il/~nin/Courses/NC06/VarbiasBiasGeman.pdf
-
-Past:
-* normalising flows and glows (joost, antony, adamgolinski, adamkosiorek), revnets and [i-revnets](https://arxiv.org/abs/1802.07088) 
-* neural ODE, FFJORD (Emilien)
-
 
 Guest speakers:
 * Sam Smith
