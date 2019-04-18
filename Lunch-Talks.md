@@ -24,10 +24,10 @@ Tsars: Yee Whye, Ben
 22/3/2019 | Zhu Li | | |
 29/3/2019 | Emilien Dupont | | |
 5/4/2019 | Adam Golinski | | |
-12/4/2019 | Giuseppe Di Benedetto | | |
-19/4/2019 | Adam Foster | | |
-26/4/2019 | Leon Law | | |
-10/5/2019 | Adam Kosiorek | | |
+12/4/2019 | Easter break | | |
+19/4/2019 | Easter break | | |
+26/4/2019 | Adam Foster | | |
+10/5/2019 | Giuseppe Di Benedetto | | |
 17/5/2019 | Tim Rudner | | |
 24/5/2019 | Qinyi Zhang | | |
 31/5/2019 | Frauke Harms | | |
@@ -35,6 +35,10 @@ Tsars: Yee Whye, Ben
 14/6/2019 | Aidan Gomez | | |
 21/6/2019 | Joost van Amersfoort | | |
 28/6/2019 | Charline Le Lan | | |
+
+### First up on next round of scheduling:
+* Leon Law
+* Adam Kosiorek
 
 ### Guidance notes:
 * should be 20-30 min
