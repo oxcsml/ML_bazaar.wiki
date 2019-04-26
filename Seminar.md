@@ -11,15 +11,15 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 # Talks for Trinity Term 2019
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
-| 3 May 2019 | 3:30pm | TBD | Xiaowen Dong [Oxford] | A maximum-mean-discrepancy goodness-of-fit test for censored data |
-| 10 May 2019 | 3:30pm | TBD  | Umut Şimşekli [Télécom ParisTech] | Nonparametric Generative Modeling via Optimal Transport and Diffusions with Provable Guarantees |
-| 17 May 2019 | 3:30pm | TBD   | TBD | TBD  |
-| __20__ May 2019 | 3:30pm | TBD   | Cédric Févotte [Toulouse] | TBD  |
-| 24 May 2019 | 3:30pm | TBD  | Chris Sherlock [Lancaster] | TBD  |
-| 31 May 2019 | 3:30pm | TBD   | Eric Nalisnick [Cambridge] | TBD  |
-| 7 June 2019 | 3:30pm | TBD  | Kody Law [Manchester] | TBD  |
-| 14 June 2019 | 3:30pm | TBD  | Richard Wilkinson [Sheffield] | TBD  |
-| 21 June 2019 | 3:30pm | TBD  | Chris Nemeth [Lancaster] | TBD  |
+| 3 May 2019 | 3:30pm | small lecture theatre | Xiaowen Dong [Oxford] | A maximum-mean-discrepancy goodness-of-fit test for censored data |
+| 10 May 2019 | 3:30pm | small lecture theatre | Umut Şimşekli [Télécom ParisTech] | Nonparametric Generative Modeling via Optimal Transport and Diffusions with Provable Guarantees |
+| 17 May 2019 | 3:30pm | small lecture theatre | TBD | TBD  |
+| __20__ May 2019 | 3:30pm | small lecture theatre | Cédric Févotte [Toulouse] | TBD  |
+| 24 May 2019 | 3:30pm | small lecture theatre | Chris Sherlock [Lancaster] | TBD  |
+| 31 May 2019 | 3:30pm | small lecture theatre | Eric Nalisnick [Cambridge] | TBD  |
+| 7 June 2019 | 3:30pm | small lecture theatre | Kody Law [Manchester] | TBD  |
+| 14 June 2019 | 3:30pm | small lecture theatre | Richard Wilkinson [Sheffield] | TBD  |
+| 21 June 2019 | 3:30pm | small lecture theatre | Chris Nemeth [Lancaster] | TBD  |
 
 # Talks for Hilary Term 2019
 Date | Time |           Location   | Speaker |  Topic                  |
