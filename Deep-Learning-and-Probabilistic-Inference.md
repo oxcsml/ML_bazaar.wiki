@@ -5,23 +5,18 @@ The meetings are held on lower ground floor (either LG.05 or LG.03). We'll meet 
 
 Organisers: Yee Whye
 
-## Hilary 2019
+## Trinity 2019
 | Date           | Presenter   | Topic                  | Material |
 |----------------|-------------|------------------------|-----------|
-|30/1/2019|AdamGolinski, Emile, Edwin, Tom| ICML Submissions | |
-|6/2/2019|Rob Cornish, Antony, AdamG, AdamK| ICML Submission (Rob), Flows | |
-|13/2/2019|Espen Bernton | [Langevin Monte Carlo and JKO splitting](http://proceedings.mlr.press/v75/bernton18a/bernton18a.pdf) | |
-|13/2/2019| Emilien | [Neural ODEs](https://arxiv.org/abs/1806.07366), [FFJORD](https://arxiv.org/abs/1810.01367) | |
-|20/2/2019| Soufiane | [On Selection of Initialisation and Activation Function of Deep NNs](https://arxiv.org/abs/1805.08266) | |
-|20/3/2019| Jef, Jin, AdamF | [Graph NNs](https://arxiv.org/abs/1806.01261) | |
-|27/3/2019 | Anthony, Ralph Abboud | [Neural Tangent Kernel](https://arxiv.org/abs/1806.07572), Reasoning and deep learning | |
-|3/4/2019 | Anthony, Bobby, Joost | [Neural Tangent Kernel](https://arxiv.org/abs/1806.07572) cont, [invariance and adversarial robustness in iRevNet](https://openreview.net/forum?id=BkfbpsAcF7) | |
-|24/4/2019| Emile, AdamF, Bradley/Yuan | UAI submissions and [Low-level First-order PPL](https://arxiv.org/abs/1903.02482) | |
+|8/5/2019| AdamF, Emile | T.S. Cohen, M. Welling, Group Equivariant Convolutional Networks. ICML 2016, T.S. Cohen, M. Geiger, J. Koehler, M. Welling, Spherical CNNs. ICLR 2018 | |
+
 
 
 ## Plans
 
 Topics and papers:
+* Aidan: very big neural networks overview
+* Risi Kondor's papers?
 * recent submissions (Bradley)
 * invariances (Ben to give tutorial on this) 
   * it'd be good to have Fabian Fuchs or Ed Wagstaff from Ingmar's and Mike's groups give a talk on their ICML paper about this (Tom)
@@ -72,6 +67,21 @@ Ideas:
 * Gatsby Probabilistic learning course [[website](http://www.gatsby.ucl.ac.uk/teaching/courses/ml1/)]
 
 # Past Meetings
+
+## Hilary 2019
+| Date           | Presenter   | Topic                  | Material |
+|----------------|-------------|------------------------|-----------|
+|30/1/2019|AdamGolinski, Emile, Edwin, Tom| ICML Submissions | |
+|6/2/2019|Rob Cornish, Antony, AdamG, AdamK| ICML Submission (Rob), Flows | |
+|13/2/2019|Espen Bernton | [Langevin Monte Carlo and JKO splitting](http://proceedings.mlr.press/v75/bernton18a/bernton18a.pdf) | |
+|13/2/2019| Emilien | [Neural ODEs](https://arxiv.org/abs/1806.07366), [FFJORD](https://arxiv.org/abs/1810.01367) | |
+|20/2/2019| Soufiane | [On Selection of Initialisation and Activation Function of Deep NNs](https://arxiv.org/abs/1805.08266) | |
+|20/3/2019| Jef, Jin, AdamF | [Graph NNs](https://arxiv.org/abs/1806.01261) | |
+|27/3/2019 | Anthony, Ralph Abboud | [Neural Tangent Kernel](https://arxiv.org/abs/1806.07572), Reasoning and deep learning | |
+|3/4/2019 | Anthony, Bobby, Joost | [Neural Tangent Kernel](https://arxiv.org/abs/1806.07572) cont, [invariance and adversarial robustness in iRevNet](https://openreview.net/forum?id=BkfbpsAcF7) | |
+|24/4/2019| Emile, AdamF, Bradley/Yuan | UAI submissions and [Low-level First-order PPL](https://arxiv.org/abs/1903.02482) | |
+
+
 
 ## MT 2018
 | Date           | Presenter   | Topic                  | Materials |
