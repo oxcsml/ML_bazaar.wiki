@@ -13,7 +13,7 @@ The meetings are held in the Department of Statistics. We'll meet on a weekly ba
 | Week 7 (12th June) | LG.04 |
 | Week 8 (19th June) | LG.04 |
 
-Future meetings will be in LG.04.
+Future meetings will be in LG.05.
 
 Organisers: Yee Whye
 
