@@ -28,15 +28,17 @@ Organisers: Yee Whye
 ## Plans
 
 Topics and papers:
-* Aidan: very big neural networks overview
-* Edwin: marginal likelihood approximations overview
-* Risi Kondor's papers?
-* recent submissions (Bradley)
-* Mike Osborne's students to give talks (Tom)
-* learning [CDFs](https://arxiv.org/abs/1811.00974) and [inverse CDFs](https://arxiv.org/abs/1806.05575) (adamk)
-* Distances between measures (Charline, Emile, Xenia, Antony, AdamK) (f-divergence, OT, Sinkhorn, MMD) and their properties: [f-GAN](https://www.semanticscholar.org/paper/f-GAN%3A-Training-Generative-Neural-Samplers-using-Nowozin-Cseke/6a4291dd236edde57558206981ecf0cbf5123804), [Wasserstein GAN](https://arxiv.org/pdf/1701.07875.pdf), [Learning Generative Models with Sinkhorn Divergences](https://arxiv.org/abs/1706.00292), [Parametric Adversarial Divergences are Good Task Losses for Generative Modeling](https://arxiv.org/abs/1708.02511), [Approximation and Convergence Properties of Generative Adversarial Learning](arxiv.org/abs/1705.08991v1)
+* review of GPs, scalable GPs. kaspar
 * meta-learning, neural processes (Jef, Jin)
-* Likelihood-free inference e.g. [this](https://arxiv.org/abs/1805.07226) (AdamF, Bradley)
+* ABC, Likelihood-free inference e.g. [this](https://arxiv.org/abs/1805.07226) (AdamF, Bradley)
+* implicit generative models. tom
+* invariance/equivariance: Risi Kondor's papers, Taco Cohen's papers.
+* transformers. 
+* invertible models.
+* Aidan: very big neural networks overview
+* recent submissions (Bradley)
+* Distances between measures (Charline, Emile, Xenia, Antony, AdamK) (f-divergence, OT, Sinkhorn, MMD) and their properties: [f-GAN](https://www.semanticscholar.org/paper/f-GAN%3A-Training-Generative-Neural-Samplers-using-Nowozin-Cseke/6a4291dd236edde57558206981ecf0cbf5123804), [Wasserstein GAN](https://arxiv.org/pdf/1701.07875.pdf), [Learning Generative Models with Sinkhorn Divergences](https://arxiv.org/abs/1706.00292), [Parametric Adversarial Divergences are Good Task Losses for Generative Modeling](https://arxiv.org/abs/1708.02511), [Approximation and Convergence Properties of Generative Adversarial Learning](arxiv.org/abs/1705.08991v1)
+* learning [CDFs](https://arxiv.org/abs/1811.00974) and [inverse CDFs](https://arxiv.org/abs/1806.05575) (adamk)
 * State-space models and TDVAE (AdamK)
 * Theo Weber's big paper on credit assignment (Theo?)
 * nonlinear ICA, self-supervised learning and contrastive predictive coding. 
