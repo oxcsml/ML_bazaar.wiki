@@ -1,7 +1,19 @@
 This reading groups a merged of the [Probabilistic Inference](https://github.com/oxmlcs/ML_bazaar/wiki/Probabilistic-Inference) and [Deep Learning](https://github.com/oxmlcs/ML_bazaar/wiki/Deep-Learning) reading groups.
 
 
-The meetings are held on lower ground floor (either LG.05 or LG.03). We'll meet on a weekly basis on ***Wednesdays 1100-1230***.
+The meetings are held in the Department of Statistics. We'll meet on a weekly basis on ***Wednesdays 1100-1230***.  Rooms are complicated in TT2019 term:
+
+| Date | Room |
+|------|------|
+| Week 2 (8th May) | open research zone 2nd floor |
+| Week 3 (15th May) | LG.05 |
+| Week 4 (22nd May) | open research zone 2nd floor |
+| Week 5 (29th May) | LG.04 |
+| Week 6 (5th June) | LG.04 |
+| Week 7 (12th June) | LG.04 |
+| Week 8 (19th June) | LG.04 |
+
+Future meetings will be in LG.04.
 
 Organisers: Yee Whye
 
