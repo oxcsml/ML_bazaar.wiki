@@ -28,12 +28,13 @@ Organisers: Yee Whye
 ## Plans
 
 Topics and papers:
-* review of GPs, scalable GPs. kaspar
+* review of GPs, scalable GPs. Kaspar / Tim
+* Causal inference
 * meta-learning, neural processes (Jef, Jin)
 * ABC, Likelihood-free inference e.g. [this](https://arxiv.org/abs/1805.07226) (AdamF, Bradley)
 * implicit generative models. tom
-* invariance/equivariance: Risi Kondor's papers, Taco Cohen's papers.
-* transformers. 
+* Gauge convolutions from Taco Cohen
+* transformers
 * invertible models.
 * Aidan: very big neural networks overview
 * recent submissions (Bradley)
@@ -45,6 +46,7 @@ Topics and papers:
 * mutual information estimation: AdamF? http://bayesiandeeplearning.org/2018/papers/136.pdf
 * [Lagging inference network](https://openreview.net/forum?id=rylDfnCqF7), [BIVA](https://arxiv.org/abs/1902.02102)
 * Privacy preserving methods (Judith)
+* Fairness & Interpretability
 * NNs and bias/variance old paper http://delta-apache-vm.cs.tau.ac.il/~nin/Courses/NC06/VarbiasBiasGeman.pdf
 
 Guest speakers:
