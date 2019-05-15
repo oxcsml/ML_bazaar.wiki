@@ -28,6 +28,7 @@ Organisers: Yee Whye
 ## Plans
 
 Topics and papers:
+* Relationships between VAE / AE and [Probabilistic, Robust] PCA / Factor Analysis / ICA: [nice slides](https://www.cs.ubc.ca/~schmidtm/Courses/540-W16/L12.pdf), [Hidden Talents of the Variational Autoencoder](https://arxiv.org/pdf/1706.05148.pdf)
 * review of GPs, scalable GPs. Kaspar / Tim
 * Causal inference
 * meta-learning, neural processes (Jef, Jin)
