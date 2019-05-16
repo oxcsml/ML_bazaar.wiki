@@ -27,7 +27,7 @@ Tsars: Yee Whye, Anthony
 5/4/2019 | Adam Golinski | Manhattan Project and AI Geopolitics | |
 12/4/2019 | Easter break | | |
 19/4/2019 | Easter break | | |
-26/4/2019 | Adam Foster | Are we in an AI Gold Rush? | |
+26/4/2019 | Adam Foster | Are we living through a Gold Rush? | |
 10/5/2019 | Giuseppe Di Benedetto | Bernini vs. Borromini | |
 17/5/2019 | No Talk | | |
 24/5/2019 | Qinyi Zhang | | |
