@@ -13,7 +13,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 3 May 2019 | 3:30pm | small lecture theatre | Xiaowen Dong [Oxford] | A maximum-mean-discrepancy goodness-of-fit test for censored data |
 | 10 May 2019 | 3:30pm | small lecture theatre | Umut Şimşekli [Télécom ParisTech] | Nonparametric Generative Modeling via Optimal Transport and Diffusions with Provable Guarantees |
-| 17 May 2019 | 3:30pm | small lecture theatre | TBD | TBD  |
+| 17 May 2019 | 3:30pm | small lecture theatre | No seminar | Departmental Distinguished Seminar |
 | __20__ May 2019 | 3:30pm | small lecture theatre | Cédric Févotte [Toulouse] | TBD  |
 | 24 May 2019 | 3:30pm | small lecture theatre | Chris Sherlock [Lancaster] | TBD  |
 | 31 May 2019 | 3:30pm | small lecture theatre | Eric Nalisnick [Cambridge] | TBD  |
