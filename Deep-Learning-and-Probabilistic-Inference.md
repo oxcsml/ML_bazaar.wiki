@@ -23,7 +23,7 @@ Organisers: Yee Whye
 |8/5/2019| AdamF, Emile | T.S. Cohen, M. Welling, Group Equivariant Convolutional Networks. ICML 2016, T.S. Cohen, M. Geiger, J. Koehler, M. Welling, Spherical CNNs. ICLR 2018 | |
 |15/5/2019| Edwin, Hyunjik | Marginal likelihood approximations, [transformers](https://arxiv.org/abs/1706.03762) | | 
 |22/5/2019| | no meeting (NeurIPS) | |
-|29/5/2019|Hyunjik, Kaspar | transformer cont, [GPLVM/VAE](http://proceedings.mlr.press/v97/martens19a.html) | |
+|29/5/2019|Hyunjik, Kaspar | transformers continued, [covariate GPLVMs](http://proceedings.mlr.press/v97/martens19a.html) | |
 
 
 
