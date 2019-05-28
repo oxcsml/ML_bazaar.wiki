@@ -48,7 +48,7 @@ Topics and papers:
 * [Lagging inference network](https://openreview.net/forum?id=rylDfnCqF7), [BIVA](https://arxiv.org/abs/1902.02102)
 * Privacy preserving methods (Judith)
 * Fairness & Interpretability
-* NNs and bias/variance old paper http://delta-apache-vm.cs.tau.ac.il/~nin/Courses/NC06/VarbiasBiasGeman.pdf
+* Geometric deep learning (graph convolution)
 
 Guest speakers:
 * Sam Smith
