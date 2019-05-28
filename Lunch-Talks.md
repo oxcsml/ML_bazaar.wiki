@@ -30,7 +30,7 @@ Tsars: Yee Whye, Anthony
 26/4/2019 | Adam Foster | Are we living through a Gold Rush? | |
 10/5/2019 | Giuseppe Di Benedetto | Bernini vs. Borromini | |
 17/5/2019 | No Talk | | |
-24/5/2019 | Robert Hu | | |
+24/5/2019 | Robert Hu | Economical Independence: A Primer | |
 31/5/2019 | Frauke Harms | | |
 7/6/2019 | Yuan Zhou | | |
 14/6/2019 | Aidan Gomez | | |
