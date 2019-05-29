@@ -30,27 +30,40 @@ Organisers: Yee Whye
 ## Plans
 
 Topics and papers:
+
+Deep generative models and related:
 * Relationships between VAE / AE and [Probabilistic, Robust] PCA / Factor Analysis / ICA: [nice slides](https://www.cs.ubc.ca/~schmidtm/Courses/540-W16/L12.pdf), [Hidden Talents of the Variational Autoencoder](https://arxiv.org/pdf/1706.05148.pdf)
+* implicit generative models. tom
+* nonlinear ICA, self-supervised learning and contrastive predictive coding. 
+* Unbiased Implicit Variational Inference https://arxiv.org/abs/1808.02078
+
+geometries, symmetries and relations:
+* Gauge convolutions from Taco Cohen
+* Geometric deep learning (graph convolution)
+* https://deepai.org/publication/an-explicitly-relational-neural-network-architecture
+
+GPs:
 * review of GPs, scalable GPs. Kaspar / Tim
+
+neural architectures:
+
 * Causal inference
 * meta-learning, neural processes (Jef, Jin)
-* ABC, Likelihood-free inference e.g. [this](https://arxiv.org/abs/1805.07226) (AdamF, Bradley)
-* implicit generative models. tom
-* Gauge convolutions from Taco Cohen
-* transformers
+* https://arxiv.org/pdf/1905.11697.pdf
 * invertible models.
 * Aidan: very big neural networks overview
 * recent submissions (Bradley)
+
+others:
+* ABC, Likelihood-free inference e.g. [this](https://arxiv.org/abs/1805.07226) (AdamF, Bradley)
 * (f/Wasserstein/Sinkhorn/MMD/Cramer)-GAN (Charline, Emile, Xenia, Antony, AdamK) and their properties: [Demystifying MMD GANs](https://arxiv.org/abs/1801.01401), [f-GAN](https://www.semanticscholar.org/paper/f-GAN%3A-Training-Generative-Neural-Samplers-using-Nowozin-Cseke/6a4291dd236edde57558206981ecf0cbf5123804), [Wasserstein GAN](https://arxiv.org/pdf/1701.07875.pdf), [Learning Generative Models with Sinkhorn Divergences](https://arxiv.org/abs/1706.00292), [Parametric Adversarial Divergences are Good Task Losses for Generative Modeling](https://arxiv.org/abs/1708.02511), [Approximation and Convergence Properties of Generative Adversarial Learning](arxiv.org/abs/1705.08991v1)
 * learning [CDFs](https://arxiv.org/abs/1811.00974) and [inverse CDFs](https://arxiv.org/abs/1806.05575) (adamk)
 * State-space models and TDVAE (AdamK)
 * Theo Weber's big paper on credit assignment (Theo?)
-* nonlinear ICA, self-supervised learning and contrastive predictive coding. 
 * mutual information estimation: AdamF? http://bayesiandeeplearning.org/2018/papers/136.pdf
 * [Lagging inference network](https://openreview.net/forum?id=rylDfnCqF7), [BIVA](https://arxiv.org/abs/1902.02102)
 * Privacy preserving methods (Judith)
 * Fairness & Interpretability
-* Geometric deep learning (graph convolution)
 
 Guest speakers:
 * Sam Smith
