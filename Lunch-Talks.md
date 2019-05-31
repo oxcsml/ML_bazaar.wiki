@@ -31,7 +31,7 @@ Tsars: Yee Whye, Anthony
 10/5/2019 | Giuseppe Di Benedetto | Bernini vs. Borromini | |
 17/5/2019 | No Talk | | |
 24/5/2019 | Robert Hu | Economical Independence: A Primer | |
-31/5/2019 | Frauke Harms | | |
+31/5/2019 | Frauke Harms | Non-machine learning | |
 7/6/2019 | Yuan Zhou | | |
 14/6/2019 | Aidan Gomez | | |
 21/6/2019 | Joost van Amersfoort | | |
