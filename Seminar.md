@@ -17,9 +17,9 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | __20__ May 2019 | 3:30pm | small lecture theatre | Cédric Févotte [Toulouse] | TBD  |
 | 24 May 2019 | 3:30pm | small lecture theatre | Chris Sherlock [Lancaster] |  Fast, exact inference for discretely observed Markov jump processes using finite rate matrices |
 | __30__ May 2019 | 3:30pm | __large__ lecture theatre | Ingo Steinwart [Stuttgart] | Neural Networks: Initializations and Global Minima |
-| 31 May 2019 | 3:30pm | small lecture theatre | Eric Nalisnick [Cambridge] | TBD  |
-| 7 June 2019 | 3:30pm | small lecture theatre | Kody Law [Manchester] | TBD  |
-| 14 June 2019 | 3:30pm | small lecture theatre | Richard Wilkinson [Sheffield] | TBD  |
+| 31 May 2019 | 3:30pm | small lecture theatre | Eric Nalisnick [Cambridge] | Evaluating Deep Generative Models on Out-of-Distribution Inputs |
+| 7 June 2019 | 3:30pm | small lecture theatre | Bayesian Static Parameter Estimation for Partially Observed Diffusions using Multilevel Monte Carlo [Manchester] | TBD  |
+| 14 June 2019 | 3:30pm | small lecture theatre | *Cancelled due to distinguished seminar* | TBD  |
 | 21 June 2019 | 3:30pm | small lecture theatre | Chris Nemeth [Lancaster] | TBD  |
 
 # Talks for Hilary Term 2019
