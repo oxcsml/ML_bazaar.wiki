@@ -24,7 +24,8 @@ Organisers: Yee Whye
 |15/5/2019| Edwin, Hyunjik | Marginal likelihood approximations, [transformers](https://arxiv.org/abs/1706.03762) | | 
 |22/5/2019| | no meeting (NeurIPS) | |
 |29/5/2019|Hyunjik, Kaspar | transformers continued, [covariate GPLVMs](http://proceedings.mlr.press/v97/martens19a.html) | |
-|5/6/2019| Emilien, Jef, Kaspar, Joost, Aidan | NeurIPS submissions||
+|5/6/2019| Emilien, Jef, AdamG, Joost, Aidan?, Leon? | NeurIPS submissions| Rob later|
+|12/6/2019| Judith | Privacy | |
 
 
 
