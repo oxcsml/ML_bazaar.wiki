@@ -32,9 +32,9 @@ Tsars: Yee Whye, Anthony
 17/5/2019 | No Talk | | |
 24/5/2019 | Robert Hu | Economical Independence: A Primer | |
 31/5/2019 | Frauke Harms | Non-machine learning | |
-7/6/2019 | Yuan Zhou | | |
-14/6/2019 | Aidan Gomez | | |
-21/6/2019 | Joost van Amersfoort | | |
+7/6/2019 | Yuan Zhou | Healthy lifestyle - Facts and Fraud | |
+14/6/2019 | Joost van Amersfoort | Oxford Psychedelic Society and the Psychedelic Renaissance | |
+21/6/2019 | Aidan Gomez | | |
 28/6/2019 | Charline Le Lan | | |
 
 ### First up on next round of scheduling:
