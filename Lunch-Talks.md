@@ -35,13 +35,14 @@ Tsars: Yee Whye, Anthony
 7/6/2019 | Yuan Zhou | Healthy lifestyle - Facts and Fraud | |
 14/6/2019 | Joost van Amersfoort | Oxford Psychedelic Society and the Psychedelic Renaissance | |
 21/6/2019 | Aidan Gomez | | |
-28/6/2019 | Charline Le Lan | | |
+28/6/2019 | Alan Chau | | |
 
 ### First up on next round of scheduling:
 * Tim Rudner
 * Leon Law
 * Adam Kosiorek
 * Qinyi Zhang
+* Charline Le Lan
 
 ### Guidance notes:
 * should be 20-30 min
