@@ -26,7 +26,7 @@ Organisers: Yee Whye
 |29/5/2019|Hyunjik, Kaspar | transformers continued, [covariate GPLVMs](http://proceedings.mlr.press/v97/martens19a.html) | |
 |5/6/2019| Emilien, Jef, AdamG, Joost, Aidan?, Leon? | NeurIPS submissions| Rob later|
 |12/6/2019| paused | due to ICML ||
-|19/6/2019| Judith | Privacy | |
+|19/6/2019| Xenia | [VQ-VAE](https://arxiv.org/abs/1711.00937) | |
 
 
 
