@@ -18,21 +18,60 @@ Future meetings will be in LG.05.
 Organisers: Yee Whye
 
 ## Trinity 2019
-| Date           | Presenter   | Topic                  | Material |
-|----------------|-------------|------------------------|-----------|
-|8/5/2019| AdamF, Emile | T.S. Cohen, M. Welling, Group Equivariant Convolutional Networks. ICML 2016, T.S. Cohen, M. Geiger, J. Koehler, M. Welling, Spherical CNNs. ICLR 2018 | |
-|15/5/2019| Edwin, Hyunjik | Marginal likelihood approximations, [transformers](https://arxiv.org/abs/1706.03762) | | 
-|22/5/2019| | no meeting (NeurIPS) | |
-|29/5/2019|Hyunjik, Kaspar | transformers continued, [covariate GPLVMs](http://proceedings.mlr.press/v97/martens19a.html) | |
-|5/6/2019| Emilien, Jef, AdamG, Joost, Aidan?, Leon? | NeurIPS submissions| Rob later|
-|12/6/2019| paused | due to ICML ||
-|19/6/2019| Xenia | [VQ-VAE](https://arxiv.org/abs/1711.00937) | |
+| Date| Deep dive topic | Interesting paper(s) | Notes| 
+|---|---|---|---|
+|26/6/2019| paused | paused | [Bayesian Nonparametrics](https://www.stats.ox.ac.uk/bnp12/) |
+|3/7/2019| Very large models/Aidan | | |
+|10/7/2019|  | | |
+|17/7/2019|  | | |
+|24/7/2019|  | | |
+|31/7/2019|  | | |
+|7/8/2019|  | | |
+|14/8/2019|  | | |
+|21/8/2019|  | | |
+|28/8/2019|  | | |
+|4/9/2019|  | | |
+|11/9/2019|  | | |
+|18/9/2019|  | | |
+|25/9/2019|  |  | |
+|2/10/2019|  |  | |
+|9/10/2019|  |  | |
+|16/10/2019|  |  | |
+|23/10/2019|  |  | |
+|30/10/2019|  |  | |
+
+## Interesting papers roster:
+
+* The person at the top of the list is next in line to present.
+* If they cannot present, e.g. if they are presenting deep dive topic or if they are away, it is their responsibility to let people know who is presenting.
+* The presenter will be moved to the bottom of the list
+* Pick a paper or set of papers on a topic that you found interesting and that you think the ground should know about as well.  You can pick papers from the list below.
+* Prepare a 15-20 min presentation, leaving 10 min for questions and discussions. 
+
+| Roster | notes |
+|—-—-|—-—-|
+| Jef||
+| Kaspar||
+| Rob||
+| Tom||
+| Edwin||
+| Tim||
+| Joost||
+| AdamG||
+| AdamK||
+| Bradley||
+| Emile||
+| Jin||
+| Yuan||
+| AdamF||
+| Xenia||
+| Bobby||
+| Anthony||
+| Bryn||
+| Aidan||
 
 
-
-## Plans
-
-Topics and papers:
+## Deep dive topics
 
 Deep generative models and related:
 * Relationships between VAE / AE and [Probabilistic, Robust] PCA / Factor Analysis / ICA: [nice slides](https://www.cs.ubc.ca/~schmidtm/Courses/540-W16/L12.pdf), [Hidden Talents of the Variational Autoencoder](https://arxiv.org/pdf/1706.05148.pdf)
@@ -99,6 +138,17 @@ Ideas:
 * Gatsby Probabilistic learning course [[website](http://www.gatsby.ucl.ac.uk/teaching/courses/ml1/)]
 
 # Past Meetings
+
+## Trinity 2019
+| Date           | Presenter   | Topic                  | Material |
+|----------------|-------------|------------------------|-----------|
+|8/5/2019| AdamF, Emile | T.S. Cohen, M. Welling, Group Equivariant Convolutional Networks. ICML 2016, T.S. Cohen, M. Geiger, J. Koehler, M. Welling, Spherical CNNs. ICLR 2018 | |
+|15/5/2019| Edwin, Hyunjik | Marginal likelihood approximations, [transformers](https://arxiv.org/abs/1706.03762) | | 
+|22/5/2019| | no meeting (NeurIPS) | |
+|29/5/2019|Hyunjik, Kaspar | transformers continued, [covariate GPLVMs](http://proceedings.mlr.press/v97/martens19a.html) | |
+|5/6/2019| Emilien, Jef, AdamG, Joost, Aidan?, Leon? | NeurIPS submissions| Rob later|
+|12/6/2019| paused | due to ICML ||
+|19/6/2019| Xenia | [VQ-VAE](https://arxiv.org/abs/1711.00937) | |
 
 ## Hilary 2019
 | Date           | Presenter   | Topic                  | Material |
