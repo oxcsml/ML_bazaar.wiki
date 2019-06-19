@@ -21,8 +21,8 @@ Organisers: Yee Whye
 | Date| Deep dive topic | Interesting paper(s) | Notes| 
 |---|---|---|---|
 |26/6/2019| paused | paused | [Bayesian Nonparametrics](https://www.stats.ox.ac.uk/bnp12/) |
-|3/7/2019| Very large models/Aidan | | |
-|10/7/2019|  | | |
+|3/7/2019| ICML retrospective | Jef, Rob, Kaspar, Tom, Edwin | |
+|10/7/2019| Very large models/Aidan | | |
 |17/7/2019|  | | |
 |24/7/2019|  | | |
 |31/7/2019|  | | |
