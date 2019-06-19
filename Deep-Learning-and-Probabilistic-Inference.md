@@ -48,8 +48,8 @@ Organisers: Yee Whye
 * Pick a paper or set of papers on a topic that you found interesting and that you think the ground should know about as well.  You can pick papers from the list below.
 * Prepare a 15-20 min presentation, leaving 10 min for questions and discussions. 
 
-| Roster | notes |
-|—-—-|—-—-|
+| Roster| Notes| 
+|-----|---|
 | Jef||
 | Kaspar||
 | Rob||
