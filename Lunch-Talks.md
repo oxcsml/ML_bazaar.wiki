@@ -34,7 +34,7 @@ Tsars: Yee Whye, Anthony
 31/5/2019 | Frauke Harms | Non-machine learning | |
 7/6/2019 | Yuan Zhou | Healthy lifestyle - Facts and Fraud | |
 14/6/2019 | Joost van Amersfoort | Oxford Psychedelic Society and the Psychedelic Renaissance | |
-21/6/2019 | Aidan Gomez | <for.ai> | |
+21/6/2019 | Aidan Gomez | [for.ai](https://for.ai) | |
 28/6/2019 | Alan Chau | | |
 
 ### First up on next round of scheduling:
