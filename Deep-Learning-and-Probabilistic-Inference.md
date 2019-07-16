@@ -22,8 +22,8 @@ Organisers: Yee Whye
 |---|---|---|---|
 |26/6/2019| paused | paused | [Bayesian Nonparametrics](https://www.stats.ox.ac.uk/bnp12/) |
 |3/7/2019| ICML retrospective | Jef, Rob, Kaspar, Tom, Edwin | |
-|10/7/2019| paused | YW sick | |
-|17/7/2019|  | | |
+|10/7/2019| paused | paused | |
+|17/7/2019| [Monte Carlo Gradient Estimation in Machine Learning](https://arxiv.org/pdf/1906.10652.pdf) | paused | |
 |24/7/2019|  | | |
 |31/7/2019|  | | |
 |7/8/2019|  | | |
