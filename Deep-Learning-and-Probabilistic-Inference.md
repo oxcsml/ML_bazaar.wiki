@@ -22,12 +22,12 @@ Organisers: Yee Whye
 |---|---|---|---|
 |26/6/2019| paused | paused | [Bayesian Nonparametrics](https://www.stats.ox.ac.uk/bnp12/) |
 |3/7/2019| ICML retrospective | Jef, Rob, Kaspar, Tom, Edwin | |
-|10/7/2019| Very large models/Aidan | | |
+|10/7/2019|  | | |
 |17/7/2019|  | | |
 |24/7/2019|  | | |
 |31/7/2019|  | | |
 |7/8/2019|  | | |
-|14/8/2019|  | | |
+|14/8/2019| Very large models/Aidan | | |
 |21/8/2019|  | | |
 |28/8/2019|  | | |
 |4/9/2019|  | | |
