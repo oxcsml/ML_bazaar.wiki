@@ -1,19 +1,7 @@
 This reading groups a merged of the [Probabilistic Inference](https://github.com/oxmlcs/ML_bazaar/wiki/Probabilistic-Inference) and [Deep Learning](https://github.com/oxmlcs/ML_bazaar/wiki/Deep-Learning) reading groups.
 
 
-The meetings are held in the Department of Statistics. We'll meet on a weekly basis on ***Wednesdays 1100-1230***.  Rooms are complicated in TT2019 term:
-
-| Date | Room |
-|------|------|
-| Week 2 (8th May) | open research zone 2nd floor |
-| Week 3 (15th May) | LG.05 |
-| Week 4 (22nd May) | open research zone 2nd floor |
-| Week 5 (29th May) | LG.04 |
-| Week 6 (5th June) | LG.04 |
-| Week 7 (12th June) | LG.04 |
-| Week 8 (19th June) | LG.04 |
-
-Future meetings will be in LG.05.
+The meetings are held in the Department of Statistics. We'll meet on a weekly basis on ***Wednesdays 1100-1230***.  Meetings will be in LG.05.
 
 Organisers: Yee Whye
 
@@ -21,10 +9,10 @@ Organisers: Yee Whye
 | Date| Deep dive topic | Interesting paper(s) | Notes| 
 |---|---|---|---|
 |26/6/2019| paused | paused | [Bayesian Nonparametrics](https://www.stats.ox.ac.uk/bnp12/) |
-|3/7/2019| ICML retrospective | Jef, Rob, Kaspar, Tom, Edwin | |
+|3/7/2019| Jef, Rob, Kaspar, Tom, Edwin: ICML retrospective | paused | |
 |10/7/2019| paused | paused | |
-|17/7/2019| [Monte Carlo Gradient Estimation in Machine Learning](https://arxiv.org/pdf/1906.10652.pdf) | paused | |
-|24/7/2019|  | | |
+|17/7/2019| AdamG, AdamF: [Monte Carlo Gradient Estimation in Machine Learning](https://arxiv.org/pdf/1906.10652.pdf) | paused | |
+|24/7/2019| AdamK: [Monte Carlo Gradient Estimation in Machine Learning](https://arxiv.org/pdf/1906.10652.pdf) | Kaspar | |
 |31/7/2019|  | | |
 |7/8/2019|  | | |
 |14/8/2019| Very large models/Aidan | | |
