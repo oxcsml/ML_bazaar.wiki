@@ -14,7 +14,7 @@ Organisers: Yee Whye
 |17/7/2019| AdamG, AdamF: [Monte Carlo Gradient Estimation in Machine Learning](https://arxiv.org/pdf/1906.10652.pdf) | paused | |
 |24/7/2019| AdamK: [Monte Carlo Gradient Estimation in Machine Learning](https://arxiv.org/pdf/1906.10652.pdf) | Kaspar | |
 |31/7/2019| Jef, Jin: [Conditional Neural Adaptive Process](https://arxiv.org/abs/1906.07697) | Rob | |
-|7/8/2019|  | | |
+|7/8/2019| Yuan: [Gen: Probabilistic Programming in Julie](https://github.com/probcomp/Gen) | - | |
 |14/8/2019| Very large models/Aidan | | |
 |21/8/2019|  | | |
 |28/8/2019|  | | |
@@ -38,7 +38,6 @@ Organisers: Yee Whye
 
 | Roster| Notes| 
 |-----|---|
-| Rob||
 | Tom||
 | Edwin||
 | Tim||
@@ -57,6 +56,7 @@ Organisers: Yee Whye
 | Aidan||
 | Jef||
 | Kaspar||
+| Rob||
 
 
 ## Deep dive topics
