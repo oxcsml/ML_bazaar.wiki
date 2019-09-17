@@ -5,27 +5,14 @@ The meetings are held in the Department of Statistics. We'll meet on a weekly ba
 
 Organisers: Yee Whye
 
-## Trinity 2019
+## Michaelmas 2019
 | Date| Deep dive topic | Interesting paper(s) | Notes| 
 |---|---|---|---|
-|26/6/2019| paused | paused | [Bayesian Nonparametrics](https://www.stats.ox.ac.uk/bnp12/) |
-|3/7/2019| Jef, Rob, Kaspar, Tom, Edwin: ICML retrospective | paused | |
-|10/7/2019| paused | paused | |
-|17/7/2019| AdamG, AdamF: [Monte Carlo Gradient Estimation in Machine Learning](https://arxiv.org/pdf/1906.10652.pdf) | paused | |
-|24/7/2019| AdamK: [Monte Carlo Gradient Estimation in Machine Learning](https://arxiv.org/pdf/1906.10652.pdf) | Kaspar | |
-|31/7/2019| Jef, Jin: [Conditional Neural Adaptive Process](https://arxiv.org/abs/1906.07697) | Rob | |
-|7/8/2019| Yuan: [Gen: A General-Purpose Probabilistic Programming System with Programmable Inference](https://github.com/probcomp/Gen) | - | |
-|14/8/2019| Very large models/Aidan | | |
-|21/8/2019|  | | |
-|28/8/2019|  | | |
-|4/9/2019|  | | |
-|11/9/2019|  | | |
-|18/9/2019|  | | |
 |25/9/2019|  |  | |
 |2/10/2019|  |  | |
 |9/10/2019|  |  | |
 |16/10/2019|  |  | |
-|23/10/2019|  |  | |
+|23/10/2019| [Chemical Structure Elucidation from Mass Spectrometry by Matching Substructures](https://arxiv.org/abs/1811.07886) Bingquan |  | |
 |30/10/2019|  |  | |
 
 ## Interesting papers roster:
@@ -122,7 +109,7 @@ Ideas:
  * Chapter 20 of Deep Learning Book [[pdf](http://www.deeplearningbook.org/contents/generative_models.html)]
  * Ruslan Salakhutdinov's lecture @ DLSS 2016 [[slides](https://drive.google.com/file/d/0B_wzP_JlVFcKYXZKTkJWUWE2NjA/view)] [[video](http://videolectures.net/deeplearning2016_salakhutdinov_generative_models/)]
 
-### Probabilistic Leraning
+### Probabilistic Learning
 * Gatsby Probabilistic learning course [[website](http://www.gatsby.ucl.ac.uk/teaching/courses/ml1/)]
 
 # Past Meetings
