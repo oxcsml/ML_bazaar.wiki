@@ -8,6 +8,12 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 * Contact: oxcsml-public+owner@googlegroups.com
 * Calendar: [web](https://calendar.google.com/calendar/embed?src=jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com&ctz=Europe/London) || [iCal](https://calendar.google.com/calendar/ical/jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com/public/basic.ics)
 
+# Talks for Michaelmas Term 2019
+
+Date | Time |           Location   | Speaker |  Topic                  |
+|----------------|----------------|-------------|------------------------|-----------|
+| __7__ October 2019 | 3:30 pm | small lecture theatre | Maurizio Filippone | TBA |
+
 # Talks for Trinity Term 2019
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
