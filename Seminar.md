@@ -13,6 +13,7 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | __7__ October 2019 | 3:30 pm | small lecture theatre | Maurizio Filippone | TBA |
+| 20 September 2019 | 3:30 pm | __large__ lecture theatre | Masashi Sugiyama | Machine Learning from Weak Supervision: Towards Accurate Classification with Low Labeling Costs |
 | 18 October 2019 | 3:30 pm | small lecture theatre | Andrew Saxe | TBA |
 
 # Talks for Trinity Term 2019
