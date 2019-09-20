@@ -12,7 +12,7 @@ Organisers: Yee Whye
 |9/10/2019|  |  | |
 |16/10/2019|  |  | |
 |23/10/2019|  |  | |
-|30/10/2019|  |  | |
+|30/10/2019| Umut Simsekli |  | |
 |6/11/2019|  |  | |
 |13/11/2019|  |  | |
 |20/11/2019|  |  | |
@@ -48,6 +48,7 @@ Organisers: Yee Whye
 | Jef||
 | Kaspar||
 | Rob||
+| Umut ||
 
 
 ## Deep dive topics
