@@ -1,14 +1,14 @@
 This reading groups a merged of the [Probabilistic Inference](https://github.com/oxmlcs/ML_bazaar/wiki/Probabilistic-Inference) and [Deep Learning](https://github.com/oxmlcs/ML_bazaar/wiki/Deep-Learning) reading groups.
 
 
-The meetings are held in the Department of Statistics. We'll meet on a weekly basis on ***Wednesdays 1100-1300***.  ***Meetings will be in Open Research Zone on Floor 2***.
+The meetings are held in the Department of Statistics. We'll meet on a weekly basis on ***Wednesdays 1100-1300***, with an hour reading group or presentation, and an hour with lunch and talk.  ***Meetings will be in Open Research Zone on Floor 2***.  We have group admin 1030-1100 every few weeks.
 
 Organisers: Yee Whye
 
 ## Michaelmas 2019
 | Date| Presentation | Admin | Lunch Talk | 
 |---|---|---|---|
-|2/10/2019| [Chemical Structure Elucidation from Mass Spectrometry by Matching Substructures](https://arxiv.org/abs/1811.07886) Bingquan |  | |
+|2/10/2019| [Chemical Structure Elucidation from Mass Spectrometry by Matching Substructures](https://arxiv.org/abs/1811.07886) Bingquan | 1030-1100 | |
 |9/10/2019|  |  | |
 |16/10/2019|  |  | |
 |23/10/2019|  |  | |
