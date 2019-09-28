@@ -10,7 +10,7 @@ Organisers: Yee Whye
 |---|---|---|---|
 |2/10/2019| [Chemical Structure Elucidation from Mass Spectrometry by Matching Substructures](https://arxiv.org/abs/1811.07886) Bingquan | group admin | |
 |9/10/2019|  |  | |
-|16/10/2019|  |  | |
+|16/10/2019| Tomas Geffner |  | |
 |23/10/2019|  |  | |
 |30/10/2019| Umut Simsekli |  | |
 |6/11/2019|  |  | |
