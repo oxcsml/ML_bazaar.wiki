@@ -9,7 +9,7 @@ Organisers: Yee Whye
 | Date| Presentation | Admin | Lunch Talk | 
 |---|---|---|---|
 |2/10/2019| [Chemical Structure Elucidation from Mass Spectrometry by Matching Substructures](https://arxiv.org/abs/1811.07886) Bingquan | group admin | |
-|9/10/2019|  |  | |
+|9/10/2019|  Karl Stelzner |  | |
 |16/10/2019| Tomas Geffner |  | |
 |23/10/2019|  |  | |
 |30/10/2019| Umut Simsekli |  | |
