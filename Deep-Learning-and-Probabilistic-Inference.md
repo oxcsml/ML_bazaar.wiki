@@ -1,52 +1,91 @@
 This reading groups a merged of the [Probabilistic Inference](https://github.com/oxmlcs/ML_bazaar/wiki/Probabilistic-Inference) and [Deep Learning](https://github.com/oxmlcs/ML_bazaar/wiki/Deep-Learning) reading groups.
 
 
-The meetings are held on lower ground floor (either LG.05 or LG.03). We'll meet on a weekly basis on ***Wednesdays 1100-1230***.
+The meetings are held in the Department of Statistics. We'll meet on a weekly basis on ***Wednesdays 1100-1300***, with an hour reading group or presentation, and an hour with lunch and talk.  ***Meetings will be in Open Research Zone on Floor 2***.  We have group admin meeting 1030-1100 every few weeks.
 
 Organisers: Yee Whye
 
-## Hilary 2019
-| Date           | Presenter   | Topic                  | Material |
-|----------------|-------------|------------------------|-----------|
-|30/1/2019|AdamGolinski, Emile, Edwin, Tom| ICML Submissions | |
-|6/2/2019|Rob Cornish, Antony, AdamG, AdamK| ICML Submission (Rob), Flows | |
-|13/2/2019|Espen Bernton | [Langevin Monte Carlo and JKO splitting](http://proceedings.mlr.press/v75/bernton18a/bernton18a.pdf) | |
-|13/2/2019| Emilien | [Neural ODEs](https://arxiv.org/abs/1806.07366), [FFJORD](https://arxiv.org/abs/1810.01367) | |
-|20/2/2019| Soufiane | [On Selection of Initialisation and Activation Function of Deep NNs](https://arxiv.org/abs/1805.08266) | |
-|20/3/2019| Jef, Jin, AdamF | [Graph NNs](https://arxiv.org/abs/1806.01261) | |
-|27/3/2019 | Anthony, Ralph Abboud | [Neural Tangent Kernel](https://arxiv.org/abs/1806.07572), Reasoning and deep learning | |
-|27/3/2019 | Anthony, Bobby, Joost | [Neural Tangent Kernel](https://arxiv.org/abs/1806.07572) cont, [iResNet](https://arxiv.org/abs/1811.00995) [adversarial]() | |
+## Michaelmas 2019
+| Date| Presentation | Admin | Lunch Talk | 
+|---|---|---|---|
+|2/10/2019| [Chemical Structure Elucidation from Mass Spectrometry by Matching Substructures](https://arxiv.org/abs/1811.07886) Bingquan | group admin | |
+|9/10/2019|  Karl Stelzner |  | |
+|16/10/2019| Tomas Geffner |  | |
+|23/10/2019|  |  | |
+|30/10/2019| Umut Simsekli |  | |
+|6/11/2019|  |  | |
+|13/11/2019|  |  | |
+|20/11/2019|  |  | |
+|27/11/2019|  |  | |
+|4/12/2019|  |  | |
+
+## Interesting papers roster:
+
+* The person at the top of the list is next in line to present.
+* If they cannot present, e.g. if they are presenting deep dive topic or if they are away, it is their responsibility to let people know who is presenting.
+* The presenter will be moved to the bottom of the list
+* Pick a paper or set of papers on a topic that you found interesting and that you think the ground should know about as well.  You can pick papers from the list below.
+* Prepare a 15-20 min presentation, leaving 10 min for questions and discussions. 
+
+| Roster| Notes| 
+|-----|---|
+| Tom||
+| Edwin||
+| Tim||
+| Joost||
+| AdamG||
+| AdamK||
+| Bradley||
+| Emile||
+| Jin||
+| Yuan||
+| AdamF||
+| Xenia||
+| Bobby||
+| Anthony||
+| Bryn||
+| Aidan||
+| Jef||
+| Kaspar||
+| Rob||
+| Umut ||
 
 
-## Plans
+## Deep dive topics
 
-Topics and papers:
-* recent submissions (Bradley)
-* invariances (Ben to give tutorial on this) 
-  * it'd be good to have Fabian Fuchs or Ed Wagstaff from Ingmar's and Mike's groups give a talk on their ICML paper about this (Tom)
-* Mike Osborne's students to give talks (Tom)
-* GraphNNs
-* learning [CDFs](https://arxiv.org/abs/1811.00974) and [inverse CDFs](https://arxiv.org/abs/1806.05575) (adamk)
-* Distances between measures (Emile, Xenia, Antony, AdamK) (f-divergence, OT, Sinkhorn, MMD) and their properties: [f-GAN](https://www.semanticscholar.org/paper/f-GAN%3A-Training-Generative-Neural-Samplers-using-Nowozin-Cseke/6a4291dd236edde57558206981ecf0cbf5123804), [Wasserstein GAN](https://arxiv.org/pdf/1701.07875.pdf), [Learning Generative Models with Sinkhorn Divergences](https://arxiv.org/abs/1706.00292), [Parametric Adversarial Divergences are Good Task Losses for Generative Modeling](https://arxiv.org/abs/1708.02511), [Approximation and Convergence Properties of Generative Adversarial Learning](arxiv.org/abs/1705.08991v1)
+Deep generative models and related:
+* Relationships between VAE / AE and [Probabilistic, Robust] PCA / Factor Analysis / ICA: [nice slides](https://www.cs.ubc.ca/~schmidtm/Courses/540-W16/L12.pdf), [Hidden Talents of the Variational Autoencoder](https://arxiv.org/pdf/1706.05148.pdf)
+* implicit generative models. tom
+* nonlinear ICA, self-supervised learning and contrastive predictive coding. 
+* Unbiased Implicit Variational Inference https://arxiv.org/abs/1808.02078
+
+geometries, symmetries and relations:
+* Gauge convolutions from Taco Cohen
+* Geometric deep learning (graph convolution)
+* https://deepai.org/publication/an-explicitly-relational-neural-network-architecture
+
+GPs:
+* review of GPs, scalable GPs. Kaspar / Tim
+
+neural architectures:
+
+* Causal inference
 * meta-learning, neural processes (Jef, Jin)
-* Likelihood-free inference e.g. [this](https://arxiv.org/abs/1805.07226) (AdamF, Bradley)
+* https://arxiv.org/pdf/1905.11697.pdf
+* invertible models.
+* Aidan: very big neural networks overview
+* recent submissions (Bradley)
+
+others:
+* ABC, Likelihood-free inference e.g. [this](https://arxiv.org/abs/1805.07226) (AdamF, Bradley)
+* (f/Wasserstein/Sinkhorn/MMD/Cramer)-GAN (Charline, Emile, Xenia, Antony, AdamK) and their properties: [Demystifying MMD GANs](https://arxiv.org/abs/1801.01401), [f-GAN](https://www.semanticscholar.org/paper/f-GAN%3A-Training-Generative-Neural-Samplers-using-Nowozin-Cseke/6a4291dd236edde57558206981ecf0cbf5123804), [Wasserstein GAN](https://arxiv.org/pdf/1701.07875.pdf), [Learning Generative Models with Sinkhorn Divergences](https://arxiv.org/abs/1706.00292), [Parametric Adversarial Divergences are Good Task Losses for Generative Modeling](https://arxiv.org/abs/1708.02511), [Approximation and Convergence Properties of Generative Adversarial Learning](arxiv.org/abs/1705.08991v1)
+* learning [CDFs](https://arxiv.org/abs/1811.00974) and [inverse CDFs](https://arxiv.org/abs/1806.05575) (adamk)
 * State-space models and TDVAE (AdamK)
 * Theo Weber's big paper on credit assignment (Theo?)
-* Soufiane Hayou [On the Selection of Initialization and Activation Function for Deep Neural Networks](https://arxiv.org/abs/1805.08266) 
-* Deep NNs as GPs. Neural Tangent Kernels. https://arxiv.org/pdf/1902.06720.pdf
-* Gauge CNNs (Taco Cohen, Max Welling)
-* Phillip?
-* nonlinear ICA, self-supervised learning and contrastive predictive coding. 
 * mutual information estimation: AdamF? http://bayesiandeeplearning.org/2018/papers/136.pdf
-* Gauge equivariant CNNs https://arxiv.org/abs/1902.04615
 * [Lagging inference network](https://openreview.net/forum?id=rylDfnCqF7), [BIVA](https://arxiv.org/abs/1902.02102)
 * Privacy preserving methods (Judith)
-* NNs and bias/variance old paper http://delta-apache-vm.cs.tau.ac.il/~nin/Courses/NC06/VarbiasBiasGeman.pdf
-
-Past:
-* normalising flows and glows (joost, antony, adamgolinski, adamkosiorek), revnets and [i-revnets](https://arxiv.org/abs/1802.07088) 
-* neural ODE, FFJORD (Emilien)
-
+* Fairness & Interpretability
 
 Guest speakers:
 * Sam Smith
@@ -75,10 +114,36 @@ Ideas:
  * Chapter 20 of Deep Learning Book [[pdf](http://www.deeplearningbook.org/contents/generative_models.html)]
  * Ruslan Salakhutdinov's lecture @ DLSS 2016 [[slides](https://drive.google.com/file/d/0B_wzP_JlVFcKYXZKTkJWUWE2NjA/view)] [[video](http://videolectures.net/deeplearning2016_salakhutdinov_generative_models/)]
 
-### Probabilistic Leraning
+### Probabilistic Learning
 * Gatsby Probabilistic learning course [[website](http://www.gatsby.ucl.ac.uk/teaching/courses/ml1/)]
 
 # Past Meetings
+
+## Trinity 2019
+| Date           | Presenter   | Topic                  | Material |
+|----------------|-------------|------------------------|-----------|
+|8/5/2019| AdamF, Emile | T.S. Cohen, M. Welling, Group Equivariant Convolutional Networks. ICML 2016, T.S. Cohen, M. Geiger, J. Koehler, M. Welling, Spherical CNNs. ICLR 2018 | |
+|15/5/2019| Edwin, Hyunjik | Marginal likelihood approximations, [transformers](https://arxiv.org/abs/1706.03762) | | 
+|22/5/2019| | no meeting (NeurIPS) | |
+|29/5/2019|Hyunjik, Kaspar | transformers continued, [covariate GPLVMs](http://proceedings.mlr.press/v97/martens19a.html) | |
+|5/6/2019| Emilien, Jef, AdamG, Joost, Aidan?, Leon? | NeurIPS submissions| Rob later|
+|12/6/2019| paused | due to ICML ||
+|19/6/2019| Xenia | [VQ-VAE](https://arxiv.org/abs/1711.00937) | |
+
+## Hilary 2019
+| Date           | Presenter   | Topic                  | Material |
+|----------------|-------------|------------------------|-----------|
+|30/1/2019|AdamGolinski, Emile, Edwin, Tom| ICML Submissions | |
+|6/2/2019|Rob Cornish, Antony, AdamG, AdamK| ICML Submission (Rob), Flows | |
+|13/2/2019|Espen Bernton | [Langevin Monte Carlo and JKO splitting](http://proceedings.mlr.press/v75/bernton18a/bernton18a.pdf) | |
+|13/2/2019| Emilien | [Neural ODEs](https://arxiv.org/abs/1806.07366), [FFJORD](https://arxiv.org/abs/1810.01367) | |
+|20/2/2019| Soufiane | [On Selection of Initialisation and Activation Function of Deep NNs](https://arxiv.org/abs/1805.08266) | |
+|20/3/2019| Jef, Jin, AdamF | [Graph NNs](https://arxiv.org/abs/1806.01261) | |
+|27/3/2019 | Anthony, Ralph Abboud | [Neural Tangent Kernel](https://arxiv.org/abs/1806.07572), Reasoning and deep learning | |
+|3/4/2019 | Anthony, Bobby, Joost | [Neural Tangent Kernel](https://arxiv.org/abs/1806.07572) cont, [invariance and adversarial robustness in iRevNet](https://openreview.net/forum?id=BkfbpsAcF7) | |
+|24/4/2019| Emile, AdamF, Bradley/Yuan | UAI submissions and [Low-level First-order PPL](https://arxiv.org/abs/1903.02482) | |
+
+
 
 ## MT 2018
 | Date           | Presenter   | Topic                  | Materials |

@@ -1,7 +1,7 @@
 # Lunch talks
 Lunch talks take place in the **2nd floor open research area, 12:00-13:00**.
  
-Tsars: Yee Whye, Ben
+Tsars: Yee Whye, Anthony
 
 
 | Date           | Presenter   | Topic                  | Materials |
@@ -12,29 +12,37 @@ Tsars: Yee Whye, Ben
 9/11/2018 | Tom Rainforth | NIPS Reviewing Experiment | |
 16/11/2018 | Ben Bloem-Reddy | Culture and Objectives in Stats and ML | [Slides](http://www.stats.ox.ac.uk/~bloemred/assets/slides/stats-ml-lunch-talk.pdf) |
 23/11/2018 | Bradley Gram-Hansen | AI for social good | |
-30/11/2018 | Fadhel Ayed | | |
-18/1/2019 | Anthony Caterini | | |
-25/1/2019 | Juho Lee | | |
-1/2/2019 | Yuan Zhou | | |
-8/2/2019 | David Rindt | | |
-15/2/2019 | Aaron Jin Xu | | |
-22/2/2019 | Xenia Miscouridou | | |
+30/11/2018 | Fadhel Ayed | Gilet Jaunes Movement | |
+18/1/2019 | Anthony Caterini | Miles Davis | |
+25/1/2019 | Juho Lee | Dark side of Korean graduate schools | |
+1/2/2019 | No Talk | | |
+8/2/2019 | David Rindt | Blue Animals | |
+15/2/2019 | Aaron Jin Xu | A Flavour of Ancient Egyptian Hieraglyphs | |
+22/2/2019 | Xenia Miscouridou | Plato's academy in Ancient Greece | |
+1/3/2019 | No Talk | | |
 8/3/2019 | Dominic Richards | | |
-15/3/2019 | Jean-Francois Ton | | |
-22/3/2019 | Zhu Li | | |
-29/3/2019 | Emilien Dupont | | |
-5/4/2019 | Adam Golinski | | |
-12/4/2019 | Adam Foster | | |
-19/4/2019 | Giuseppe Di Benedetto | | |
-26/4/2019 | Leon Law | | |
-10/5/2019 | Adam Kosiorek | | |
-17/5/2019 | Tim Rudner | | |
-24/5/2019 | Qinyi Zhang | | |
-31/5/2019 | Frauke Harms | | |
-7/6/2019 | Robert Hu | | |
-14/6/2019 | Aidan Gomez | | |
-21/6/2019 | Joost van Amersfoort | | |
-28/6/2019 | Charline Le Lan | | |
+15/3/2019 | Jean-Francois Ton | Magic | |
+22/3/2019 | Yee Whye | Despatches from dataland | |
+29/3/2019 | Emilien Dupont | Generative Art | |
+5/4/2019 | Adam Golinski | Manhattan Project and AI Geopolitics | |
+12/4/2019 | Easter break | | |
+19/4/2019 | Easter break | | |
+26/4/2019 | Adam Foster | Are we living through a Gold Rush? | |
+10/5/2019 | Giuseppe Di Benedetto | Bernini vs. Borromini | |
+17/5/2019 | No Talk | | |
+24/5/2019 | Robert Hu | Economical Independence: A Primer | |
+31/5/2019 | Frauke Harms | Non-machine learning | |
+7/6/2019 | Yuan Zhou | Healthy lifestyle - Facts and Fraud | |
+14/6/2019 | Joost van Amersfoort | Oxford Psychedelic Society and the Psychedelic Renaissance | |
+21/6/2019 | Aidan Gomez | [for.ai](https://for.ai) | |
+28/6/2019 | Alan Chau | | |
+
+### First up on next round of scheduling:
+* Tim Rudner
+* Leon Law
+* Adam Kosiorek
+* Qinyi Zhang
+* Charline Le Lan
 
 ### Guidance notes:
 * should be 20-30 min
@@ -43,14 +51,7 @@ Tsars: Yee Whye, Ben
 * can be on topics outside of machine learning (science, technology, politics)
 * can use the screen, or just the whiteboard, or neither
 * If you find you cannot give a talk at your allocated date, try switching with others.
-* If you would like to discuss with somebody, or give a dry run, please contact Ben, Yee Whye, or Dino a few days/week in advance and we can meet to discuss.
-
-## Potential/future topics:
-* Chris on Men on Mars
-* DeepMind white paper on Neuroscience and AI
-* Neil Lawrence on Living Together: Mind and Machine Intelligence.
-* De novo evolution of multi-cellularity https://www.nature.com/articles/s41598-019-39558-8
-* 
+* If you would like to discuss with somebody, or give a dry run, please contact Anthony or Yee Whye a few days in advance and we can meet to discuss.
 
 ## Past presentations:
 | Date           | Presenter   | Topic                  | Materials |
@@ -70,7 +71,7 @@ Tsars: Yee Whye, Ben
 | 2/3/2018 | Fadhel | | |
 | 9/3/2018 | Emile | Paris Commune 1871: [Keynote](https://drive.google.com/open?id=18yuuiG2SdnfrAcoAqvVLdAfxfzL2PO8r) & [PPT](https://drive.google.com/open?id=1F-XUn9q2gFS22qlVxomBZhcdM-FsW1ue) | |
 | 16/3/2018 | AdamK | | |
-| 23/3/2018 | Dominic | | |
+| 23/3/2018 | Dominic | Cambridge Analytica | |
 || **Trinity** || |
 | 11/5/2018 | Xenia | | |
 | 18/5/2018 | Ben | | |

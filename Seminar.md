@@ -8,7 +8,28 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 * Contact: oxcsml-public+owner@googlegroups.com
 * Calendar: [web](https://calendar.google.com/calendar/embed?src=jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com&ctz=Europe/London) || [iCal](https://calendar.google.com/calendar/ical/jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com/public/basic.ics)
 
+# Talks for Michaelmas Term 2019
 
+Date | Time |           Location   | Speaker |  Topic                  |
+|----------------|----------------|-------------|------------------------|-----------|
+| 20 September 2019 | 3:30 pm | __large__ lecture theatre | Masashi Sugiyama | Machine Learning from Weak Supervision: Towards Accurate Classification with Low Labeling Costs |
+| __7__ October 2019 | 3:30 pm | small lecture theatre | Maurizio Filippone | TBA |
+| 11 October 2019 | 3:30 pm | small lecture theatre | David Barber | Spread Divergences  |
+| 18 October 2019 | 3:30 pm | small lecture theatre | Andrew Saxe | TBA |
+
+# Talks for Trinity Term 2019
+Date | Time |           Location   | Speaker |  Topic                  |
+|----------------|----------------|-------------|------------------------|-----------|
+| 3 May 2019 | 3:30pm | small lecture theatre | Xiaowen Dong [Oxford] | A maximum-mean-discrepancy goodness-of-fit test for censored data |
+| 10 May 2019 | 3:30pm | small lecture theatre | Umut Şimşekli [Télécom ParisTech] | Nonparametric Generative Modeling via Optimal Transport and Diffusions with Provable Guarantees |
+| 17 May 2019 | 3:30pm | small lecture theatre | No seminar | Departmental Distinguished Seminar |
+| __20__ May 2019 | 3:30pm | small lecture theatre | Cédric Févotte [Toulouse] | TBD  |
+| 24 May 2019 | 3:30pm | small lecture theatre | Chris Sherlock [Lancaster] |  Fast, exact inference for discretely observed Markov jump processes using finite rate matrices |
+| __30__ May 2019 | 3:30pm | __large__ lecture theatre | Ingo Steinwart [Stuttgart] | Neural Networks: Initializations and Global Minima |
+| 31 May 2019 | 3:30pm | small lecture theatre | Eric Nalisnick [Cambridge] | Evaluating Deep Generative Models on Out-of-Distribution Inputs |
+| 7 June 2019 | 3:30pm | small lecture theatre | Kody Law [Manchester] | Bayesian Static Parameter Estimation for Partially Observed Diffusions using Multilevel Monte Carlo |
+| 14 June 2019 | 3:30pm | small lecture theatre | *Cancelled due to distinguished seminar* | TBD  |
+| 21 June 2019 | 3:30pm | small lecture theatre | Chris Nemeth [Lancaster] | TBD  |
 
 # Talks for Hilary Term 2019
 Date | Time |           Location   | Speaker |  Topic                  |
