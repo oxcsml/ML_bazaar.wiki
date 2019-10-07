@@ -88,8 +88,10 @@ The meetings on the book will overlap with the topical meetings on deep learning
 
 
 
-## Potential papers/topics/books
+##  Some papers/topics/books
 
+* LIMITS OF SPARSE CONFIGURATION MODELS AND BEYOND: GRAPHEXES AND MULTI-GRAPHEXES https://arxiv.org/pdf/1907.01605.pdf
+* Efficient Graph Generation with Graph Recurrent Attention Networks. https://arxiv.org/pdf/1910.00760.pdf
 * Emmanuel Abbe and Colin Sandon: Achieving the KS threshold in the general stochastic block model with linearized acyclic belief propagation. https://papers.nips.cc/paper/6365-achieving-the-ks-threshold-in-the-general-stochastic-block-model-with-linearized-acyclic-belief-propagation.pdf
 * Aurelien Decelle, Florent Krzakala, Cristopher Moore, Lenka Zdeborová: Asymptotic analysis of the stochastic block model for modular networks and its algorithmic applications. https://arxiv.org/abs/1109.3041
 * Benjamin Bloem-Reddy, Adam Foster, Emile Mathieu, Yee Whye Teh: Sampling and Inference for Beta Neutral-to-the-Left Models of Sparse Networks https://arxiv.org/abs/1807.03113
