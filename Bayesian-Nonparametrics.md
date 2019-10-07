@@ -8,10 +8,10 @@ The meetings on the book will overlap with the topical meetings on deep learning
 
 ## Schedule 2019-2020
 
-| Date           | Presenter   | Topic                  | Materials |
+| Date           | Presenter   | Link                  | Title |
 |----------------|-------------|------------------------|-----------|
 | 26/09/2019| Francois |  https://arxiv.org/pdf/1712.03889.pdf   |   Statistical Sparsity |
-| 3/10/2019|  | Xenia  | http://proceedings.mlr.press/v97/mehta19a/mehta19a.pdf | Stochastic Blockmodels meet Graph Neural Nets |
+| 3/10/2019|  Xenia  | http://proceedings.mlr.press/v97/mehta19a/mehta19a.pdf | Stochastic Blockmodels meet Graph Neural Nets |
 | 10/10/2019 |  Olga |  http://proceedings.mlr.press/v97/xu19e.html|  Variational Russian Roulette for Deep Bayesian Nonparametrics|
 | 17/10/2019 |   |  |  |
 | 24/10/2019 |   |  |  |
@@ -24,7 +24,8 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 12/12/2019 |   |  |  |
 
 ## Schedule 2018-2019
-
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
 | 21/09/2018 | François | Krzakal et al. 2013 | http://www.pnas.org/content/pnas/early/2013/11/22/1312486110.full.pdf |
 | 12/10/2018 | Giuseppe | Corff et al. 2018 | https://arxiv.org/abs/1808.08104 |
 | 18/10/2018 | Juho | Rosinski 2001 | http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.606.8241&rep=rep1&type=pdf |
