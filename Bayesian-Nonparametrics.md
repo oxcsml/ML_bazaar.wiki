@@ -4,10 +4,54 @@ The meetings on the book will overlap with the topical meetings on deep learning
 
 
 * **When?** Every Thursdays **12.00pm-13:00pm** 
-* **Where?** Department of Statistics, usually the first floor meeting room
+* **Where?** Department of Statistics, usually the third floor meeting room
+
+## Schedule 2019-2020
+
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+| 26/09/2019| Francois |  https://arxiv.org/pdf/1712.03889.pdf   |   Statistical Sparsity |
+| 3/10/2019|  | Xenia  | http://proceedings.mlr.press/v97/mehta19a/mehta19a.pdf | Stochastic Blockmodels meet Graph Neural Nets |
+| 10/10/2019 |  Olga |  http://proceedings.mlr.press/v97/xu19e.html|  Variational Russian Roulette for Deep Bayesian Nonparametrics|
+| 17/10/2019 |   |  |  |
+| 24/10/2019 |   |  |  |
+| 31/10/2019 |   |  |  |
+| 7/11/2019 |   |  |  |
+| 14/11/2019 |   |  |  |
+| 21/11/2019 |   |  |  |
+| 28/11/2019 |   |  |  |
+| 5/12/2019 |   |  |  |
+| 12/12/2019 |   |  |  |
+
+## Schedule 2018-2019
+
+| 21/09/2018 | François | Krzakal et al. 2013 | http://www.pnas.org/content/pnas/early/2013/11/22/1312486110.full.pdf |
+| 12/10/2018 | Giuseppe | Corff et al. 2018 | https://arxiv.org/abs/1808.08104 |
+| 18/10/2018 | Juho | Rosinski 2001 | http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.606.8241&rep=rep1&type=pdf |
+| 01/11/2018 | Francesca | Huggins et al. 2018 | https://arxiv.org/abs/1806.10234 |
+| 08/11/2018 | Sonia | Caldarelli et al. 2013, Aletti et al. 2017 | https://journals.aps.org/pre/abstract/10.1103/PhysRevE.87.020106, https://projecteuclid.org/euclid.aoap/1513328714 |
+| 15/11/2018 | François | Voitalov et al. 2018 | https://arxiv.org/abs/1811.02071 |
+| 22/11/2018 | Judith | Gao and Lafferty 2017 | https://arxiv.org/abs/1710.00862 |
+| 29/11/2018 | Cian | Farajtabar et al. 2017 | https://arxiv.org/abs/1703.07823 | 
+| 06/12/2018 | Fadhel | Nonnegative Bayesian nonparametric factor models |  |
+| 13/12/2018 | Everyone | NeurIPS 2018 | https://papers.nips.cc/book/advances-in-neural-information-processing-systems-31-2018 |
+| 31/12/2018 | Juho | Arrival time augmentation for CRM | |
+| 07/02/2019 | Xenia | Miscouridou, Caron, Teh. NeurIPS 2018 | http://papers.nips.cc/paper/7502-modelling-sparsity-heterogeneity-reciprocity-and-community-structure-in-temporal-interaction-data |
+| 14/02/2019 | Chris C | Learning of Weighted Dynamic Multi-layer Networks via Latent Gaussian Processes ||
+| 21/02/2019 | Ben | Bloem-Reddy and Teh | http://www.stats.ox.ac.uk/~bloemred/assets/papers/prob-symm-nn-bbr-teh.pdf
+| 28/02/2019 |  Giuseppe | ICLR 19 | https://openreview.net/pdf?id=BJgRDjR9tQ 
+| 07/03/2019 | Cedric Archambeau's talk | | Learning Representations to Accelerate Hyperparameter Tuning
+| 14/03/2019 | Fadhel | | https://arxiv.org/abs/1902.04714?fbclid=IwAR3N8M6oPcVSIr7fOBddlNi2bEqIF3sN0_ZJleMDkigLlpvEchXlUMBQEmg
+| 21/03/2019 | Francesca | | https://arxiv.org/pdf/1803.00816.pdf?fbclid=IwAR2dus1S_-4Qatj6-9q31vWT2F3jVduWTh3oQv0CSmHqHjc18KiFGM0MpHc
+| 28/03/2019 | Cian || https://arxiv.org/abs/1608.00874?fbclid=IwAR1bIiD8DTIja9pG7JAcgixFTcjUkImhKrGaDDBsrpv21A3QcW9ruSMSGWs
+| 04/04/2019  | NO MEETING ||
+| 11/04/2019  | NO MEETING  ||
+| 18/04/2019  | NO MEETING  ||
+|   |    ||
+| 20/06/2019 |  Jung, Lee, Staton, Yang  2018 || https://arxiv.org/abs/1812.06282
 
 
-## Schedule
+## Schedule 2017-2018
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
@@ -40,31 +84,6 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 22/06/2018 | Xenia | Chen et al. 2013. Foti et al. 2012 | http://proceedings.mlr.press/v28/chen13i.pdf https://arxiv.org/pdf/1211.4753.pdf|
 | 06/07/2018 | Everyone | ICML 2018 |https://icml.cc/Conferences/2018/Schedule?type=Poster|
 | 27/07/2018 | Giuseppe | Knapik, Salomond 2014 | https://arxiv.org/abs/1407.0335 |
-| 21/09/2018 | François | Krzakal et al. 2013 | http://www.pnas.org/content/pnas/early/2013/11/22/1312486110.full.pdf |
-| 12/10/2018 | Giuseppe | Corff et al. 2018 | https://arxiv.org/abs/1808.08104 |
-| 18/10/2018 | Juho | Rosinski 2001 | http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.606.8241&rep=rep1&type=pdf |
-| 01/11/2018 | Francesca | Huggins et al. 2018 | https://arxiv.org/abs/1806.10234 |
-| 08/11/2018 | Sonia | Caldarelli et al. 2013, Aletti et al. 2017 | https://journals.aps.org/pre/abstract/10.1103/PhysRevE.87.020106, https://projecteuclid.org/euclid.aoap/1513328714 |
-| 15/11/2018 | François | Voitalov et al. 2018 | https://arxiv.org/abs/1811.02071 |
-| 22/11/2018 | Judith | Gao and Lafferty 2017 | https://arxiv.org/abs/1710.00862 |
-| 29/11/2018 | Cian | Farajtabar et al. 2017 | https://arxiv.org/abs/1703.07823 | 
-| 06/12/2018 | Fadhel | Nonnegative Bayesian nonparametric factor models |  |
-| 13/12/2018 | Everyone | NeurIPS 2018 | https://papers.nips.cc/book/advances-in-neural-information-processing-systems-31-2018 |
-| 31/12/2018 | Juho | Arrival time augmentation for CRM | |
-| 07/02/2019 | Xenia | Miscouridou, Caron, Teh. NeurIPS 2018 | http://papers.nips.cc/paper/7502-modelling-sparsity-heterogeneity-reciprocity-and-community-structure-in-temporal-interaction-data |
-| 14/02/2019 | Chris C | Learning of Weighted Dynamic Multi-layer Networks via Latent Gaussian Processes ||
-| 21/02/2019 | Ben | Bloem-Reddy and Teh | http://www.stats.ox.ac.uk/~bloemred/assets/papers/prob-symm-nn-bbr-teh.pdf
-| 28/02/2019 |  Giuseppe | ICLR 19 | https://openreview.net/pdf?id=BJgRDjR9tQ 
-| 07/03/2019 | Cedric Archambeau's talk | | Learning Representations to Accelerate Hyperparameter Tuning
-| 14/03/2019 | Fadhel | | https://arxiv.org/abs/1902.04714?fbclid=IwAR3N8M6oPcVSIr7fOBddlNi2bEqIF3sN0_ZJleMDkigLlpvEchXlUMBQEmg
-| 21/03/2019 | Francesca | | https://arxiv.org/pdf/1803.00816.pdf?fbclid=IwAR2dus1S_-4Qatj6-9q31vWT2F3jVduWTh3oQv0CSmHqHjc18KiFGM0MpHc
-| 28/03/2019 | Cian || https://arxiv.org/abs/1608.00874?fbclid=IwAR1bIiD8DTIja9pG7JAcgixFTcjUkImhKrGaDDBsrpv21A3QcW9ruSMSGWs
-| 04/04/2019  | NO MEETING ||
-| 11/04/2019  | NO MEETING  ||
-| 18/04/2019  | NO MEETING  ||
-|   |    ||
-| 20/06/2019 |  Jung, Lee, Staton, Yang  2018 || https://arxiv.org/abs/1812.06282
-
 
 
 
