@@ -14,8 +14,10 @@ Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 20 September 2019 | 3:30 pm | __large__ lecture theatre | Masashi Sugiyama | Machine Learning from Weak Supervision: Towards Accurate Classification with Low Labeling Costs |
 | __7__ October 2019 | 3:30 pm | small lecture theatre | Maurizio Filippone | TBA |
-| 11 October 2019 | 3:30 pm | __lecture theatre B, Wolfson__ | David Barber | Spread Divergences  |
+| 11 October 2019 | 3:30 pm | __Lecture Theatre B, Wolfson Building, 15 Parks Rd__ | David Barber | Spread Divergences  |
 | 18 October 2019 | 3:30 pm | small lecture theatre | Andrew Saxe | TBA |
+| 24 October 2019 | 3:30 pm | TBA | Bert Kappen | Training a quantum system to represent classical data |
+
 
 # Talks for Trinity Term 2019
 Date | Time |           Location   | Speaker |  Topic                  |
