@@ -13,7 +13,7 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 20 September 2019 | 3:30 pm | __large__ lecture theatre | Masashi Sugiyama | Machine Learning from Weak Supervision: Towards Accurate Classification with Low Labeling Costs |
-| __7__ October 2019 | 3:30 pm | small lecture theatre | Maurizio Filippone | TBA |
+| __7__ October 2019 | 3:30 pm | small lecture theatre | Maurizio Filippone | Walsh-Hadamard Variational Inference for Bayesian Deep Learning |
 | 11 October 2019 | 3:30 pm | __Lecture Theatre B, Wolfson Building, 15 Parks Rd__ | David Barber | Spread Divergences  |
 | 18 October 2019 | 3:30 pm | small lecture theatre | Andrew Saxe | Dynamics of generalization error in overparametrized neural networks |
 | 24 October 2019 | 3:30 pm | __Lecture Theatre B, Wolfson Building, 15 Parks Rd__ | Bert Kappen | Training a quantum system to represent classical data |
