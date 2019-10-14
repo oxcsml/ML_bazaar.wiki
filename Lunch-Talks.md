@@ -13,7 +13,7 @@ Tsars: Yee Whye, Anthony
 * If you find you cannot give a talk at your allocated date, try switching with others.
 * If you would like to discuss with somebody, or give a dry run, please contact Anthony or Yee Whye a few days in advance and we can meet to discuss.
 
-| Date           | Presenter   | Topic                  | Materials |
+| Date           | Presenter   | Topic                  | Extra Links |
 |----------------|-------------|------------------------|-----------|
 || **Michaelmas** || |
 16/10/2019 | Dominic Richards | The role of cats throughout history | |
