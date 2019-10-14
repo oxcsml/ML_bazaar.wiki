@@ -16,7 +16,35 @@ Tsars: Yee Whye, Anthony
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 || **Michaelmas** || |
-date | name | topic | reference |
+16/10/2019 | Dominic Richards | The role of cats throughout history | |
+23/10/2019 | Yee Whye Teh | | |
+30/10/2019 | Aaron Jin Xu | | |
+06/11/2019 | Jean-Francois Ton | | |
+13/11/2019 | Aidan Gomez | | |
+20/11/2019 | Robert Hu | | |
+27/11/2019 | Bobby He | | |
+04/12/2019 | Anthony Caterini | | |
+
+Next up:
+* Giuseppe Di Benedetto
+* Tim Rudner
+* Fadhel Ayed
+* Emile Mathieu
+* David Rindt
+* Bryn Elesedy
+* Sheheryar Zaidi
+* Bradley Gram-Hansen
+* Emilien Dupont
+* Michael Hutchinson
+* Adam Foster
+* Adam Golinski
+* Yuan Zhou
+* Alan Chau
+* Adam Kosiorek
+* Joost van Amersfoort
+* Charline Le Lan
+* Xenia Miscouridou
+
 
 
 ## Past presentations:
