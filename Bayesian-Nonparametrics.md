@@ -13,7 +13,7 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 26/09/2019| Francois |  https://arxiv.org/pdf/1712.03889.pdf   |   Statistical Sparsity |
 | 3/10/2019|  Xenia  | http://proceedings.mlr.press/v97/mehta19a/mehta19a.pdf | Stochastic Blockmodels meet Graph Neural Nets |
 | 10/10/2019 |  Olga |  http://proceedings.mlr.press/v97/xu19e.html|  Variational Russian Roulette for Deep Bayesian Nonparametrics|
-| 17/10/2019 |   |  |  |
+| 17/10/2019 |  James  | http://proceedings.mlr.press/v97/chen19b/chen19b.pdf |  Stein Point Markov Chain Monte Carlo|
 | 24/10/2019 |   |  |  |
 | 31/10/2019 |   |  |  |
 | 7/11/2019 |   |  |  |
