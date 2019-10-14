@@ -16,35 +16,7 @@ Tsars: Yee Whye, Anthony
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 || **Michaelmas** || |
-26/10/2018 | Emile Mathieu | Paris Commune 1871 | |
-2/11/2018 | Chris Maddison | Octopus Intelligence | |
-9/11/2018 | Tom Rainforth | NIPS Reviewing Experiment | |
-16/11/2018 | Ben Bloem-Reddy | Culture and Objectives in Stats and ML | [Slides](http://www.stats.ox.ac.uk/~bloemred/assets/slides/stats-ml-lunch-talk.pdf) |
-23/11/2018 | Bradley Gram-Hansen | AI for social good | |
-30/11/2018 | Fadhel Ayed | Gilet Jaunes Movement | |
-18/1/2019 | Anthony Caterini | Miles Davis | |
-25/1/2019 | Juho Lee | Dark side of Korean graduate schools | |
-1/2/2019 | No Talk | | |
-8/2/2019 | David Rindt | Blue Animals | |
-15/2/2019 | Aaron Jin Xu | A Flavour of Ancient Egyptian Hieraglyphs | |
-22/2/2019 | Xenia Miscouridou | Plato's academy in Ancient Greece | |
-1/3/2019 | No Talk | | |
-8/3/2019 | Dominic Richards | | |
-15/3/2019 | Jean-Francois Ton | Magic | |
-22/3/2019 | Yee Whye | Despatches from dataland | |
-29/3/2019 | Emilien Dupont | Generative Art | |
-5/4/2019 | Adam Golinski | Manhattan Project and AI Geopolitics | |
-12/4/2019 | Easter break | | |
-19/4/2019 | Easter break | | |
-26/4/2019 | Adam Foster | Are we living through a Gold Rush? | |
-10/5/2019 | Giuseppe Di Benedetto | Bernini vs. Borromini | |
-17/5/2019 | No Talk | | |
-24/5/2019 | Robert Hu | Economical Independence: A Primer | |
-31/5/2019 | Frauke Harms | Non-machine learning | |
-7/6/2019 | Yuan Zhou | Healthy lifestyle - Facts and Fraud | |
-14/6/2019 | Joost van Amersfoort | Oxford Psychedelic Society and the Psychedelic Renaissance | |
-21/6/2019 | Aidan Gomez | [for.ai](https://for.ai) | |
-28/6/2019 | Alan Chau | Martial Arts | |
+date | name | topic | reference |
 
 
 ## Past presentations:
