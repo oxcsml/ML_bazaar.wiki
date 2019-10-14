@@ -7,9 +7,9 @@ Most meetings at the Department of Statistics [St Giles' building](https://www.g
  
 Time | Meeting|                           
 |----------------|-----------------|
-|W 1100-1230| [[Deep Learning and Probabilistic Inference]]  |
+|W 1100-1200| [[Deep Learning and Probabilistic Inference]]  |
+|W 1200-1300| [[Lunch talks]]| |
 |T 1200-1300| [[Bayesian Nonparametrics]]  | 
-|F 1200-1300| [[Lunch talks]]| |
 |F 1530-1630| [[Seminar]] |
 
 Other machine learning meetings across Oxford:
