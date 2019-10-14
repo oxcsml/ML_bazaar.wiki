@@ -35,7 +35,7 @@ Tsars: Yee Whye, Anthony
 7/6/2019 | Yuan Zhou | Healthy lifestyle - Facts and Fraud | |
 14/6/2019 | Joost van Amersfoort | Oxford Psychedelic Society and the Psychedelic Renaissance | |
 21/6/2019 | Aidan Gomez | [for.ai](https://for.ai) | |
-28/6/2019 | Alan Chau | | |
+28/6/2019 | Alan Chau | Martial Arts | |
 
 ### First up on next round of scheduling:
 * Tim Rudner
