@@ -104,7 +104,6 @@ Tsars: Yee Whye, Anthony
 | 15/6/2018 |  Qinyi  | | |
 | 22/6/2018 | AdamF | | |
 | 29/6/2018 | Stefan | | |
-
 || **2016-2017** || |
 |19/01/2017|Chris J. Maddison| The Generalized Reparameterization Gradient |[Paper](https://arxiv.org/abs/1610.02287)|
 |26/01/2017|Xenia| Completely Random Measures for modelling block structured networks|[Paper](https://arxiv.org/abs/1507.02925)|
