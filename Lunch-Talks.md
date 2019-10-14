@@ -18,7 +18,7 @@ Tsars: Yee Whye, Anthony
 || **Michaelmas** || |
 16/10/2019 | Dominic Richards | The role of cats throughout history | |
 23/10/2019 | Yee Whye Teh | | |
-30/10/2019 | Aaron Jin Xu | | |
+30/10/2019 | Jin Xu | | |
 06/11/2019 | Jean-Francois Ton | | |
 13/11/2019 | Aidan Gomez | | |
 20/11/2019 | Robert Hu | | |
@@ -61,7 +61,7 @@ Next up:
 25/1/2019 | Juho Lee | Dark side of Korean graduate schools | |
 1/2/2019 | No Talk | | |
 8/2/2019 | David Rindt | Blue Animals | |
-15/2/2019 | Aaron Jin Xu | A Flavour of Ancient Egyptian Hieraglyphs | |
+15/2/2019 | Jin Xu | A Flavour of Ancient Egyptian Hieraglyphs | |
 22/2/2019 | Xenia Miscouridou | Plato's academy in Ancient Greece | |
 1/3/2019 | No Talk | | |
 8/3/2019 | Dominic Richards | | |
