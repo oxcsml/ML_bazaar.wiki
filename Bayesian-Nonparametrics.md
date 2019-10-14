@@ -8,6 +8,7 @@ The meetings on the book will overlap with the topical meetings on deep learning
 
 ## Schedule MT 2019
 Organizer: Xenia Miscouridou
+
 | Date           | Presenter   | Link                  | Title |
 |----------------|-------------|------------------------|-----------|
 | 26/09/2019| Francois |  https://arxiv.org/pdf/1712.03889.pdf   |   Statistical Sparsity |
@@ -30,6 +31,7 @@ Organizer: Xenia Miscouridou
 
 ## Schedule HT and TT 2019
 Organizer: Xenia Miscouridou
+
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 | 07/02/2019 | Xenia | Miscouridou, Caron, Teh. NeurIPS 2018 | http://papers.nips.cc/paper/7502-modelling-sparsity-heterogeneity-reciprocity-and-community-structure-in-temporal-interaction-data |
