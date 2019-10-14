@@ -3,11 +3,11 @@ In the BNP meetings, we will alternate one week reading the new book on BNP by G
 The meetings on the book will overlap with the topical meetings on deep learning, while for those on papers there won't be any overlapping with other reading groups.
 
 
-* **When?** Every Thursdays **12.00pm-13:00pm** 
+* **When?** Every Tuesday **12.30pm-13:30pm** 
 * **Where?** Department of Statistics, usually the third floor meeting room
 
-## Schedule 2019-2020
-
+## Schedule MT 2019
+Organizer: Xenia Miscouridou
 | Date           | Presenter   | Link                  | Title |
 |----------------|-------------|------------------------|-----------|
 | 26/09/2019| Francois |  https://arxiv.org/pdf/1712.03889.pdf   |   Statistical Sparsity |
@@ -23,20 +23,15 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 3/12/2019 |   |  |  |
 | 10/12/2019 | NeurIPS week   |  |  |
 
-## Schedule 2018-2019
+
+
+* **When?** Every Thursday **12.30pm-13:30pm** 
+* **Where?** Department of Statistics, usually the third floor meeting room
+
+## Schedule HT and TT 2019
+Organizer: Xenia Miscouridou
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-| 21/09/2018 | François | Krzakal et al. 2013 | http://www.pnas.org/content/pnas/early/2013/11/22/1312486110.full.pdf |
-| 12/10/2018 | Giuseppe | Corff et al. 2018 | https://arxiv.org/abs/1808.08104 |
-| 18/10/2018 | Juho | Rosinski 2001 | http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.606.8241&rep=rep1&type=pdf |
-| 01/11/2018 | Francesca | Huggins et al. 2018 | https://arxiv.org/abs/1806.10234 |
-| 08/11/2018 | Sonia | Caldarelli et al. 2013, Aletti et al. 2017 | https://journals.aps.org/pre/abstract/10.1103/PhysRevE.87.020106, https://projecteuclid.org/euclid.aoap/1513328714 |
-| 15/11/2018 | François | Voitalov et al. 2018 | https://arxiv.org/abs/1811.02071 |
-| 22/11/2018 | Judith | Gao and Lafferty 2017 | https://arxiv.org/abs/1710.00862 |
-| 29/11/2018 | Cian | Farajtabar et al. 2017 | https://arxiv.org/abs/1703.07823 | 
-| 06/12/2018 | Fadhel | Nonnegative Bayesian nonparametric factor models |  |
-| 13/12/2018 | Everyone | NeurIPS 2018 | https://papers.nips.cc/book/advances-in-neural-information-processing-systems-31-2018 |
-| 31/12/2018 | Juho | Arrival time augmentation for CRM | |
 | 07/02/2019 | Xenia | Miscouridou, Caron, Teh. NeurIPS 2018 | http://papers.nips.cc/paper/7502-modelling-sparsity-heterogeneity-reciprocity-and-community-structure-in-temporal-interaction-data |
 | 14/02/2019 | Chris C | Learning of Weighted Dynamic Multi-layer Networks via Latent Gaussian Processes ||
 | 21/02/2019 | Ben | Bloem-Reddy and Teh | http://www.stats.ox.ac.uk/~bloemred/assets/papers/prob-symm-nn-bbr-teh.pdf
@@ -52,23 +47,31 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 20/06/2019 |  Jung, Lee, Staton, Yang  2018 || https://arxiv.org/abs/1812.06282
 
 
-## Schedule 2017-2018
+
+## Schedule MT 2018 
+Organizer: Juho Lee
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-| 15/09/2017| Marco | Petrone, Rousseau, Scricciolo | https://academic.oup.com/biomet/article/101/2/285/1776208/Bayes-and-empirical-Bayes-do-they-merge |
-| 22/09/2017| Fadhel | Book: Ghosal, Van der Vaart. | Chapter 3, sections 3.1-3.4 |
-| 29/09/2017 | Francois | Barndorff-Nielsen, Lunde, Shepard, Veraart | http://onlinelibrary.wiley.com/doi/10.1111/sjos.12056/epdf |
-| 13/10/2017 | Giuseppe  | Book: Ghosal, Van der Vaart. | Chapter 3, sections 3.5-3.7 |
-| 20/10/2017 | Xenia |  Yurochkin, Nguyen | https://arxiv.org/pdf/1610.09034.pdf |
-| 27/10/2017 | Marco | Book: Ghosal, Van der Vaart. | Chapter 4, Sections 4.1-4.2 |
-| 03/11/2017 | Konstantina | Xu, Xu, Saria | https://arxiv.org/pdf/1608.05182.pdf |
-| 17/11/2017 | Ben |  Bloem-Reddy, Orbanz | https://arxiv.org/pdf/1710.02159.pdf |
-| 24/11/2017 | Marco  |Book: Ghosal, Van der Vaart. | Chapter 4, Sections 4.3.1-4.3.3 |
-| 01/12/2017 | Chris |  Carmona, Nieto-Barajas, Canale  | https://arxiv.org/pdf/1612.00083v2.pdf  |
-| 08/12/2017 | Francois |  Book: Ghosal, Van der Vaart.   | Chapter 4.3.4-4.4  |
-| 15/12/2017 | everybody |  review of some NIPS papers  |  |
-| 12/01/2018 | Marco |  Book: Ghosal, Van der Vaart. | Chapter 4.5-4.7  |
+| 21/09/2018 | François | Krzakal et al. 2013 | http://www.pnas.org/content/pnas/early/2013/11/22/1312486110.full.pdf |
+| 12/10/2018 | Giuseppe | Corff et al. 2018 | https://arxiv.org/abs/1808.08104 |
+| 18/10/2018 | Juho | Rosinski 2001 | http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.606.8241&rep=rep1&type=pdf |
+| 01/11/2018 | Francesca | Huggins et al. 2018 | https://arxiv.org/abs/1806.10234 |
+| 08/11/2018 | Sonia | Caldarelli et al. 2013, Aletti et al. 2017 | https://journals.aps.org/pre/abstract/10.1103/PhysRevE.87.020106, https://projecteuclid.org/euclid.aoap/1513328714 |
+| 15/11/2018 | François | Voitalov et al. 2018 | https://arxiv.org/abs/1811.02071 |
+| 22/11/2018 | Judith | Gao and Lafferty 2017 | https://arxiv.org/abs/1710.00862 |
+| 29/11/2018 | Cian | Farajtabar et al. 2017 | https://arxiv.org/abs/1703.07823 | 
+| 06/12/2018 | Fadhel | Nonnegative Bayesian nonparametric factor models |  |
+| 13/12/2018 | Everyone | NeurIPS 2018 | https://papers.nips.cc/book/advances-in-neural-information-processing-systems-31-2018 |
+| 31/12/2018 | Juho | Arrival time augmentation for CRM | |
+
+
+## Schedule HT and TT 2018
+Organizer: Marco Battiston
+
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+ 12/01/2018 | Marco |  Book: Ghosal, Van der Vaart. | Chapter 4.5-4.7  |
 | 19/01/2018 | Fadhel |  Book: Ghosal, Van der Vaart.   | Chapter 5  |
 | 26/01/2018 | Giuseppe |  Nguyen 2013    | http://dept.stat.lsa.umich.edu/~xuanlong/Papers/Nguyen-AOS-12.pdf |
 | 02/02/2018 | Judith |  Szabo, Van Zanten 2017   | https://arxiv.org/pdf/1711.03149.pdf |
@@ -86,6 +89,25 @@ The meetings on the book will overlap with the topical meetings on deep learning
 | 06/07/2018 | Everyone | ICML 2018 |https://icml.cc/Conferences/2018/Schedule?type=Poster|
 | 27/07/2018 | Giuseppe | Knapik, Salomond 2014 | https://arxiv.org/abs/1407.0335 |
 
+
+
+## Schedule MT 2017
+Organizer: Marco Battiston
+
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+| 15/09/2017| Marco | Petrone, Rousseau, Scricciolo | https://academic.oup.com/biomet/article/101/2/285/1776208/Bayes-and-empirical-Bayes-do-they-merge |
+| 22/09/2017| Fadhel | Book: Ghosal, Van der Vaart. | Chapter 3, sections 3.1-3.4 |
+| 29/09/2017 | Francois | Barndorff-Nielsen, Lunde, Shepard, Veraart | http://onlinelibrary.wiley.com/doi/10.1111/sjos.12056/epdf |
+| 13/10/2017 | Giuseppe  | Book: Ghosal, Van der Vaart. | Chapter 3, sections 3.5-3.7 |
+| 20/10/2017 | Xenia |  Yurochkin, Nguyen | https://arxiv.org/pdf/1610.09034.pdf |
+| 27/10/2017 | Marco | Book: Ghosal, Van der Vaart. | Chapter 4, Sections 4.1-4.2 |
+| 03/11/2017 | Konstantina | Xu, Xu, Saria | https://arxiv.org/pdf/1608.05182.pdf |
+| 17/11/2017 | Ben |  Bloem-Reddy, Orbanz | https://arxiv.org/pdf/1710.02159.pdf |
+| 24/11/2017 | Marco  |Book: Ghosal, Van der Vaart. | Chapter 4, Sections 4.3.1-4.3.3 |
+| 01/12/2017 | Chris |  Carmona, Nieto-Barajas, Canale  | https://arxiv.org/pdf/1612.00083v2.pdf  |
+| 08/12/2017 | Francois |  Book: Ghosal, Van der Vaart.   | Chapter 4.3.4-4.4  |
+| 15/12/2017 | everybody |  review of some NIPS papers  |  |
 
 
 ##  Some papers/topics/books
