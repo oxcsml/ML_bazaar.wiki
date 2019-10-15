@@ -13,10 +13,38 @@ Tsars: Yee Whye, Anthony
 * If you find you cannot give a talk at your allocated date, try switching with others.
 * If you would like to discuss with somebody, or give a dry run, please contact Anthony or Yee Whye a few days in advance and we can meet to discuss.
 
-| Date           | Presenter   | Topic                  | Materials |
+| Date           | Presenter   | Topic                  | Extra Links |
 |----------------|-------------|------------------------|-----------|
 || **Michaelmas** || |
-date | name | topic | reference |
+16/10/2019 | Dominic Richards | The role of cats throughout history | |
+23/10/2019 | Yee Whye Teh | | |
+30/10/2019 | Jin Xu | | |
+06/11/2019 | Jean-Francois Ton | | |
+13/11/2019 | Aidan Gomez | | |
+20/11/2019 | Robert Hu | | |
+27/11/2019 | Bobby He | | |
+04/12/2019 | Anthony Caterini | | |
+
+Next up:
+* Giuseppe Di Benedetto
+* Tim Rudner
+* Fadhel Ayed
+* Emile Mathieu
+* David Rindt
+* Bryn Elesedy
+* Sheheryar Zaidi
+* Bradley Gram-Hansen
+* Emilien Dupont
+* Michael Hutchinson
+* Adam Foster
+* Adam Golinski
+* Yuan Zhou
+* Alan Chau
+* Adam Kosiorek
+* Joost van Amersfoort
+* Charline Le Lan
+* Xenia Miscouridou
+
 
 
 ## Past presentations:
@@ -33,7 +61,7 @@ date | name | topic | reference |
 25/1/2019 | Juho Lee | Dark side of Korean graduate schools | |
 1/2/2019 | No Talk | | |
 8/2/2019 | David Rindt | Blue Animals | |
-15/2/2019 | Aaron Jin Xu | A Flavour of Ancient Egyptian Hieraglyphs | |
+15/2/2019 | Jin Xu | A Flavour of Ancient Egyptian Hieraglyphs | |
 22/2/2019 | Xenia Miscouridou | Plato's academy in Ancient Greece | |
 1/3/2019 | No Talk | | |
 8/3/2019 | Dominic Richards | | |
