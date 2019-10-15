@@ -113,7 +113,7 @@ Organizer: Marco Battiston
 
 
 ##  Some papers/topics/books
-
+* NONPARAMETRIC BAYESIAN MULTI-ARMED BANDITS FOR SINGLE CELL EXPERIMENT DESIGN https://arxiv.org/pdf/1910.05355.pdf
 * LIMITS OF SPARSE CONFIGURATION MODELS AND BEYOND: GRAPHEXES AND MULTI-GRAPHEXES https://arxiv.org/pdf/1907.01605.pdf
 * Efficient Graph Generation with Graph Recurrent Attention Networks. https://arxiv.org/pdf/1910.00760.pdf
 * Emmanuel Abbe and Colin Sandon: Achieving the KS threshold in the general stochastic block model with linearized acyclic belief propagation. https://papers.nips.cc/paper/6365-achieving-the-ks-threshold-in-the-general-stochastic-block-model-with-linearized-acyclic-belief-propagation.pdf
