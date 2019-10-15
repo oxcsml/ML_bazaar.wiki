@@ -13,8 +13,8 @@ Organisers: Yee Whye
 |16/10/2019| AISTATS submissions 1: AdamF, Yuan, Anthony+Rob |  | |
 |23/10/2019| visitor: Tomas Geffner |  | |
 |30/10/2019| Umut Simsekli |  | |
-|6/11/2019|  |  | |
-|13/11/2019|  |  | |
+|6/11/2019| AISTATS submissions 2:  |  | |
+|13/11/2019| New students: Michael, Sheh, Bobby, Bryn |  | |
 |20/11/2019|  |  | |
 |27/11/2019|  |  | |
 |4/12/2019|  |  | |
