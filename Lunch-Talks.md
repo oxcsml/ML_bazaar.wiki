@@ -19,7 +19,7 @@ Tsars: Yee Whye, Anthony
 16/10/2019 | Dominic Richards | The role of cats throughout history | |
 23/10/2019 | Yee Whye Teh | | |
 30/10/2019 | Jin Xu | | |
-06/11/2019 | Jean-Francois Ton | | |
+06/11/2019 | Tim Rudner | | |
 13/11/2019 | Aidan Gomez | | |
 20/11/2019 | Robert Hu | | |
 27/11/2019 | Bobby He | | |
@@ -27,7 +27,7 @@ Tsars: Yee Whye, Anthony
 
 Next up:
 * Giuseppe Di Benedetto
-* Tim Rudner
+* Jean-Francois Ton
 * Fadhel Ayed
 * Emile Mathieu
 * David Rindt
