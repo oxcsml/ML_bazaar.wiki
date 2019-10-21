@@ -10,12 +10,12 @@ Organisers: Yee Whye
 |---|---|---|---|
 |2/10/2019| [Chemical Structure Elucidation from Mass Spectrometry by Matching Substructures](https://arxiv.org/abs/1811.07886) Bingquan | group admin | |
 |9/10/2019|  visitor: Karl Stelzner |  | |
-|16/10/2019| AISTATS submissions 1: AdamF, Yuan, Anthony+Rob |  | |
+|16/10/2019| Recent submissions 1: AdamF, Yuan, Anthony+Rob |  | |
 |23/10/2019| visitor: Tomas Geffner |  | |
 |30/10/2019| Umut Simsekli |  | |
-|6/11/2019| AISTATS submissions 2:  |  | |
+|6/11/2019| Recent submissions 2: Jin, Jeff, Joost |  | |
 |13/11/2019| New students: Michael, Sheh, Bobby, Bryn |  | |
-|20/11/2019|  |  | |
+|20/11/2019| Recent submissions 3: Tim, Bradley,  |  | |
 |27/11/2019|  |  | |
 |4/12/2019|  |  | |
 
