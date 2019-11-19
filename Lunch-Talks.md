@@ -17,12 +17,12 @@ Tsars: Yee Whye, Anthony
 |----------------|-------------|------------------------|-----------|
 || **Michaelmas** || |
 16/10/2019 | Dominic Richards | The role of cats throughout history | |
-30/10/2019 | Yee Whye Teh | | |
-06/11/2019 | Tim Rudner | | |
-13/11/2019 | Aidan Gomez | | |
-20/11/2019 | Robert Hu | | |
+30/10/2019 | Yee Whye Teh | The azolla event | |
+06/11/2019 | Tim Rudner | Existentialism | |
+13/11/2019 | Aidan Gomez | Parties at NeurIPS | |
+20/11/2019 | Anthony Caterini | Match-Fixing in sports | |
 27/11/2019 | Bobby He | | |
-04/12/2019 | Anthony Caterini | | |
+04/12/2019 | Robert Hu | | |
 
 Next up:
 * Jin Xu
