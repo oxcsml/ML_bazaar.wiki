@@ -19,39 +19,13 @@ Organisers: Yee Whye
 |27/11/2019| Representation learning and mutual information (AdamF, AdamK, Jef)|  | |
 |4/12/2019| Recent submissions 3: Seb, Tim, Tom/student |  | |
 
-## Interesting papers roster:
-
-* The person at the top of the list is next in line to present.
-* If they cannot present, e.g. if they are presenting deep dive topic or if they are away, it is their responsibility to let people know who is presenting.
-* The presenter will be moved to the bottom of the list
-* Pick a paper or set of papers on a topic that you found interesting and that you think the ground should know about as well.  You can pick papers from the list below.
-* Prepare a 15-20 min presentation, leaving 10 min for questions and discussions. 
-
-| Roster| Notes| 
-|-----|---|
-| Tom||
-| Edwin||
-| Tim||
-| Joost||
-| AdamG||
-| AdamK||
-| Bradley||
-| Emile||
-| Jin||
-| Yuan||
-| AdamF||
-| Xenia||
-| Bobby||
-| Anthony||
-| Bryn||
-| Aidan||
-| Jef||
-| Kaspar||
-| Rob||
-| Umut ||
 
 
-## Deep dive topics
+## potential topics
+
+* differential privacy (michael)
+* robust machine learning (sheh)
+
 
 Deep generative models and related:
 * Relationships between VAE / AE and [Probabilistic, Robust] PCA / Factor Analysis / ICA: [nice slides](https://www.cs.ubc.ca/~schmidtm/Courses/540-W16/L12.pdf), [Hidden Talents of the Variational Autoencoder](https://arxiv.org/pdf/1706.05148.pdf)
