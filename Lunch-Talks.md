@@ -21,7 +21,7 @@ Tsars: Yee Whye, Anthony
 06/11/2019 | Tim Rudner | Existentialism | |
 13/11/2019 | Aidan Gomez | Parties at NeurIPS | |
 20/11/2019 | Anthony Caterini | Match-Fixing in sports | |
-27/11/2019 | Bobby He | | |
+27/11/2019 | Bobby He | Suboptimal Transport | |
 04/12/2019 | Robert Hu | | |
 
 Next up:
