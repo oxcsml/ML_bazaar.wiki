@@ -3,7 +3,7 @@ This reading groups a merged of the [Probabilistic Inference](https://github.com
 
 The meetings are held in the Department of Statistics. We'll meet on a weekly basis on ***Wednesdays 1100-1300***, with an hour reading group or presentation, and an hour with lunch and talk.  ***Meetings will be in Open Research Zone on Floor 2***.  We have group admin meeting 1030-1100 every few weeks.
 
-Organisers: Yee Whye
+Organisers: Bryn Elesedy
 
 ## Michaelmas 2019
 | Date| Presentation | Admin | Lunch Talk | 
@@ -17,7 +17,7 @@ Organisers: Yee Whye
 |13/11/2019| New students: Michael, Sheh, Bobby, Bryn |  | |
 |20/11/2019| Double Decent Curve (Dom Richards) |  | |
 |27/11/2019| Representation learning and mutual information (AdamF, AdamK, Jef)|  | |
-|4/12/2019| Recent submissions 3: Seb, Tim, Tom/student |  | |
+|4/12/2019| Recent submissions 3: Tim, Benjie |  | |
 
 
 
@@ -25,16 +25,19 @@ Organisers: Yee Whye
 
 * differential privacy (michael)
 * robust machine learning (sheh)
+* implicit generative models. tom
+* Gauge convolutions from Taco Cohen
+* neurips exciting things
+* ICML and UAI submissions after deadline + Tim, Benjie, Bobby
+* NN compression, quantization
 
 
 Deep generative models and related:
 * Relationships between VAE / AE and [Probabilistic, Robust] PCA / Factor Analysis / ICA: [nice slides](https://www.cs.ubc.ca/~schmidtm/Courses/540-W16/L12.pdf), [Hidden Talents of the Variational Autoencoder](https://arxiv.org/pdf/1706.05148.pdf)
-* implicit generative models. tom
 * nonlinear ICA, self-supervised learning and contrastive predictive coding. 
 * Unbiased Implicit Variational Inference https://arxiv.org/abs/1808.02078
 
 geometries, symmetries and relations:
-* Gauge convolutions from Taco Cohen
 * Geometric deep learning (graph convolution)
 * https://deepai.org/publication/an-explicitly-relational-neural-network-architecture
 
