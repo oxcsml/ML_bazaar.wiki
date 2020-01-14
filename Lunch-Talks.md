@@ -39,12 +39,12 @@ Next up:
 * Adam Golinski
 * Yuan Zhou
 * Alan Chau
-* Adam Kosiorek
 * Joost van Amersfoort
 * Charline Le Lan
 * Xenia Miscouridou
-
-
+* Adam Kosiorek
+* Giuseppe di Benedetto
+* Fadhel Ayed
 
 ## Past presentations:
 | Date           | Presenter   | Topic                  | Materials |
