@@ -22,13 +22,12 @@ Tsars: Yee Whye, Anthony
 13/11/2019 | Aidan Gomez | Parties at NeurIPS | |
 20/11/2019 | Anthony Caterini | Match-Fixing in sports | |
 27/11/2019 | Bobby He | Suboptimal Transport | |
-04/12/2019 | Robert Hu | | |
+04/12/2019 | Robert Hu | Steak: A prime(r) cut , part 1 | |
+|| **Hilary** || |
+15/01/2020 | Jin Xu | Wei-Jin Demeanor | | 
 
 Next up:
-* Jin Xu
-* Giuseppe Di Benedetto
 * Jean-Francois Ton
-* Fadhel Ayed
 * Emile Mathieu
 * David Rindt
 * Bryn Elesedy
