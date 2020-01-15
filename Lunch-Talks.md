@@ -28,13 +28,13 @@ Tsars: Yee Whye, Anthony
 22/01/2020 | Emile Mathieu | |
 
 Next up:
-* Jean-Francois Ton
 * David Rindt
 * Bryn Elesedy
 * Sheheryar Zaidi
 * Bradley Gram-Hansen
 * Emilien Dupont
 * Michael Hutchinson
+* Jean-Francois Ton
 * Adam Foster
 * Adam Golinski
 * Yuan Zhou
