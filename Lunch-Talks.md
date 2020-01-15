@@ -13,18 +13,18 @@ Tsars: Yee Whye, Anthony
 * If you find you cannot give a talk at your allocated date, try switching with others.
 * If you would like to discuss with somebody, or give a dry run, please contact Anthony or Yee Whye a few days in advance and we can meet to discuss.
 
-| Date           | Presenter   | Topic                  | Extra Links |
-|----------------|-------------|------------------------|-----------|
+| Date           | Presenter   | Topic                  |
+|----------------|-------------|------------------------|
 || **Michaelmas** || |
-16/10/2019 | Dominic Richards | The role of cats throughout history | |
-30/10/2019 | Yee Whye Teh | The azolla event | |
-06/11/2019 | Tim Rudner | Existentialism | |
-13/11/2019 | Aidan Gomez | Parties at NeurIPS | |
-20/11/2019 | Anthony Caterini | Match-Fixing in sports | |
-27/11/2019 | Bobby He | Suboptimal Transport | |
-04/12/2019 | Robert Hu | Steak: A prime(r) cut , part 1 | |
+16/10/2019 | Dominic Richards | The role of cats throughout history |
+30/10/2019 | Yee Whye Teh | The azolla event |
+06/11/2019 | Tim Rudner | Existentialism |
+13/11/2019 | Aidan Gomez | Parties at NeurIPS |
+20/11/2019 | Anthony Caterini | Match-Fixing in sports |
+27/11/2019 | Bobby He | Suboptimal Transport |
+04/12/2019 | Robert Hu | Steak: A prime(r) cut , part 1 |
 || **Hilary** || |
-15/01/2020 | Jin Xu | Wei-Jin Demeanor | | 
+15/01/2020 | Jin Xu | Wei-Jin Demeanor |
 
 Next up:
 * Jean-Francois Ton
