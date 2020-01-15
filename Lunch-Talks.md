@@ -25,10 +25,10 @@ Tsars: Yee Whye, Anthony
 04/12/2019 | Robert Hu | Steak: A prime(r) cut , part 1 |
 || **Hilary** || |
 15/01/2020 | Jin Xu | Wei-Jin Demeanor |
+22/01/2020 | Emile Mathieu | |
 
 Next up:
 * Jean-Francois Ton
-* Emile Mathieu
 * David Rindt
 * Bryn Elesedy
 * Sheheryar Zaidi
