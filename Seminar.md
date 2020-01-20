@@ -8,6 +8,16 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 * Contact: oxcsml-public+owner@googlegroups.com
 * Calendar: [web](https://calendar.google.com/calendar/embed?src=jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com&ctz=Europe/London) || [iCal](https://calendar.google.com/calendar/ical/jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com/public/basic.ics)
 
+# Talks for Hilary Term 2020
+
+Date | Time |           Location   | Speaker |  Topic                  |
+|----------------|----------------|-------------|------------------------|-----------|
+| 24 January 2020 | 3:30 pm | small lecture theatre | Alessandro Barp | Sampling Distributions on Manifolds with Hamiltonian Monte Carlo |
+| 13 February 2020 | TBA | TBA | Nicolas Heess | TBA |
+| 28 February 2020 | 3:30 pm | small lecture theatre | Danielle Belgrave | TBA |
+| 6 March 2020 | 3:30 pm | small lecture theatre | David Pfau | TBA |
+| 13 March 2020 | 3:30 pm | small lecture theatre | Benjamin Guedj | A primer on PAC-Bayesian learning, and application to deep neural networks |
+
 # Talks for Michaelmas Term 2019
 
 Date | Time |           Location   | Speaker |  Topic                  |
@@ -20,7 +30,9 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 25 October 2019 | __11:00 am__ | small lecture theatre | Jonathan Huggins | Using bagged posteriors for robust inference and model criticism |
 | 25 October 2019 | 3:30 pm | small lecture theatre | Martin Wiegel | Population simulation methods for parallel computing |
 | 1 November 2019 | 3:30 pm | small lecture theatre | Dino Oglic | On Scalable Learning in Krein Spaces and Cyclic Discovery Processes |
-
+| 15 November 2019 | 3:30 pm | small lecture theatre | Irina Higgins | What is disentangling and does intelligence need it? |
+| 29 November 2019 | __11:00 am__ | __large__ lecture theatre | Takeru Matsuda | Estimation and selection of non-normalized models |
+| 6 December 2019 | 3:30 pm | small lecture theatre | Pierre Alquier | A Generalization Bound for Online Variational Inference |
 
 # Talks for Trinity Term 2019
 Date | Time |           Location   | Speaker |  Topic                  |
