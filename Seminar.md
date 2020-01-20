@@ -33,6 +33,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 15 November 2019 | 3:30 pm | small lecture theatre | Irina Higgins | What is disentangling and does intelligence need it? |
 | 29 November 2019 | __11:00 am__ | __large__ lecture theatre | Takeru Matsuda | Estimation and selection of non-normalized models |
 | 6 December 2019 | 3:30 pm | small lecture theatre | Pierre Alquier | A Generalization Bound for Online Variational Inference |
+| 13 December 2019 | 3:30 pm | small lecture theatre | Saifuddin Syed | Non-reversible parallel tempering: a scalable, highly parallel MCMC algorithm |
 
 # Talks for Trinity Term 2019
 Date | Time |           Location   | Speaker |  Topic                  |
