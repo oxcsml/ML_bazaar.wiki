@@ -14,7 +14,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 24 January 2020 | 3:30 pm | small lecture theatre | Alessandro Barp | Sampling Distributions on Manifolds with Hamiltonian Monte Carlo |
 | 13 February 2020 | TBA | TBA | Nicolas Heess | TBA |
-| 14 February 2020 | 3:30 pm | TBA | Michael Arbel | TBA |
+| 14 February 2020 | 3:30 pm | small lecture theatre | Michael Arbel | TBA |
 | 28 February 2020 | 3:30 pm | small lecture theatre | Danielle Belgrave | TBA |
 | 6 March 2020 | 3:30 pm | small lecture theatre | David Pfau | TBA |
 | 13 March 2020 | 3:30 pm | small lecture theatre | Benjamin Guedj | A primer on PAC-Bayesian learning, and application to deep neural networks |
