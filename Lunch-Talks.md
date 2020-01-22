@@ -25,7 +25,7 @@ Tsars: Yee Whye, Anthony
 04/12/2019 | Robert Hu | Steak: A prime(r) cut , part 1 |
 || **Hilary** || |
 15/01/2020 | Jin Xu | Wei-Jin Demeanor |
-22/01/2020 | Emile Mathieu | |
+22/01/2020 | Emile Mathieu | [The Myth of Green Growth](https://docs.google.com/presentation/d/1V0AD4AZjTPYeiUH9e9OOMNXQh4tc6E0DdIAuBkhll5I/edit?usp=sharing) |
 
 Next up:
 * David Rindt
