@@ -3,8 +3,19 @@ In the BNP meetings, we will alternate one week reading the new book on BNP by G
 The meetings on the book will overlap with the topical meetings on deep learning, while for those on papers there won't be any overlapping with other reading groups.
 
 
-* **When?** Every Tuesday **12.30pm-13:30pm** 
+* **When?** Every Wednesday **14:30pm-15:30pm** 
 * **Where?** Department of Statistics, usually the third floor meeting room
+
+## Schedule HT and TT 2020
+Organizer: Alisa Kirichenko
+
+| Date           | Presenter   | Title                  | Link |
+|----------------|-------------|------------------------|-----------|
+| 29/01/2020 | Everyone | NeurIPS meeting | https://drive.google.com/open?id=1cctY_yOqNh1faNSxSUXFPoQ56sJvIDIvL1hogvX_Hbo |
+| 05/02/2020  ||||
+| 12/02/2020  ||||
+| 19/02/2020  ||||
+| 26/02/2020  ||||
 
 ## Schedule MT 2019
 Organizer: Xenia Miscouridou
@@ -55,12 +66,12 @@ Organizer: Juho Lee
 
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-| 21/09/2018 | François | Krzakal et al. 2013 | http://www.pnas.org/content/pnas/early/2013/11/22/1312486110.full.pdf |
+| 21/09/2018 | FranÃ§ois | Krzakal et al. 2013 | http://www.pnas.org/content/pnas/early/2013/11/22/1312486110.full.pdf |
 | 12/10/2018 | Giuseppe | Corff et al. 2018 | https://arxiv.org/abs/1808.08104 |
 | 18/10/2018 | Juho | Rosinski 2001 | http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.606.8241&rep=rep1&type=pdf |
 | 01/11/2018 | Francesca | Huggins et al. 2018 | https://arxiv.org/abs/1806.10234 |
 | 08/11/2018 | Sonia | Caldarelli et al. 2013, Aletti et al. 2017 | https://journals.aps.org/pre/abstract/10.1103/PhysRevE.87.020106, https://projecteuclid.org/euclid.aoap/1513328714 |
-| 15/11/2018 | François | Voitalov et al. 2018 | https://arxiv.org/abs/1811.02071 |
+| 15/11/2018 | FranÃ§ois | Voitalov et al. 2018 | https://arxiv.org/abs/1811.02071 |
 | 22/11/2018 | Judith | Gao and Lafferty 2017 | https://arxiv.org/abs/1710.00862 |
 | 29/11/2018 | Cian | Farajtabar et al. 2017 | https://arxiv.org/abs/1703.07823 | 
 | 06/12/2018 | Fadhel | Nonnegative Bayesian nonparametric factor models |  |
@@ -117,11 +128,11 @@ Organizer: Marco Battiston
 * LIMITS OF SPARSE CONFIGURATION MODELS AND BEYOND: GRAPHEXES AND MULTI-GRAPHEXES https://arxiv.org/pdf/1907.01605.pdf
 * Efficient Graph Generation with Graph Recurrent Attention Networks. https://arxiv.org/pdf/1910.00760.pdf
 * Emmanuel Abbe and Colin Sandon: Achieving the KS threshold in the general stochastic block model with linearized acyclic belief propagation. https://papers.nips.cc/paper/6365-achieving-the-ks-threshold-in-the-general-stochastic-block-model-with-linearized-acyclic-belief-propagation.pdf
-* Aurelien Decelle, Florent Krzakala, Cristopher Moore, Lenka Zdeborov�: Asymptotic analysis of the stochastic block model for modular networks and its algorithmic applications. https://arxiv.org/abs/1109.3041
+* Aurelien Decelle, Florent Krzakala, Cristopher Moore, Lenka Zdeborová: Asymptotic analysis of the stochastic block model for modular networks and its algorithmic applications. https://arxiv.org/abs/1109.3041
 * Benjamin Bloem-Reddy, Adam Foster, Emile Mathieu, Yee Whye Teh: Sampling and Inference for Beta Neutral-to-the-Left Models of Sparse Networks https://arxiv.org/abs/1807.03113
 * Chao Gao and Zongmin Ma. Minimax Rates in Network Analysis: Graphon Estimation, Community Detection and Hypothesis Testing. Nov. 2018. https://arxiv.org/pdf/1811.06055.pdf
 * Chao Gao, Jiyi Liu, Yuan Yao, Weizhi Zhu. Robust Estimation and Generative Adversarial Nets. Oct. 2018. https://arxiv.org/pdf/1810.02030.pdf
-* Barthelmé, S., and Chopin, N. The Poisson transform for unnormalised statistical models. Statistical Computing, 2015. https://arxiv.org/pdf/1406.2839.pdf
+* BarthelmÃ©, S., and Chopin, N. The Poisson transform for unnormalised statistical models. Statistical Computing, 2015. https://arxiv.org/pdf/1406.2839.pdf
 * Jim Griffin and Fabrizio Leisen. Modelling and Computation Using NCoRM Mixtures for Density Regression. Bayesian Analysis 2018. https://projecteuclid.org/download/pdfview_1/euclid.ba/1508983454
 * S. Xiao et al. Wasserstein Learning of Deep Generative Point Process Models. NIPS 2017. https://papers.nips.cc/paper/6917-wasserstein-learning-of-deep-generative-point-process-models
 * M. Farajtabar et al. Fake News Mitigation via Point Process Based Intervention. ICML 2017.  https://arxiv.org/pdf/1703.07823.pdf
@@ -180,8 +191,8 @@ http://arxiv.org/abs/1211.4753
 |21/10/14| (Visitor) Marc Diesenroth |||
 |28/10/14| Yee Whye | Broderick et al. Sections 3-6||
 |04/11/14| (Visitor) Yutian Chen |||
-|11/11/14| François | J. Griffin and F. Leisen. Compound random measures and their use in Bayesian nonparametrics. Arxiv preprint, 2014 | http://arxiv.org/abs/1410.0611  | 
-|18/11/14| François and Maria| Griffin and Leisen. ||
+|11/11/14| FranÃ§ois | J. Griffin and F. Leisen. Compound random measures and their use in Bayesian nonparametrics. Arxiv preprint, 2014 | http://arxiv.org/abs/1410.0611  | 
+|18/11/14| FranÃ§ois and Maria| Griffin and Leisen. ||
 |25/11/14|Thibaut | Beck and Teboulle. Mirror descent and nonlinear projected subgradient methods for convex optimization. | http://www.cs.berkeley.edu/~jduchi/papers/BeckTe03.pdf Sections 1-3|
 |02/11/14| Fabian| Beck and Teboulle Sections 4-6||
 |20/01/2015| Balaji| Stochastic Backpropagation and Approximate Inference in Deep Generative Models. Rezende et al | http://machinelearning.wustl.edu/mlpapers/paper_files/icml2014c2_rezende14.pdf| 
@@ -190,13 +201,13 @@ http://arxiv.org/abs/1211.4753
 |10/02/2015| Frauke, Tamara| P. Muller, F. Quintana and G. Rosner. A product partition model with regression on covariates | http://amstat.tandfonline.com/doi/pdf/10.1198/jcgs.2011.09066| 
 |17/02/2015| Thibaut, Balaji| A. Gelman, A. Vehtari, C. Robert, N. Chopin, J.P. Cunningham. Expectation propagation as a way of life | http://arxiv.org/pdf/1412.4869v1|
 |24/02/2015|Thibaut, Balaji| A. Gelman, A. Vehtari, C. Robert, N. Chopin, J.P. Cunningham. Expectation propagation as a way of life | http://arxiv.org/pdf/1412.4869v1|
-|14/04/2015|  Maria, Thibaut | Green, Latuszynski, Pereyra, Robert, 2015 — Bayesian computation: a perspective on the current state, and sampling backwards and forwards | http://arxiv.org/pdf/1502.01148v2 |
-|28/04/2015| Maria, Thibaut | Green, Latuszynski, Pereyra, Robert, 2015 — Bayesian computation: a perspective on the current state, and sampling backwards and forwards|http://arxiv.org/pdf/1502.01148v2 | 
+|14/04/2015|  Maria, Thibaut | Green, Latuszynski, Pereyra, Robert, 2015 â Bayesian computation: a perspective on the current state, and sampling backwards and forwards | http://arxiv.org/pdf/1502.01148v2 |
+|28/04/2015| Maria, Thibaut | Green, Latuszynski, Pereyra, Robert, 2015 â Bayesian computation: a perspective on the current state, and sampling backwards and forwards|http://arxiv.org/pdf/1502.01148v2 | 
 |05/05/2015| Levi, Konstantina| Introduction to Bayesian nonparametrics |http://www.stats.ox.ac.uk/~teh/outbox/jordan-teh.pdf | 
 |12/05/2015|Frauke, Tamara| Introduction to Bayesian nonparametrics |http://www.stats.ox.ac.uk/~teh/outbox/jordan-teh.pdf| 
 |26/05/2015|Yee_Whye, Maria| Introduction to Bayesian nonparametrics | http://www.stats.ox.ac.uk/~teh/outbox/jordan-teh.pdf | 
-|02/06/2015| Konstantina, François | Broderick et al. Beta processes, stick-breaking, and power laws. Bayesian Analysis, 2012. | http://ba.stat.cmu.edu/journal/2012/vol07/issue02/broderick.pdf |
-|09/06/2015|Konstantina, François|  Gnedin & Pitman. Notes on the occupancy problem with infinitely many boxes: general asymptotics and power laws. Proba. surveys. | http://projecteuclid.org/euclid.ps/1180728778|
+|02/06/2015| Konstantina, FranÃ§ois | Broderick et al. Beta processes, stick-breaking, and power laws. Bayesian Analysis, 2012. | http://ba.stat.cmu.edu/journal/2012/vol07/issue02/broderick.pdf |
+|09/06/2015|Konstantina, FranÃ§ois|  Gnedin & Pitman. Notes on the occupancy problem with infinitely many boxes: general asymptotics and power laws. Proba. surveys. | http://projecteuclid.org/euclid.ps/1180728778|
 |20/10/2015 |Tamara| Research talk: Gaussian Processes on survival analysis | |
 |27/10/2015 | Valerio |Research talk ||
 |03/11/2015 |Seth Flaxman| Research talk ||
@@ -204,7 +215,7 @@ http://arxiv.org/abs/1211.4753
 |17/11/2015 |Konstantina Palla| Research talk ||
 |24/11/2015 | Dario Spano| external speaker ||
 |15/09/2016||Organisational Meeting||
-|22/09/2016| François | "Edge exchangeable models for network data" by Harry Crane and Walter Dempsey | [Paper](https://arxiv.org/abs/1603.04571)|
+|22/09/2016| FranÃ§ois | "Edge exchangeable models for network data" by Harry Crane and Walter Dempsey | [Paper](https://arxiv.org/abs/1603.04571)|
 |29/09/2016| | No Meeting (Stats Away Day) | |
 |06/10/2016| Everyone | Bring A Question Session | |
 |13/10/2016| Tamara & Giuseppe | Asymptotics & Posterior Consistency | [Notes](http://www.math.leidenuniv.nl/~avdvaart/BNP/BNP.pdf) |
@@ -225,4 +236,4 @@ http://arxiv.org/abs/1211.4753
 |02/03/2017| Everyone | Open Session | |
 |09/03/2017| Everyone | On the Consistency of Bayes Estimates | [Paper](http://statweb.stanford.edu/~cgates/PERSI/papers/freedman86.pdf)|
 |16/03/2017| Fadhel | Bayesian Poisson Calculus for Latent Feature Modeling via Generalized Indian Buffet Process Priors| [Paper](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=0ahUKEwihgfGOx8vSAhWlJMAKHdEwBNQQFggoMAE&url=http%3A%2F%2Fwww.e-publications.org%2Fims%2Fsubmission%2FAOS%2Fuser%2FsubmissionFile%2F22371%3Fconfirm%3D63e40b39&usg=AFQjCNFIuLNqEAkQmhvG2A3yeALJ-c0cSA&sig2=j8CyXaiFrt7WW-qHVyIu9A)|
-|23/03/2017| François |Bayesian inference on random simple graphs with power law degree distributions; Generating simple random graphs with prescribed degree distribution| [Lee et al.](https://arxiv.org/pdf/1702.08239.pdf);  [Britton et al.](https://arxiv.org/pdf/1509.06985.pdf) |
+|23/03/2017| FranÃ§ois |Bayesian inference on random simple graphs with power law degree distributions; Generating simple random graphs with prescribed degree distribution| [Lee et al.](https://arxiv.org/pdf/1702.08239.pdf);  [Britton et al.](https://arxiv.org/pdf/1509.06985.pdf) |
