@@ -26,8 +26,8 @@ Tsars: Yee Whye, Anthony
 || **Hilary** || |
 15/01/2020 | Jin Xu | Wei-Jin Demeanor |
 22/01/2020 | Emile Mathieu | [The Myth of Green Growth](https://docs.google.com/presentation/d/1V0AD4AZjTPYeiUH9e9OOMNXQh4tc6E0DdIAuBkhll5I/edit?usp=sharing) |
-29/01/2020 | Bryn Elesedy | | 
-05/02/2020 | Sheheryar Zaidi | |
+29/01/2020 | Sheheryar Zaidi  | | 
+05/02/2020 | Bryn Elesedy | |
 12/02/2020 | Bradley Gram-Hansen | |
 19/02/2020 | Emilien Dupont | |
 26/02/2020 | Michael Hutchinson | |
