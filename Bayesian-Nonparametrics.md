@@ -1,6 +1,5 @@
 
-In the BNP meetings, we will alternate one week reading the new book on BNP by Ghosal and Van der Vaart 2017 and the week after reading a paper among the references below. 
-The meetings on the book will overlap with the topical meetings on deep learning, while for those on papers there won't be any overlapping with other reading groups.
+In the BNP reading group we discuss Statistics and Machine learning papers related to Bayesian nonparametrics.
 
 
 * **When?** Every Wednesday **14:30pm-15:30pm** 
