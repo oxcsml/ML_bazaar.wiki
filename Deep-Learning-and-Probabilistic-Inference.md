@@ -5,31 +5,29 @@ The meetings are held in the Department of Statistics. We'll meet on a weekly ba
 
 Organisers: Bryn Elesedy
 
-## Michaelmas 2019
+## Hilary 2020
 | Date| Presentation | Admin | Lunch Talk | 
 |---|---|---|---|
-|2/10/2019| [Chemical Structure Elucidation from Mass Spectrometry by Matching Substructures](https://arxiv.org/abs/1811.07886) Bingquan | group admin | |
-|9/10/2019|  visitor: Karl Stelzner |  | |
-|16/10/2019| Recent submissions 1: AdamF, Yuan, Anthony+Rob |  | |
-|23/10/2019| visitor: Tomas Geffner |  | |
-|30/10/2019| Umut Simsekli |  | |
-|6/11/2019| Recent submissions 2: Jin, Jeff, Kaspar |  | |
-|13/11/2019| New students: Michael, Sheh, Bobby, Bryn |  | |
-|20/11/2019| Double Decent Curve (Dom Richards) |  | |
-|27/11/2019| Representation learning and mutual information (AdamF, AdamK, Jef)|  | |
-|4/12/2019| Recent submissions 3: Tim, Benjie |  | |
+|15/01/2020| Booby He: A Primer on Natural Gradients, Tim Rudner [Natural NTK](http://timrudner.com/assets/papers/Natural_Neural_Tangent_Kernel.pdf), Benjie Wang: Statistically Robust Neural Network Classification | group admin | |
+|22/01/2019| Sheherya Zaidi: Robust Machine Learning |  | |
+|29/01/2020| Bryn Elesedy: [Uniform convergence may be unable to explain generalisation in deep learning](https://arxiv.org/abs/1902.04742) |  | |
+|05/02/2020|  |  | |
+|12/02/2020| Anthony Caterini: [Energy inspired models with sampler induced distributions](https://arxiv.org/abs/1910.14265) |  | |
+|19/02/2020| Michael Hutchinson: Differential Privacy|  | |
+|26/02/2020|  |  | |
+|04/03/2020|  |  | |
+|11/03/2020|  |  | |
+|18/03/2020|  |  | |
+|25/03/2020| Adam Golinski: Learned Data Compression |  | |
 
 
+## Potential Topics
 
-## potential topics
-
-* differential privacy (michael)
-* robust machine learning (sheh)
-* implicit generative models. tom
+* implicit generative models.
 * Gauge convolutions from Taco Cohen
-* neurips exciting things
-* ICML and UAI submissions after deadline + Tim, Benjie, Bobby
+* [Poly-time universality and limitations of deep learning](https://arxiv.org/abs/2001.02992)
 * NN compression, quantization
+* neurips exciting things
 
 
 Deep generative models and related:
@@ -95,6 +93,21 @@ Ideas:
 * Gatsby Probabilistic learning course [[website](http://www.gatsby.ucl.ac.uk/teaching/courses/ml1/)]
 
 # Past Meetings
+## Michaelmas 2019
+| Date| Presentation | Admin | Lunch Talk | 
+|---|---|---|---|
+|2/10/2019| [Chemical Structure Elucidation from Mass Spectrometry by Matching Substructures](https://arxiv.org/abs/1811.07886) Bingquan | group admin | |
+|9/10/2019|  visitor: Karl Stelzner |  | |
+|16/10/2019| Recent submissions 1: AdamF, Yuan, Anthony+Rob |  | |
+|23/10/2019| visitor: Tomas Geffner |  | |
+|30/10/2019| Umut Simsekli |  | |
+|6/11/2019| Recent submissions 2: Jin, Jeff, Kaspar |  | |
+|13/11/2019| New students: Michael, Sheh, Bobby, Bryn |  | |
+|20/11/2019| Double Decent Curve (Dom Richards) |  | |
+|27/11/2019| Representation learning and mutual information (AdamF, AdamK, Jef)|  | |
+|4/12/2019| Recent submissions 3: Tim, Benjie |  | |
+
+
 
 ## Trinity 2019
 | Date           | Presenter   | Topic                  | Material |
