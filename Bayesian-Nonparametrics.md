@@ -11,7 +11,7 @@ Organizer: Alisa Kirichenko
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
 | 29/01/2020 | Everyone | NeurIPS meeting | https://drive.google.com/open?id=1cctY_yOqNh1faNSxSUXFPoQ56sJvIDIvL1hogvX_Hbo |
-| 05/02/2020  ||||
+| 05/02/2020  | Deborah, Francesca, James | NeurIPS II|https://drive.google.com/open?id=1cctY_yOqNh1faNSxSUXFPoQ56sJvIDIvL1hogvX_Hbo|
 | 12/02/2020  ||||
 | 19/02/2020  ||||
 | 26/02/2020  ||||
