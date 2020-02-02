@@ -10,9 +10,9 @@ Organizer: Alisa Kirichenko
 
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
-| 29/01/2020 | Everyone | NeurIPS meeting | https://drive.google.com/open?id=1cctY_yOqNh1faNSxSUXFPoQ56sJvIDIvL1hogvX_Hbo |
-| 05/02/2020  | Deborah, Francesca, James | NeurIPS II|https://drive.google.com/open?id=1cctY_yOqNh1faNSxSUXFPoQ56sJvIDIvL1hogvX_Hbo|
-| 12/02/2020  ||||
+| 29/01/2020 | Everyone | NeurIPS meeting | [List of articles](https://drive.google.com/open?id=1cctY_yOqNh1faNSxSUXFPoQ56sJvIDIvL1hogvX_Hbo) |
+| 05/02/2020  | Deborah, Francesca, James | NeurIPS meeting II| [List of articles](https://drive.google.com/open?id=1cctY_yOqNh1faNSxSUXFPoQ56sJvIDIvL1hogvX_Hbo)|
+| 12/02/2020  |Cian|Automated Scalable Bayesian Inference via Hilbert Coresets [1]; <br> Sparse Variational Inference: Bayesian Coresets from Scratch[2]|[[1]](https://arxiv.org/abs/1710.05053), [[2]](http://papers.nips.cc/paper/9322-sparse-variational-inference-bayesian-coresets-from-scratch)|
 | 19/02/2020  ||||
 | 26/02/2020  ||||
 
