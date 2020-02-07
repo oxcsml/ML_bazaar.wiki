@@ -17,112 +17,6 @@ Organizer: Alisa Kirichenko
 | 26/02/2020  |Cian|[1] Automated Scalable Bayesian Inference via Hilbert Coresets <br> [2] Sparse Variational Inference: Bayesian Coresets from Scratch|[[1]](https://arxiv.org/abs/1710.05053), [[2]](http://papers.nips.cc/paper/9322-sparse-variational-inference-bayesian-coresets-from-scratch)|
 
 
-## Schedule MT 2019
-Organizer: Xenia Miscouridou
-
-| Date           | Presenter   | Link                  | Title |
-|----------------|-------------|------------------------|-----------|
-| 26/09/2019| Francois |  https://arxiv.org/pdf/1712.03889.pdf   |   Statistical Sparsity |
-| 3/10/2019|  Xenia  | http://proceedings.mlr.press/v97/mehta19a/mehta19a.pdf | Stochastic Blockmodels meet Graph Neural Nets |
-| 10/10/2019 |  Olga |  http://proceedings.mlr.press/v97/xu19e.html|  Variational Russian Roulette for Deep Bayesian Nonparametrics|
-| 15/10/2019 |  James  | http://proceedings.mlr.press/v97/chen19b/chen19b.pdf |  Stein Point Markov Chain Monte Carlo|
-| 22/10/2019 |   |  |  |
-| 29/10/2019 |   |  |  |
-| 5/11/2019 |   |  |  |
-| 12/11/2019 |   |  |  |
-| 19/11/2019 |   |  |  |
-| 26/11/2019 |   |  |  |
-| 3/12/2019 |   |  |  |
-| 10/12/2019 | NeurIPS week   |  |  |
-
-
-
-* **When?** Every Thursday **12.30pm-13:30pm** 
-* **Where?** Department of Statistics, usually the third floor meeting room
-
-## Schedule HT and TT 2019
-Organizer: Xenia Miscouridou
-
-| Date           | Presenter   | Topic                  | Materials |
-|----------------|-------------|------------------------|-----------|
-| 07/02/2019 | Xenia | Miscouridou, Caron, Teh. NeurIPS 2018 | http://papers.nips.cc/paper/7502-modelling-sparsity-heterogeneity-reciprocity-and-community-structure-in-temporal-interaction-data |
-| 14/02/2019 | Chris C | Learning of Weighted Dynamic Multi-layer Networks via Latent Gaussian Processes ||
-| 21/02/2019 | Ben | Bloem-Reddy and Teh | http://www.stats.ox.ac.uk/~bloemred/assets/papers/prob-symm-nn-bbr-teh.pdf
-| 28/02/2019 |  Giuseppe | ICLR 19 | https://openreview.net/pdf?id=BJgRDjR9tQ 
-| 07/03/2019 | Cedric Archambeau's talk | | Learning Representations to Accelerate Hyperparameter Tuning
-| 14/03/2019 | Fadhel | | https://arxiv.org/abs/1902.04714?fbclid=IwAR3N8M6oPcVSIr7fOBddlNi2bEqIF3sN0_ZJleMDkigLlpvEchXlUMBQEmg
-| 21/03/2019 | Francesca | | https://arxiv.org/pdf/1803.00816.pdf?fbclid=IwAR2dus1S_-4Qatj6-9q31vWT2F3jVduWTh3oQv0CSmHqHjc18KiFGM0MpHc
-| 28/03/2019 | Cian || https://arxiv.org/abs/1608.00874?fbclid=IwAR1bIiD8DTIja9pG7JAcgixFTcjUkImhKrGaDDBsrpv21A3QcW9ruSMSGWs
-| 04/04/2019  | NO MEETING ||
-| 11/04/2019  | NO MEETING  ||
-| 18/04/2019  | NO MEETING  ||
-|   |    ||
-| 20/06/2019 |  Jung, Lee, Staton, Yang  2018 || https://arxiv.org/abs/1812.06282
-
-
-
-## Schedule MT 2018 
-Organizer: Juho Lee
-
-| Date           | Presenter   | Topic                  | Materials |
-|----------------|-------------|------------------------|-----------|
-| 21/09/2018 | FranÃ§ois | Krzakal et al. 2013 | http://www.pnas.org/content/pnas/early/2013/11/22/1312486110.full.pdf |
-| 12/10/2018 | Giuseppe | Corff et al. 2018 | https://arxiv.org/abs/1808.08104 |
-| 18/10/2018 | Juho | Rosinski 2001 | http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.606.8241&rep=rep1&type=pdf |
-| 01/11/2018 | Francesca | Huggins et al. 2018 | https://arxiv.org/abs/1806.10234 |
-| 08/11/2018 | Sonia | Caldarelli et al. 2013, Aletti et al. 2017 | https://journals.aps.org/pre/abstract/10.1103/PhysRevE.87.020106, https://projecteuclid.org/euclid.aoap/1513328714 |
-| 15/11/2018 | FranÃ§ois | Voitalov et al. 2018 | https://arxiv.org/abs/1811.02071 |
-| 22/11/2018 | Judith | Gao and Lafferty 2017 | https://arxiv.org/abs/1710.00862 |
-| 29/11/2018 | Cian | Farajtabar et al. 2017 | https://arxiv.org/abs/1703.07823 | 
-| 06/12/2018 | Fadhel | Nonnegative Bayesian nonparametric factor models |  |
-| 13/12/2018 | Everyone | NeurIPS 2018 | https://papers.nips.cc/book/advances-in-neural-information-processing-systems-31-2018 |
-| 31/12/2018 | Juho | Arrival time augmentation for CRM | |
-
-
-## Schedule HT and TT 2018
-Organizer: Marco Battiston
-
-| Date           | Presenter   | Topic                  | Materials |
-|----------------|-------------|------------------------|-----------|
- 12/01/2018 | Marco |  Book: Ghosal, Van der Vaart. | Chapter 4.5-4.7  |
-| 19/01/2018 | Fadhel |  Book: Ghosal, Van der Vaart.   | Chapter 5  |
-| 26/01/2018 | Giuseppe |  Nguyen 2013    | http://dept.stat.lsa.umich.edu/~xuanlong/Papers/Nguyen-AOS-12.pdf |
-| 02/02/2018 | Judith |  Szabo, Van Zanten 2017   | https://arxiv.org/pdf/1711.03149.pdf |
-| 09/02/2018 | Clara |  Book: Ghosal, Van der Vaart.   | Chapter 6.1 |
-| 16/02/2018 | Xenia | Orbanz 2017 | https://arxiv.org/pdf/1710.04217.pdf |
-| 23/02/2018 | Clara |  Book: Ghosal, Van der Vaart.  | Chapter 6.2 |
-| 02/03/2018 | Juho |   Lee, James, Choi 2016. Lee et al. 2017 | https://arxiv.org/pdf/1702.08239.pdf  http://mlg.postech.ac.kr/~stonecold/papers/nips2016.pdf |
-| 09/03/2018 | Marco | Durante, Dunson, Vogelstein 2017 | https://amstat.tandfonline.com/doi/pdf/10.1080/01621459.2016.1219260?needAccess=true |
-| 13/04/2018 | Francois | scale-free networks and degree distributions | |
-| 27/04/2018 | Fadhel | Zhang, Gao 2018 | https://arxiv.org/pdf/1712.02519.pdf |
-| 11/05/2018 | Judith | Jordan, Lee, Yang 2018 | https://arxiv.org/abs/1605.07689 |
-| 25/05/2018 | Juho | Bollobas, Janson, Riordan 2006 | https://arxiv.org/abs/math/0504589 |
-| 01/06/2018 | Fadhel | on the missing mass estimation | |
-| 22/06/2018 | Xenia | Chen et al. 2013. Foti et al. 2012 | http://proceedings.mlr.press/v28/chen13i.pdf https://arxiv.org/pdf/1211.4753.pdf|
-| 06/07/2018 | Everyone | ICML 2018 |https://icml.cc/Conferences/2018/Schedule?type=Poster|
-| 27/07/2018 | Giuseppe | Knapik, Salomond 2014 | https://arxiv.org/abs/1407.0335 |
-
-
-
-## Schedule MT 2017
-Organizer: Marco Battiston
-
-| Date           | Presenter   | Topic                  | Materials |
-|----------------|-------------|------------------------|-----------|
-| 15/09/2017| Marco | Petrone, Rousseau, Scricciolo | https://academic.oup.com/biomet/article/101/2/285/1776208/Bayes-and-empirical-Bayes-do-they-merge |
-| 22/09/2017| Fadhel | Book: Ghosal, Van der Vaart. | Chapter 3, sections 3.1-3.4 |
-| 29/09/2017 | Francois | Barndorff-Nielsen, Lunde, Shepard, Veraart | http://onlinelibrary.wiley.com/doi/10.1111/sjos.12056/epdf |
-| 13/10/2017 | Giuseppe  | Book: Ghosal, Van der Vaart. | Chapter 3, sections 3.5-3.7 |
-| 20/10/2017 | Xenia |  Yurochkin, Nguyen | https://arxiv.org/pdf/1610.09034.pdf |
-| 27/10/2017 | Marco | Book: Ghosal, Van der Vaart. | Chapter 4, Sections 4.1-4.2 |
-| 03/11/2017 | Konstantina | Xu, Xu, Saria | https://arxiv.org/pdf/1608.05182.pdf |
-| 17/11/2017 | Ben |  Bloem-Reddy, Orbanz | https://arxiv.org/pdf/1710.02159.pdf |
-| 24/11/2017 | Marco  |Book: Ghosal, Van der Vaart. | Chapter 4, Sections 4.3.1-4.3.3 |
-| 01/12/2017 | Chris |  Carmona, Nieto-Barajas, Canale  | https://arxiv.org/pdf/1612.00083v2.pdf  |
-| 08/12/2017 | Francois |  Book: Ghosal, Van der Vaart.   | Chapter 4.3.4-4.4  |
-| 15/12/2017 | everybody |  review of some NIPS papers  |  |
-
-
 ##  Some papers/topics/books
 * NONPARAMETRIC BAYESIAN MULTI-ARMED BANDITS FOR SINGLE CELL EXPERIMENT DESIGN https://arxiv.org/pdf/1910.05355.pdf
 * LIMITS OF SPARSE CONFIGURATION MODELS AND BEYOND: GRAPHEXES AND MULTI-GRAPHEXES https://arxiv.org/pdf/1907.01605.pdf
@@ -183,7 +77,103 @@ http://arxiv.org/abs/1211.4753
 
 
 
+
 ## Past
+
+**Schedule MT 2019.** Organizer: Xenia Miscouridou.
+
+| Date           | Presenter   | Link                  | Title |
+|----------------|-------------|------------------------|-----------|
+| 26/09/2019| Francois |  https://arxiv.org/pdf/1712.03889.pdf   |   Statistical Sparsity |
+| 3/10/2019|  Xenia  | http://proceedings.mlr.press/v97/mehta19a/mehta19a.pdf | Stochastic Blockmodels meet Graph Neural Nets |
+| 10/10/2019 |  Olga |  http://proceedings.mlr.press/v97/xu19e.html|  Variational Russian Roulette for Deep Bayesian Nonparametrics|
+| 15/10/2019 |  James  | http://proceedings.mlr.press/v97/chen19b/chen19b.pdf |  Stein Point Markov Chain Monte Carlo|
+| 10/12/2019 | NeurIPS week   |  |  |
+
+
+**Schedule HT and TT 2019.**
+Organizer: Xenia Miscouridou.
+
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+| 07/02/2019 | Xenia | Miscouridou, Caron, Teh. NeurIPS 2018 | http://papers.nips.cc/paper/7502-modelling-sparsity-heterogeneity-reciprocity-and-community-structure-in-temporal-interaction-data |
+| 14/02/2019 | Chris C | Learning of Weighted Dynamic Multi-layer Networks via Latent Gaussian Processes ||
+| 21/02/2019 | Ben | Bloem-Reddy and Teh | http://www.stats.ox.ac.uk/~bloemred/assets/papers/prob-symm-nn-bbr-teh.pdf
+| 28/02/2019 |  Giuseppe | ICLR 19 | https://openreview.net/pdf?id=BJgRDjR9tQ 
+| 07/03/2019 | Cedric Archambeau's talk | | Learning Representations to Accelerate Hyperparameter Tuning
+| 14/03/2019 | Fadhel | | https://arxiv.org/abs/1902.04714?fbclid=IwAR3N8M6oPcVSIr7fOBddlNi2bEqIF3sN0_ZJleMDkigLlpvEchXlUMBQEmg
+| 21/03/2019 | Francesca | | https://arxiv.org/pdf/1803.00816.pdf?fbclid=IwAR2dus1S_-4Qatj6-9q31vWT2F3jVduWTh3oQv0CSmHqHjc18KiFGM0MpHc
+| 28/03/2019 | Cian || https://arxiv.org/abs/1608.00874?fbclid=IwAR1bIiD8DTIja9pG7JAcgixFTcjUkImhKrGaDDBsrpv21A3QcW9ruSMSGWs
+| 04/04/2019  | NO MEETING ||
+| 11/04/2019  | NO MEETING  ||
+| 18/04/2019  | NO MEETING  ||
+|   |    ||
+| 20/06/2019 |  Jung, Lee, Staton, Yang  2018 || https://arxiv.org/abs/1812.06282
+
+
+
+**Schedule MT 2018.**
+Organizer: Juho Lee.
+
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+| 21/09/2018 | FranÃ§ois | Krzakal et al. 2013 | http://www.pnas.org/content/pnas/early/2013/11/22/1312486110.full.pdf |
+| 12/10/2018 | Giuseppe | Corff et al. 2018 | https://arxiv.org/abs/1808.08104 |
+| 18/10/2018 | Juho | Rosinski 2001 | http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.606.8241&rep=rep1&type=pdf |
+| 01/11/2018 | Francesca | Huggins et al. 2018 | https://arxiv.org/abs/1806.10234 |
+| 08/11/2018 | Sonia | Caldarelli et al. 2013, Aletti et al. 2017 | https://journals.aps.org/pre/abstract/10.1103/PhysRevE.87.020106, https://projecteuclid.org/euclid.aoap/1513328714 |
+| 15/11/2018 | FranÃ§ois | Voitalov et al. 2018 | https://arxiv.org/abs/1811.02071 |
+| 22/11/2018 | Judith | Gao and Lafferty 2017 | https://arxiv.org/abs/1710.00862 |
+| 29/11/2018 | Cian | Farajtabar et al. 2017 | https://arxiv.org/abs/1703.07823 | 
+| 06/12/2018 | Fadhel | Nonnegative Bayesian nonparametric factor models |  |
+| 13/12/2018 | Everyone | NeurIPS 2018 | https://papers.nips.cc/book/advances-in-neural-information-processing-systems-31-2018 |
+| 31/12/2018 | Juho | Arrival time augmentation for CRM | |
+
+
+**Schedule HT and TT 2018.**
+Organizer: Marco Battiston.
+
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+ 12/01/2018 | Marco |  Book: Ghosal, Van der Vaart. | Chapter 4.5-4.7  |
+| 19/01/2018 | Fadhel |  Book: Ghosal, Van der Vaart.   | Chapter 5  |
+| 26/01/2018 | Giuseppe |  Nguyen 2013    | http://dept.stat.lsa.umich.edu/~xuanlong/Papers/Nguyen-AOS-12.pdf |
+| 02/02/2018 | Judith |  Szabo, Van Zanten 2017   | https://arxiv.org/pdf/1711.03149.pdf |
+| 09/02/2018 | Clara |  Book: Ghosal, Van der Vaart.   | Chapter 6.1 |
+| 16/02/2018 | Xenia | Orbanz 2017 | https://arxiv.org/pdf/1710.04217.pdf |
+| 23/02/2018 | Clara |  Book: Ghosal, Van der Vaart.  | Chapter 6.2 |
+| 02/03/2018 | Juho |   Lee, James, Choi 2016. Lee et al. 2017 | https://arxiv.org/pdf/1702.08239.pdf  http://mlg.postech.ac.kr/~stonecold/papers/nips2016.pdf |
+| 09/03/2018 | Marco | Durante, Dunson, Vogelstein 2017 | https://amstat.tandfonline.com/doi/pdf/10.1080/01621459.2016.1219260?needAccess=true |
+| 13/04/2018 | Francois | scale-free networks and degree distributions | |
+| 27/04/2018 | Fadhel | Zhang, Gao 2018 | https://arxiv.org/pdf/1712.02519.pdf |
+| 11/05/2018 | Judith | Jordan, Lee, Yang 2018 | https://arxiv.org/abs/1605.07689 |
+| 25/05/2018 | Juho | Bollobas, Janson, Riordan 2006 | https://arxiv.org/abs/math/0504589 |
+| 01/06/2018 | Fadhel | on the missing mass estimation | |
+| 22/06/2018 | Xenia | Chen et al. 2013. Foti et al. 2012 | http://proceedings.mlr.press/v28/chen13i.pdf https://arxiv.org/pdf/1211.4753.pdf|
+| 06/07/2018 | Everyone | ICML 2018 |https://icml.cc/Conferences/2018/Schedule?type=Poster|
+| 27/07/2018 | Giuseppe | Knapik, Salomond 2014 | https://arxiv.org/abs/1407.0335 |
+
+
+
+**Schedule MT 2017.**
+Organizer: Marco Battiston.
+
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+| 15/09/2017| Marco | Petrone, Rousseau, Scricciolo | https://academic.oup.com/biomet/article/101/2/285/1776208/Bayes-and-empirical-Bayes-do-they-merge |
+| 22/09/2017| Fadhel | Book: Ghosal, Van der Vaart. | Chapter 3, sections 3.1-3.4 |
+| 29/09/2017 | Francois | Barndorff-Nielsen, Lunde, Shepard, Veraart | http://onlinelibrary.wiley.com/doi/10.1111/sjos.12056/epdf |
+| 13/10/2017 | Giuseppe  | Book: Ghosal, Van der Vaart. | Chapter 3, sections 3.5-3.7 |
+| 20/10/2017 | Xenia |  Yurochkin, Nguyen | https://arxiv.org/pdf/1610.09034.pdf |
+| 27/10/2017 | Marco | Book: Ghosal, Van der Vaart. | Chapter 4, Sections 4.1-4.2 |
+| 03/11/2017 | Konstantina | Xu, Xu, Saria | https://arxiv.org/pdf/1608.05182.pdf |
+| 17/11/2017 | Ben |  Bloem-Reddy, Orbanz | https://arxiv.org/pdf/1710.02159.pdf |
+| 24/11/2017 | Marco  |Book: Ghosal, Van der Vaart. | Chapter 4, Sections 4.3.1-4.3.3 |
+| 01/12/2017 | Chris |  Carmona, Nieto-Barajas, Canale  | https://arxiv.org/pdf/1612.00083v2.pdf  |
+| 08/12/2017 | Francois |  Book: Ghosal, Van der Vaart.   | Chapter 4.3.4-4.4  |
+| 15/12/2017 | everybody |  review of some NIPS papers  |  |
+
+**Earlier meetings.**
 
 | Date           | Presenter   | Topic                           | Materials |
 |----------------|-------------|---------------------------------|-----------|
