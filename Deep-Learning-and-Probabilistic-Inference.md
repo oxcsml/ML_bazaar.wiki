@@ -17,7 +17,7 @@ Organisers: Bryn Elesedy
 |26/02/2020|  |  | |
 |04/03/2020|  |  | |
 |11/03/2020|  |  | |
-|18/03/2020|  |  | |
+|18/03/2020| Sungjin Ahn: (TBC) |  | |
 |25/03/2020| Adam Golinski: Learned Data Compression |  | |
 
 
