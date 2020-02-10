@@ -14,7 +14,7 @@ Organisers: Bryn Elesedy
 |05/02/2020| N/A |  | |
 |12/02/2020| Anthony Caterini: [Energy inspired models with sampler induced distributions](https://arxiv.org/abs/1910.14265) |  | |
 |19/02/2020| Michael Hutchinson: Differential Privacy|  | |
-|26/02/2020|  |  | |
+|26/02/2020|  Charline Le Lan & Emilien Dupont: Invariant & Hamiltonian Flows |  | |
 |04/03/2020|  |  | |
 |11/03/2020|  |  | |
 |18/03/2020| Sungjin Ahn: (TBC) |  | |
