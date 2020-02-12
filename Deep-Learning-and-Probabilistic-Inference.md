@@ -15,7 +15,7 @@ Organisers: Bryn Elesedy
 |12/02/2020| Anthony Caterini: [Energy inspired models with sampler induced distributions](https://arxiv.org/abs/1910.14265) |  | |
 |19/02/2020| Michael Hutchinson: Differential Privacy|  | |
 |26/02/2020|  Charline Le Lan & Emilien Dupont: Invariant & Hamiltonian Flows |  | |
-|04/03/2020|  |  | |
+|04/03/2020| Emile Mathieu: [Gauge Equivariant Convolutional Networks and the Icosahedral CNN](https://arxiv.org/abs/1902.04615)|  | |
 |11/03/2020| Bradley Gram-Hansen: Implicit Generative Models |  | |
 |18/03/2020| Sungjin Ahn: (TBC) |  | |
 |25/03/2020| Adam Golinski: Learned Data Compression |  | |
