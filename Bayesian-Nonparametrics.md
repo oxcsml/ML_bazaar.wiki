@@ -15,7 +15,7 @@ Organizer: Alisa Kirichenko
 | 12/02/2020  |CANCELLED|||
 | 19/02/2020  |Deborah|Consistency results under weak assumptions|[New approaches to Bayesian consistency](https://projecteuclid.org/euclid.aos/1098883780) <br> [A novel approach to Bayesian consistency](https://projecteuclid.org/euclid.ejs/1511492460)|
 | 26/02/2020  | Giuseppe |Differential privacy||
-| 04/03/2020  | Caroline |Approximate Bayesian Computation: a nonparametric perspective|[[1]](https://projecteuclid.org/euclid.aihp/1421244410)|
+| 04/03/2020  | Caroline |Approximate Bayesian Computation: a nonparametric perspective|[[1]](https://www.tandfonline.com/doi/abs/10.1198/jasa.2010.tm09448)|
 | 12/03/2020  |Cian|[1] Automated Scalable Bayesian Inference via Hilbert Coresets <br> [2] Sparse Variational Inference: Bayesian Coresets from Scratch|[[1]](https://arxiv.org/abs/1710.05053), [[2]](http://papers.nips.cc/paper/9322-sparse-variational-inference-bayesian-coresets-from-scratch)|
 | 18/03/2020  | Judith |To be determined||
 
