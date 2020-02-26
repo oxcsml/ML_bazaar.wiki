@@ -29,12 +29,13 @@ Tsars: Yee Whye, Anthony
 29/01/2020 | Sheheryar Zaidi  | Mass Extinctions | 
 05/02/2020 | No Speaker | ICML Deadline |
 12/02/2020 | Bryn Elesedy | Coffee |
-19/02/2020 | Bradley Gram-Hansen | |
-26/02/2020 | Emilien Dupont | |
-04/03/2020 | Michael Hutchinson | |
-11/03/2020 | Adam Foster| |
-18/03/2020 | Adam Golinski | |
-25/03/2020 | Yuan Zhou | |
+19/02/2020 | Bradley Gram-Hansen | How to Wild Camp |
+26/02/2020 | No Speaker | | 
+04/03/2020 | Emilien Dupont | |
+11/03/2020 | Michael Hutchinson | |
+18/03/2020 | Adam Foster| |
+25/03/2020 | Adam Golinski | |
+01/04/2020 | Yuan Zhou | |
 
 Next up:
 * Jean-Francois Ton
