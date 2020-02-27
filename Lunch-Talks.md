@@ -42,8 +42,6 @@ Next up:
 * Alan Chau
 * Joost van Amersfoort
 * Charline Le Lan
-* Xenia Miscouridou
-* Adam Kosiorek
 * Giuseppe di Benedetto
 * Fadhel Ayed
 
