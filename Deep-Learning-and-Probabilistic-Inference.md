@@ -8,7 +8,7 @@ Organisers: Bryn Elesedy
 ## Hilary 2020
 | Date| Presentation | Admin | Lunch Talk | 
 |---|---|---|---|
-|15/01/2020| Booby He: A Primer on Natural Gradients, Tim Rudner [Natural NTK](http://timrudner.com/assets/papers/Natural_Neural_Tangent_Kernel.pdf), Benjie Wang: Statistically Robust Neural Network Classification | group admin | |
+|15/01/2020| Bobby He: A Primer on Natural Gradients, Tim Rudner [Natural NTK](http://timrudner.com/assets/papers/Natural_Neural_Tangent_Kernel.pdf), Benjie Wang: Statistically Robust Neural Network Classification | group admin | |
 |22/01/2019| Sheherya Zaidi: Robust Machine Learning |  | |
 |29/01/2020| Bryn Elesedy: [Uniform convergence may be unable to explain generalisation in deep learning](https://arxiv.org/abs/1902.04742) |  | |
 |05/02/2020| N/A |  | |
