@@ -19,7 +19,7 @@ Organisers: Bryn Elesedy
 |11/03/2020| Bradley Gram-Hansen: Implicit Generative Models |  | |
 |18/03/2020| Aidan Gomez: [A Theory of Usable Information under Computational Constraints](https://openreview.net/forum?id=r1eBeyHFDH) |  | |
 |25/03/2020| Adam Golinski: Learned Data Compression |  | |
-
+|01/04/2020| Joost Van Amersfoort: [Compression with Flows via Local Bits-Back Coding](https://arxiv.org/abs/1905.08500) |  | |
 
 ## Potential Topics
 
