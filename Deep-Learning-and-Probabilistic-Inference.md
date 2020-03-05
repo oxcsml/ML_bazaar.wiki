@@ -17,7 +17,7 @@ Organisers: Bryn Elesedy
 |26/02/2020|  Charline Le Lan & Emilien Dupont: Invariant & Hamiltonian Flows |  | |
 |04/03/2020| Emile Mathieu: [Gauge Equivariant Convolutional Networks and the Icosahedral CNN](https://arxiv.org/abs/1902.04615)|  | |
 |11/03/2020| Bradley Gram-Hansen: Implicit Generative Models |  | |
-|18/03/2020|  |  | |
+|18/03/2020| Aidan Gomez: [A Theory of Usable Information under Computational Constraints](https://openreview.net/forum?id=r1eBeyHFDH) |  | |
 |25/03/2020| Adam Golinski: Learned Data Compression |  | |
 
 
