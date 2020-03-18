@@ -11,15 +11,16 @@ Organisers: Bryn Elesedy
 |15/01/2020| Bobby He: A Primer on Natural Gradients, Tim Rudner [Natural NTK](http://timrudner.com/assets/papers/Natural_Neural_Tangent_Kernel.pdf), Benjie Wang: Statistically Robust Neural Network Classification | group admin | |
 |22/01/2019| Sheherya Zaidi: Robust Machine Learning |  | |
 |29/01/2020| Bryn Elesedy: [Uniform convergence may be unable to explain generalisation in deep learning](https://arxiv.org/abs/1902.04742) |  | |
-|05/02/2020| N/A |  | |
+|05/02/2020| NA |  | |
 |12/02/2020| Anthony Caterini: [Energy inspired models with sampler induced distributions](https://arxiv.org/abs/1910.14265) |  | |
 |19/02/2020| Michael Hutchinson: Differential Privacy|  | |
 |26/02/2020|  Charline Le Lan & Emilien Dupont: Invariant & Hamiltonian Flows |  | |
 |04/03/2020| Emile Mathieu: [Gauge Equivariant Convolutional Networks and the Icosahedral CNN](https://arxiv.org/abs/1902.04615)|  | |
 |11/03/2020| Bradley Gram-Hansen: Implicit Generative Models |  | |
-|18/03/2020| Aidan Gomez: [A Theory of Usable Information under Computational Constraints](https://openreview.net/forum?id=r1eBeyHFDH) |  | |
-|25/03/2020| Adam Golinski: Learned Data Compression |  | |
-|01/04/2020| Joost Van Amersfoort: [Compression with Flows via Local Bits-Back Coding](https://arxiv.org/abs/1905.08500) |  | |
+|18/03/2020| NA |  | |
+|25/03/2020| Aidan Gomez: [A Theory of Usable Information under Computational Constraints](https://openreview.net/forum?id=r1eBeyHFDH) |  | |
+|01/04/2020| Adam Golinski: Learned Data Compression |  | |
+|08/04/2020| Joost Van Amersfoort: [Compression with Flows via Local Bits-Back Coding](https://arxiv.org/abs/1905.08500) |  | |
 
 ## Potential Topics
 
