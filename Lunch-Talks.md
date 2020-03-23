@@ -32,10 +32,12 @@ Tsars: Yee Whye, Anthony
 19/02/2020 | Bradley Gram-Hansen | How to Wild Camp |
 26/02/2020 | No Speaker | | 
 04/03/2020 | Michael Hutchinson | Origami and Math |
-11/03/2020 | Emilien Dupont | |
-18/03/2020 | Adam Foster| |
-25/03/2020 | Yuan Zhou | |
-01/04/2020 | Adam Golinski | |
+11/03/2020 | No Speaker | Transition to remote | 
+18/03/2020 | No Speaker | Transition to remote |
+25/03/2020 | Emilien Dupont | |
+01/04/2020 | Adam Foster| |
+08/04/2020 | Yuan Zhou | |
+15/04/2020 | Adam Golinski | |
 
 Next up:
 * Jean-Francois Ton
