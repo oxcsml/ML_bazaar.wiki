@@ -34,10 +34,10 @@ Tsars: Yee Whye, Anthony
 04/03/2020 | Michael Hutchinson | Origami and Math |
 11/03/2020 | No Speaker | Transition to remote | 
 18/03/2020 | No Speaker | Transition to remote |
-25/03/2020 | Emilien Dupont | |
+25/03/2020 | Emilien Dupont | Life in the Bay Area |
 01/04/2020 | Adam Foster| |
-08/04/2020 | Yuan Zhou | |
-15/04/2020 | Adam Golinski | |
+08/04/2020 | Adam Golinski | |
+15/04/2020 | Yuan Zhou | |
 
 Next up:
 * Jean-Francois Ton
