@@ -21,7 +21,6 @@ Organisers: Bryn Elesedy
 |25/03/2020| Aidan Gomez: [A Theory of Usable Information under Computational Constraints](https://openreview.net/forum?id=r1eBeyHFDH) |  | |
 |01/04/2020| Adam Golinski: Learned Data Compression, Part I |  | |
 |08/04/2020| Joost Van Amersfoort: [Compression with Flows via Local Bits-Back Coding](https://arxiv.org/abs/1905.08500) |  | |
-
 |15/04/2020| Adam Golinski: Learned Data Compression, Part II |  | |
 
 ## Potential Topics
