@@ -5,7 +5,7 @@ The meetings are held in the Department of Statistics. We'll meet on a weekly ba
 
 Organisers: Bryn Elesedy
 
-## Hilary 2020
+## 2020
 | Date| Presentation | Admin | Lunch Talk | 
 |---|---|---|---|
 |15/01/2020| Bobby He: A Primer on Natural Gradients, Tim Rudner [Natural NTK](http://timrudner.com/assets/papers/Natural_Neural_Tangent_Kernel.pdf), Benjie Wang: Statistically Robust Neural Network Classification | group admin | |
