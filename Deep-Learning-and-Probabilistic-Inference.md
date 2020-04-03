@@ -26,7 +26,7 @@ Organisers: Bryn Elesedy
 |29/04/2020| Jin Xu: TBC |  | |
 |06/05/2020| Kaspar Martens: TBC |  | |
 |13/05/2020| | | |
-|20/05/2020| | | |
+|20/05/2020| Tim Ruder: TBC | | |
 |27/05/2020| Yuan Zhou: TBC| | |
 
 
