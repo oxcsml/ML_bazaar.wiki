@@ -27,7 +27,7 @@ Organisers: Bryn Elesedy
 |06/05/2020| Kaspar Martens: TBC |  | |
 |13/05/2020| | | |
 |20/05/2020| | | |
-|27/05/2020| | | |
+|27/05/2020| Yuan Zhou: TBC| | |
 
 
 
