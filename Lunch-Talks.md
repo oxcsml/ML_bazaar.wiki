@@ -35,8 +35,8 @@ Tsars: Yee Whye, Anthony
 11/03/2020 | No Speaker | Transition to remote | 
 18/03/2020 | No Speaker | Transition to remote |
 25/03/2020 | Emilien Dupont | Life in the Bay Area |
-01/04/2020 | Adam Foster| |
-08/04/2020 | Adam Golinski | |
+01/04/2020 | Adam Foster| That Neil Ferguson Paper in Full |
+08/04/2020 | Adam Golinski | Life in Amsterdam |
 15/04/2020 | Yuan Zhou | |
 
 Next up:
