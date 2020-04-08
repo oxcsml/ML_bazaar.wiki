@@ -38,14 +38,12 @@ Tsars: Yee Whye, Anthony
 01/04/2020 | Adam Foster| That Neil Ferguson Paper in Full |
 08/04/2020 | Adam Golinski | Life in Amsterdam |
 15/04/2020 | Yuan Zhou | |
+22/04/2020 | Joost van Amersfoort | |
+29/04/2020 | Charline Le Lan | |
 
 Next up:
+* Rob Zinkov
 * Jean-Francois Ton
-* Alan Chau
-* Joost van Amersfoort
-* Charline Le Lan
-* Giuseppe di Benedetto
-* Fadhel Ayed
 
 ## Past presentations:
 | Date           | Presenter   | Topic                  | Materials |
