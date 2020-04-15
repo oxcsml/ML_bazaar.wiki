@@ -22,7 +22,7 @@ Organizer: Alisa Kirichenko
 | 22/04/2020  | Dan | To be determined||
 | 29/04/2020  | CANCELLED | |
 | 06/05/2020  | Alice | To be determined||
-
+| 13/05/2020  | James | To be determined||
 
 
 
