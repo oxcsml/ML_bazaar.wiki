@@ -37,8 +37,8 @@ Tsars: Yee Whye, Anthony
 25/03/2020 | Emilien Dupont | Life in the Bay Area |
 01/04/2020 | Adam Foster| That Neil Ferguson Paper in Full |
 08/04/2020 | Adam Golinski | Life in Amsterdam |
-15/04/2020 | Yuan Zhou | |
-22/04/2020 | Joost van Amersfoort | |
+15/04/2020 | Joost van Amersfoort | The Psychedelic Renaissance |
+22/04/2020 | Yuan Zhou | |
 29/04/2020 | Charline Le Lan | |
 
 Next up:
