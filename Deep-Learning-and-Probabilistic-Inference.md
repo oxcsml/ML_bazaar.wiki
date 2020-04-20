@@ -22,7 +22,7 @@ Organisers: Bryn Elesedy
 |01/04/2020| Adam Golinski: Learned Data Compression, Part I |  | |
 |08/04/2020| Joost Van Amersfoort: [Compression with Flows via Local Bits-Back Coding](https://arxiv.org/abs/1905.08500) |  | |
 |15/04/2020| Adam Golinski: Learned Data Compression, Part II |  | |
-|22/04/2020| Adam Foster: TBC |  | |
+|22/04/2020| Adam Foster: Stein gradient estimators |  | |
 |29/04/2020| Jin Xu: TBC |  | |
 |06/05/2020| Kaspar Martens: TBC |  | |
 |13/05/2020| | | |
