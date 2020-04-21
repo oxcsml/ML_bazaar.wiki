@@ -19,7 +19,7 @@ Organizer: Alisa Kirichenko
 | 01/04/2020  |Cian|[1] Automated Scalable Bayesian Inference via Hilbert Coresets <br> [2] Sparse Variational Inference: Bayesian Coresets from Scratch|[[1]](https://arxiv.org/abs/1710.05053), [[2]](http://papers.nips.cc/paper/9322-sparse-variational-inference-bayesian-coresets-from-scratch)|
 | 08/04/2020  | Francois | Stopping explosion by penalising transmission to hubs in scale-free spatial random graphs|https://arxiv.org/abs/1805.05054|
 | 15/04/2020  | Judith | Convergence rates for variational Bayes|https://arxiv.org/pdf/1712.02519|
-| 22/04/2020  | Dan | To be determined||
+| 22/04/2020  | Dan | Applications of the van Trees inequality |https://projecteuclid.org/euclid.bj/1186078362|
 | 29/04/2020  | CANCELLED | |
 | 06/05/2020  | Alice | To be determined||
 | 13/05/2020  | James | To be determined||
