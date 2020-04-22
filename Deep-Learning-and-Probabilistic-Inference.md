@@ -25,7 +25,7 @@ Organisers: Bryn Elesedy
 |22/04/2020| Adam Foster: Stein gradient estimators: [A](https://arxiv.org/pdf/1705.07107.pdf), [B](https://arxiv.org/pdf/1806.02925.pdf) |  | |
 |29/04/2020| Jin Xu: [Meta Learning with Implicit Gradients](https://arxiv.org/abs/1909.04630) |  | |
 |06/05/2020| Kaspar Martens: TBC |  | |
-|13/05/2020| TBC | | |
+|13/05/2020| Bobby He: TBC | | |
 |20/05/2020| TBC | | |
 |27/05/2020| NeurIPS Break| | |
 |03/06/2020| NeurIPS Break | | |
