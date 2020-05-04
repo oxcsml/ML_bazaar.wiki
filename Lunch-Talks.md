@@ -38,8 +38,8 @@ Tsars: Yee Whye, Anthony
 01/04/2020 | Adam Foster| That Neil Ferguson Paper in Full |
 08/04/2020 | Adam Golinski | Life in Amsterdam |
 15/04/2020 | Joost van Amersfoort | The Psychedelic Renaissance |
-22/04/2020 | Yuan Zhou | |
-29/04/2020 | Charline Le Lan | |
+22/04/2020 | Yuan Zhou | Physical Limits of the Human Body |
+29/04/2020 | Charline Le Lan | Discovering Montreal |
 
 Next up:
 * Rob Zinkov
