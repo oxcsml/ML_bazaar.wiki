@@ -21,8 +21,8 @@ Organizer: Alisa Kirichenko
 | 15/04/2020  | Judith | Convergence rates for variational Bayes|https://arxiv.org/pdf/1712.02519|
 | 22/04/2020  | Dan | Applications of the van Trees inequality |https://projecteuclid.org/euclid.bj/1186078362|
 | 29/04/2020  | CANCELLED | |
-| 06/05/2020  | James | To be determined||
-| 13/05/2020  | Alice | To be determined||
+| 06/05/2020  | James | Generalized Variational Inference and Consistency||
+| 13/05/2020  | Alice | Fast and scalable non-parametric Bayesian inference for Poisson point processes |https://arxiv.org/abs/1804.03616|
 
 
 
