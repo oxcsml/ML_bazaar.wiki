@@ -23,6 +23,9 @@ Organizer: Alisa Kirichenko
 | 29/04/2020  | CANCELLED | |
 | 06/05/2020  | James | Generalized Variational Inference and Consistency||
 | 13/05/2020  | Alice | Fast and scalable non-parametric Bayesian inference for Poisson point processes |https://arxiv.org/abs/1804.03616|
+| 20/05/2020  | Francesca | Bayesian inference for brain connectomes ||
+| 27/05/2020  | Cian | Bootstrapping Exchangeable Random Graphs | https://arxiv.org/abs/1711.00813 |
+| 03/06/2020  | Deborah | Approximate leave-future-out cross-validation for Bayesian time series models | https://arxiv.org/abs/1902.06281 | 
 
 
 
