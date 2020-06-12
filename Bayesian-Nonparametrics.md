@@ -26,7 +26,7 @@ Organizer: Alisa Kirichenko
 | 20/05/2020  | Francesca | Bayesian inference for brain connectomes ||
 | 27/05/2020  | Cian | Bootstrapping Exchangeable Random Graphs | https://arxiv.org/abs/1711.00813 |
 | 03/06/2020  | Deborah | Approximate leave-future-out cross-validation for Bayesian time series models | https://arxiv.org/abs/1902.06281 | 
-
+| 10/06/2020  | Samuel | Stein Variational Gradient Descent | [[1]](http://papers.nips.cc/paper/6338-stein-variational-gradient),[[2]](http://papers.nips.cc/paper/6904-stein-variational-gradient-descent-as-gradient-flow) | 
 
 
 
