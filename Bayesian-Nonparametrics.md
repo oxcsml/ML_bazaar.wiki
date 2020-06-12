@@ -27,8 +27,8 @@ Organizer: Alisa Kirichenko
 | 27/05/2020  | Cian | Bootstrapping Exchangeable Random Graphs | https://arxiv.org/abs/1711.00813 |
 | 03/06/2020  | Deborah | Approximate leave-future-out cross-validation for Bayesian time series models | https://arxiv.org/abs/1902.06281 | 
 | 10/06/2020  | Samuel | Stein Variational Gradient Descent | [[1]](http://papers.nips.cc/paper/6338-stein-variational-gradient),[[2]](http://papers.nips.cc/paper/6904-stein-variational-gradient-descent-as-gradient-flow) | 
-
-
+| 17/06/2020  | Fadhel | Wasserstein Learning of Deep Generative Point Process Models | [[1]](https://papers.nips.cc/paper/6917-wasserstein-learning-of-deep-generative-point-process-models) | 
+| 24/06/2020  | Jan van Waaij | Uncertainty quantification for stochastic block models |  |
 
 ##  Some papers/topics/books
 * NONPARAMETRIC BAYESIAN MULTI-ARMED BANDITS FOR SINGLE CELL EXPERIMENT DESIGN https://arxiv.org/pdf/1910.05355.pdf
