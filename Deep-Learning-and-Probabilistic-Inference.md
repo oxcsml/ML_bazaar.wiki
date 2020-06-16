@@ -30,7 +30,7 @@ Organisers: Bryn Elesedy
 |27/05/2020| NeurIPS Break| | |
 |03/06/2020| NeurIPS Break | | |
 |10/06/2020| NeurIPS Break | | |
-|17/06/2020| Tim Rudner: TBC | | |
+|17/06/2020| Tim Rudner: Inter-domain Deep Gaussian Processes with RKHS Fourier Features | | |
 |24/06/2020| Yuan Zhou: TBC| | |
 |01/07/2020| Bobby He: TBC | | |
 
