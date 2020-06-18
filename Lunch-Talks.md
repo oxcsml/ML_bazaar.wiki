@@ -40,10 +40,9 @@ Tsars: Yee Whye, Anthony
 15/04/2020 | Joost van Amersfoort | The Psychedelic Renaissance |
 22/04/2020 | Yuan Zhou | Physical Limits of the Human Body |
 29/04/2020 | Charline Le Lan | Discovering Montreal |
-
-Next up:
-* Rob Zinkov
-* Jean-Francois Ton
+06/05/2020 | Rob Zinkov | Yo-yos |
+Rest of May | No talks | NeurIPS hiatus |
+18/06/2020 | Jean-Francois Ton | Rubik's Cubes | 
 
 ## Past presentations:
 | Date           | Presenter   | Topic                  | Materials |
