@@ -39,6 +39,7 @@ Tsars: Yee Whye, Anthony
 08/04/2020 | Adam Golinski | Life in Amsterdam |
 15/04/2020 | Joost van Amersfoort | The Psychedelic Renaissance |
 22/04/2020 | Yuan Zhou | Physical Limits of the Human Body |
+|| **Trinity** || |
 29/04/2020 | Charline Le Lan | Discovering Montreal |
 06/05/2020 | Rob Zinkov | Yo-yos |
 Rest of May | No talks | NeurIPS hiatus |
