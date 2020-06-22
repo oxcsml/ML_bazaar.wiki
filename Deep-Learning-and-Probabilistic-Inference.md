@@ -8,6 +8,8 @@ Organisers: Bryn Elesedy
 ## 2020
 | Date| Presentation | Admin | Lunch Talk | 
 |---|---|---|---|
+|15/07/2020| Sheheryar Zaidi: TBC | | |
+|08/07/2020| Bobby He: TBC | | |
 |01/07/2020| Maria Gorinova: Automatic Reparameterisation of Probabilistic Programs | | |
 |24/06/2020| Tim Rudner: Inter-domain Deep Gaussian Processes with RKHS Fourier Features| | |
 |17/06/2020| Cancelled | | |
