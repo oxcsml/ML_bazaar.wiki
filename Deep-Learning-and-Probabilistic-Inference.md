@@ -8,32 +8,31 @@ Organisers: Bryn Elesedy
 ## 2020
 | Date| Presentation | Admin | Lunch Talk | 
 |---|---|---|---|
-|15/01/2020| Bobby He: A Primer on Natural Gradients, Tim Rudner [Natural NTK](http://timrudner.com/assets/papers/Natural_Neural_Tangent_Kernel.pdf), Benjie Wang: Statistically Robust Neural Network Classification | group admin | |
-|22/01/2019| Sheherya Zaidi: Robust Machine Learning |  | |
-|29/01/2020| Bryn Elesedy: [Uniform convergence may be unable to explain generalisation in deep learning](https://arxiv.org/abs/1902.04742) |  | |
-|05/02/2020| NA |  | |
-|12/02/2020| Anthony Caterini: [Energy inspired models with sampler induced distributions](https://arxiv.org/abs/1910.14265) |  | |
-|19/02/2020| Michael Hutchinson: Differential Privacy|  | |
-|26/02/2020|  Charline Le Lan & Emilien Dupont: Invariant & Hamiltonian Flows |  | |
-|04/03/2020| Emile Mathieu: [Gauge Equivariant Convolutional Networks and the Icosahedral CNN](https://arxiv.org/abs/1902.04615)|  | |
-|11/03/2020| Bradley Gram-Hansen: Implicit Generative Models |  | |
-|18/03/2020| NA |  | |
-|25/03/2020| Aidan Gomez: [A Theory of Usable Information under Computational Constraints](https://openreview.net/forum?id=r1eBeyHFDH) |  | |
-|01/04/2020| Adam Golinski: Learned Data Compression, Part I |  | |
-|08/04/2020| Joost Van Amersfoort: [Compression with Flows via Local Bits-Back Coding](https://arxiv.org/abs/1905.08500) |  | |
-|15/04/2020| Adam Golinski: Learned Data Compression, Part II |  | |
-|22/04/2020| Adam Foster: Stein gradient estimators: [A](https://arxiv.org/pdf/1705.07107.pdf), [B](https://arxiv.org/pdf/1806.02925.pdf) |  | |
-|29/04/2020| Jin Xu: [Meta Learning with Implicit Gradients](https://arxiv.org/abs/1909.04630) |  | |
-|06/05/2020| Kaspar Martens: Initial experiences with [JAX](https://github.com/google/jax) |  | |
-|13/05/2020| Submissions | | |
-|20/05/2020| Submissions | | |
-|27/05/2020| NeurIPS Break| | |
-|03/06/2020| NeurIPS Break | | |
-|10/06/2020| NeurIPS Break | | |
-|17/06/2020| Cancelled | | |
-|24/06/2020| Tim Rudner: Inter-domain Deep Gaussian Processes with RKHS Fourier Features| | |
 |01/07/2020| Maria Gorinova: Automatic Reparameterisation of Probabilistic Programs | | |
-
+|24/06/2020| Tim Rudner: Inter-domain Deep Gaussian Processes with RKHS Fourier Features| | |
+|17/06/2020| Cancelled | | |
+|10/06/2020| NeurIPS Break | | |
+|03/06/2020| NeurIPS Break | | |
+|27/05/2020| NeurIPS Break| | |
+|20/05/2020| Submissions | | |
+|13/05/2020| Submissions | | |
+|06/05/2020| Kaspar Martens: Initial experiences with [JAX](https://github.com/google/jax) |  | |
+|29/04/2020| Jin Xu: [Meta Learning with Implicit Gradients](https://arxiv.org/abs/1909.04630) |  | |
+|22/04/2020| Adam Foster: Stein gradient estimators: [A](https://arxiv.org/pdf/1705.07107.pdf), [B](https://arxiv.org/pdf/1806.02925.pdf) |  | |
+|15/04/2020| Adam Golinski: Learned Data Compression, Part II |  | |
+|08/04/2020| Joost Van Amersfoort: [Compression with Flows via Local Bits-Back Coding](https://arxiv.org/abs/1905.08500) |  | |
+|01/04/2020| Adam Golinski: Learned Data Compression, Part I |  | |
+|25/03/2020| Aidan Gomez: [A Theory of Usable Information under Computational Constraints](https://openreview.net/forum?id=r1eBeyHFDH) |  | |
+|18/03/2020| NA |  | |
+|11/03/2020| Bradley Gram-Hansen: Implicit Generative Models |  | |
+|04/03/2020| Emile Mathieu: [Gauge Equivariant Convolutional Networks and the Icosahedral CNN](https://arxiv.org/abs/1902.04615)|  | |
+|26/02/2020|  Charline Le Lan & Emilien Dupont: Invariant & Hamiltonian Flows |  | |
+|19/02/2020| Michael Hutchinson: Differential Privacy|  | |
+|12/02/2020| Anthony Caterini: [Energy inspired models with sampler induced distributions](https://arxiv.org/abs/1910.14265) |  | |
+|05/02/2020| NA |  | |
+|29/01/2020| Bryn Elesedy: [Uniform convergence may be unable to explain generalisation in deep learning](https://arxiv.org/abs/1902.04742) |  | |
+|22/01/2020| Sheherya Zaidi: Robust Machine Learning |  | |
+|15/01/2020| Bobby He: A Primer on Natural Gradients, Tim Rudner [Natural NTK](http://timrudner.com/assets/papers/Natural_Neural_Tangent_Kernel.pdf), Benjie Wang: Statistically Robust Neural Network Classification | group admin | |
 
 
 
