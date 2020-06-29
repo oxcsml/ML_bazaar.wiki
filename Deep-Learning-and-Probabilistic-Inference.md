@@ -8,6 +8,7 @@ Organisers: Bryn Elesedy
 ## 2020
 | Date| Presentation | Admin | Lunch Talk | 
 |---|---|---|---|
+|22/07/2020| Seb Farquhar: [Radial Bayesian Networks](https://arxiv.org/abs/1907.00865) | | |
 |15/07/2020| Sheheryar Zaidi: TBC | | |
 |08/07/2020| Bobby He: TBC | | |
 |01/07/2020| Maria Gorinova: Automatic Reparameterisation of Probabilistic Programs | | |
