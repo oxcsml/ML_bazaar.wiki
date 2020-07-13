@@ -8,6 +8,10 @@ Organisers: Bryn Elesedy
 ## 2020
 | Date| Presentation | Admin | Lunch Talk | 
 |---|---|---|---|
+|26/08/2020: Emilien Dupont: TBC | | |
+|17/08/2020: TBC: TBC | | |
+|10/08/2020: TBC: TBC | | |
+|03/08/2020: TBC: TBC | | |
 |29/07/2020| Bryn Elesedy: TBC | | |
 |22/07/2020| Seb Farquhar: [Radial Bayesian Networks](https://arxiv.org/abs/1907.00865) | | |
 |15/07/2020| ICML | | |
