@@ -10,7 +10,7 @@ Organisers: Bryn Elesedy
 |---|---|---|---|
 |29/07/2020| Bryn Elesedy: TBC | | |
 |22/07/2020| Seb Farquhar: [Radial Bayesian Networks](https://arxiv.org/abs/1907.00865) | | |
-|15/07/2020| Sheheryar Zaidi: TBC | | |
+|15/07/2020| ICML | | |
 |08/07/2020| Bobby He: Bayesian Deep Ensembles via the Neural Tangent Kernel | | |
 |01/07/2020| Maria Gorinova: Automatic Reparameterisation of Probabilistic Programs | | |
 |24/06/2020| Tim Rudner: Inter-domain Deep Gaussian Processes with RKHS Fourier Features| | |
