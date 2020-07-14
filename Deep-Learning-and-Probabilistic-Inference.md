@@ -9,7 +9,7 @@ Organisers: Bryn Elesedy
 | Date| Presentation | Admin | Lunch Talk | 
 |---|---|---|---|
 |26/08/2020| Emilien Dupont: TBC | | |
-|19/08/2020| TBC: TBC | | |
+|19/08/2020| Bryn Elesedy: TBC | | |
 |12/08/2020| TBC: TBC | | |
 |05/08/2020| Anthony Caterini: TBC | | |
 |29/07/2020| Sheh Zaidi: TBC | | |
