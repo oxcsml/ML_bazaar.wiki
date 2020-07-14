@@ -8,6 +8,7 @@ Organisers: Bryn Elesedy
 ## 2020
 | Date| Presentation | Admin | Lunch Talk | 
 |---|---|---|---|
+|02/09/2020| Charline Le Lan: TBC | | |
 |26/08/2020| Emilien Dupont: TBC | | |
 |19/08/2020| Bryn Elesedy: TBC | | |
 |12/08/2020| TBC: TBC | | |
