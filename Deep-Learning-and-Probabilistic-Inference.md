@@ -11,7 +11,7 @@ Organisers: Bryn Elesedy
 |02/09/2020| Charline Le Lan: TBC | | |
 |26/08/2020| Emilien Dupont: TBC | | |
 |19/08/2020| Bryn Elesedy: TBC | | |
-|12/08/2020| TBC: TBC | | |
+|12/08/2020| Michael Hutchinson: TBC | | |
 |05/08/2020| Anthony Caterini: TBC | | |
 |29/07/2020| Sheh Zaidi: TBC | | |
 |22/07/2020| Seb Farquhar: [Radial Bayesian Networks](https://arxiv.org/abs/1907.00865) | | |
