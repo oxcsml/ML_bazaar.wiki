@@ -13,7 +13,7 @@ Organisers: Bryn Elesedy
 |19/08/2020| Bryn Elesedy: TBC | | |
 |12/08/2020| Michael Hutchinson: TBC | | |
 |05/08/2020| Anthony Caterini: TBC | | |
-|29/07/2020| Sheh Zaidi: TBC | | |
+|29/07/2020| Sheh Zaidi: [Neural Ensemble Search for Performant and Calibrated Predictions](https://arxiv.org/abs/2006.08573) | | |
 |22/07/2020| Seb Farquhar: [Radial Bayesian Networks](https://arxiv.org/abs/1907.00865) | | |
 |15/07/2020| ICML | | |
 |08/07/2020| Bobby He: Bayesian Deep Ensembles via the Neural Tangent Kernel | | |
