@@ -12,7 +12,7 @@ Organisers: Bryn Elesedy
 |26/08/2020| Emilien Dupont: TBC | | |
 |19/08/2020| Bryn Elesedy: TBC | | |
 |12/08/2020| Michael Hutchinson: TBC | | |
-|05/08/2020| Anthony Caterini: TBC | | |
+|05/08/2020| Anthony Caterini: [SurVAE Flows: Surjections to Bridge the Gap between VAEs and Flows](https://arxiv.org/abs/2007.02731) | | |
 |29/07/2020| Sheh Zaidi: [Neural Ensemble Search for Performant and Calibrated Predictions](https://arxiv.org/abs/2006.08573) | | |
 |22/07/2020| Seb Farquhar: [Radial Bayesian Networks](https://arxiv.org/abs/1907.00865) | | |
 |15/07/2020| ICML | | |
