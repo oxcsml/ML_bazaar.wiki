@@ -11,7 +11,7 @@ Organisers: Bryn Elesedy
 |02/09/2020| Charline Le Lan: TBC | | |
 |26/08/2020| Emilien Dupont: TBC | | |
 |19/08/2020| Bryn Elesedy: TBC | | |
-|12/08/2020| Michael Hutchinson: TBC | | |
+|12/08/2020| Michael Hutchinson: [Efficiently Sampling Functions from Gaussian Process Posteriors](https://arxiv.org/abs/2002.09309) | | |
 |05/08/2020| Anthony Caterini and Adam Golinkski: [SurVAE Flows: Surjections to Bridge the Gap between VAEs and Flows](https://arxiv.org/abs/2007.02731) | | |
 |29/07/2020| Sheh Zaidi: [Neural Ensemble Search for Performant and Calibrated Predictions](https://arxiv.org/abs/2006.08573) | | |
 |22/07/2020| Seb Farquhar: [Radial Bayesian Networks](https://arxiv.org/abs/1907.00865) | | |
