@@ -45,6 +45,28 @@ Tsars: Yee Whye, Anthony
 Rest of May | No talks | NeurIPS hiatus |
 18/06/2020 | Jean-Francois Ton | Rubik's Cubes | 
 
+### Next up:
+* Tim Rudner
+* Charline Le Lan
+* Adam Golinski
+* Joost van Amersfoort
+* Dominic Richards
+* Yee Whye Teh
+* Rob Zinkov
+* Emilien Dupont
+* Robert Hu
+* Michael Hutchinson
+* Adam Golinski
+* Jin Xu
+* Sheheryar Zaidi
+* Anthony Caterini
+* Emile Mathieu
+* Adam Foster
+* Bobby He
+* Yuan Zhou
+* Bryn Elesedy
+* Jean-Francois Ton
+
 ## Past presentations:
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
