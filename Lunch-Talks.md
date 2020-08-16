@@ -59,13 +59,13 @@ Rest of May | No talks | NeurIPS hiatus |
 * Adam Golinski
 * Jin Xu
 * Sheheryar Zaidi
-* Anthony Caterini
 * Emile Mathieu
 * Adam Foster
 * Bobby He
 * Yuan Zhou
 * Bryn Elesedy
 * Jean-Francois Ton
+* Anthony Caterini
 
 ## Past presentations:
 | Date           | Presenter   | Topic                  | Materials |
