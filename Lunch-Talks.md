@@ -48,7 +48,6 @@ Rest of May | No talks | NeurIPS hiatus |
 ### Next up:
 * Tim Rudner
 * Charline Le Lan
-* Adam Golinski
 * Joost van Amersfoort
 * Dominic Richards
 * Yee Whye Teh
