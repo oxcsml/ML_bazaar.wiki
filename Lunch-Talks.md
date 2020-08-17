@@ -44,6 +44,7 @@ Tsars: Yee Whye, Anthony
 06/05/2020 | Rob Zinkov | Yo-yos |
 Rest of May | No talks | NeurIPS hiatus |
 18/06/2020 | Jean-Francois Ton | Rubik's Cubes | 
+26/08/2020 | Tim Rudner | TBC |
 
 ### Next up:
 * Tim Rudner
