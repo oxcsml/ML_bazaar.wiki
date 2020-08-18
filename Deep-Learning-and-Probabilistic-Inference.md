@@ -1,7 +1,8 @@
-This reading groups a merged of the [Probabilistic Inference](https://github.com/oxmlcs/ML_bazaar/wiki/Probabilistic-Inference) and [Deep Learning](https://github.com/oxmlcs/ML_bazaar/wiki/Deep-Learning) reading groups.
+This reading group is a merge of the [Probabilistic Inference](https://github.com/oxmlcs/ML_bazaar/wiki/Probabilistic-Inference) and [Deep Learning](https://github.com/oxmlcs/ML_bazaar/wiki/Deep-Learning) reading groups.
 
+The meetings are currently held online via Microsoft Teams.
 
-The meetings are held in the Department of Statistics. We'll meet on a weekly basis on ***Wednesdays 1100-1300***, with an hour reading group or presentation, and an hour with lunch and talk.  ***Meetings will be in Open Research Zone on Floor 2***.  We have group admin meeting 1030-1100 every few weeks.
+~The meetings are held in the Department of Statistics. We'll meet on a weekly basis on ***Wednesdays 1100-1300***, with an hour reading group or presentation, and an hour with lunch and talk.  ***Meetings will be in Open Research Zone on Floor 2***.  We have group admin meeting 1030-1100 every few weeks.~
 
 Organisers: Bryn Elesedy
 
@@ -10,7 +11,7 @@ Organisers: Bryn Elesedy
 |---|---|---|---|
 |02/09/2020| Charline Le Lan: TBC | | |
 |26/08/2020| Emilien Dupont: TBC | | |
-|19/08/2020| Bryn Elesedy: TBC | | |
+|19/08/2020| Bryn Elesedy: [Improved Generalization Bound of Group Invariant / Equivariant Deep Networks via Quotient Feature Space](https://arxiv.org/abs/1910.06552) | | |
 |12/08/2020| Michael Hutchinson: [Efficiently Sampling Functions from Gaussian Process Posteriors](https://arxiv.org/abs/2002.09309) | | |
 |05/08/2020| Anthony Caterini and Adam Golinkski: [SurVAE Flows: Surjections to Bridge the Gap between VAEs and Flows](https://arxiv.org/abs/2007.02731) | | |
 |29/07/2020| Sheh Zaidi: [Neural Ensemble Search for Performant and Calibrated Predictions](https://arxiv.org/abs/2006.08573) | | |
