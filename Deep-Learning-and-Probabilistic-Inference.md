@@ -11,7 +11,7 @@ Organisers: Bryn Elesedy
 |---|---|---|---|
 |016/09/2020| Emilien Dupont: TBC | | |
 |09/09/2020| TBC | | |
-|02/09/2020| Charline Le Lan: TBC | | |
+|02/09/2020| Cancelled | | |
 |26/08/2020| Cancelled | | |
 |19/08/2020| Bryn Elesedy: [Improved Generalization Bound of Group Invariant / Equivariant Deep Networks via Quotient Feature Space](https://arxiv.org/abs/1910.06552) | | |
 |12/08/2020| Michael Hutchinson: [Efficiently Sampling Functions from Gaussian Process Posteriors](https://arxiv.org/abs/2002.09309) | | |
