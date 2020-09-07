@@ -9,8 +9,8 @@ Organisers: Bryn Elesedy
 ## 2020
 | Date| Presentation | Admin | Lunch Talk | 
 |---|---|---|---|
-|016/09/2020| Emilien Dupont: TBC | | |
-|09/09/2020| TBC | | |
+|16/09/2020| Emilien Dupont: TBC | | |
+|09/09/2020| Break | | |
 |02/09/2020| Cancelled | | |
 |26/08/2020| Cancelled | | |
 |19/08/2020| Bryn Elesedy: [Improved Generalization Bound of Group Invariant / Equivariant Deep Networks via Quotient Feature Space](https://arxiv.org/abs/1910.06552) | | |
