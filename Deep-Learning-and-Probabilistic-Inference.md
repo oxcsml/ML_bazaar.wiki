@@ -9,7 +9,7 @@ Organisers: Yee Whye Teh
 ## 2020
 | Date| Presentation | Admin | Lunch Talk | 
 |---|---|---|---|
-|16/09/2020| Emilien Dupont: TBC | | |
+|16/09/2020| Break | | |
 |09/09/2020| Break | | |
 |02/09/2020| Cancelled | | |
 |26/08/2020| Cancelled | | |
