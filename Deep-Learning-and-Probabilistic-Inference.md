@@ -4,7 +4,7 @@ The meetings are currently held online via Microsoft Teams.
 
 ~The meetings are held in the Department of Statistics. We'll meet on a weekly basis on ***Wednesdays 1100-1300***, with an hour reading group or presentation, and an hour with lunch and talk.  ***Meetings will be in Open Research Zone on Floor 2***.  We have group admin meeting 1030-1100 every few weeks.~
 
-Organisers: Bryn Elesedy
+Organisers: Yee Whye Teh
 
 ## 2020
 | Date| Presentation | Admin | Lunch Talk | 
