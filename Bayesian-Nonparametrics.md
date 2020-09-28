@@ -2,8 +2,18 @@
 In the BNP reading group we discuss Statistics and Machine learning papers related to Bayesian nonparametrics.
 
 
-* **When?** Every Wednesday **14:30pm-15:30pm** 
-* **Where?** Department of Statistics, usually the third floor meeting room
+* **When?** Every Tuesday **15:00pm-16:00pm** 
+* **Where?** Microsoft Teams, link available upon request
+
+## Schedule MT 2020
+Organizer: Alisa Kirichenko
+
+| Date           | Presenter   | Title                  | Link |
+|----------------|-------------|------------------------|-----------|
+| 06/10/2020 | TBA |  |  |
+
+
+
 
 ## Schedule HT and TT 2020
 Organizer: Alisa Kirichenko
