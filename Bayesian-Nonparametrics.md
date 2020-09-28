@@ -11,6 +11,7 @@ Organizer: Alisa Kirichenko
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
 | 06/10/2020 | Matteo Giordano | tba |  |
+| 13/10/2020 | Badr | tba |  |
 
 
 
