@@ -10,7 +10,7 @@ Organizer: Alisa Kirichenko
 
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
-| 06/10/2020 | TBA |  |  |
+| 06/10/2020 | Matteo Giordano | tba |  |
 
 
 
