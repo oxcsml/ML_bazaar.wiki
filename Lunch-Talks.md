@@ -44,12 +44,11 @@ Tsars: Yee Whye, Anthony
 06/05/2020 | Rob Zinkov | Yo-yos |
 Rest of May | No talks | NeurIPS hiatus |
 18/06/2020 | Jean-Francois Ton | Rubik's Cubes | 
-02/09/2020 | Tim Rudner | TBC |
+14/10/2020 | Joost van Amersfoort | TBC |
+21/10/2020 | Tim Rudner | TBC |
+28/10/2020 | Charline Le Lan | TBC |
 
 ### Next up:
-* Tim Rudner
-* Charline Le Lan
-* Joost van Amersfoort
 * Dominic Richards
 * Yee Whye Teh
 * Rob Zinkov
