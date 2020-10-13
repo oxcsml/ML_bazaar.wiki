@@ -9,7 +9,9 @@ Organisers: Yee Whye Teh
 ## 2020
 | Date| Presentation | Admin | Lunch Talk | 
 |---|---|---|---|
-|7/10/2020| 30min org meeting, 2x15min presentations of interest papers (TBC) |||
+|28/10/2020| TBC (Jun Yang)|||
+|21/10/2020| 4x15min presentations of interest papers (Adam Golinski, Cong Lu, Emile Mathieu, Yee Whye Teh)|||
+|14/10/2020| 30min org meeting, 2x15min presentations of interest papers (Mrinank Sharma, Michael Hutchinson)|||
 |16/09/2020| Break | | |
 |09/09/2020| Break | | |
 |02/09/2020| Cancelled | | |
