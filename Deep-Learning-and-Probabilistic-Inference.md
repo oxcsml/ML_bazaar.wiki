@@ -1,6 +1,6 @@
 This reading group is a merge of the [Probabilistic Inference](https://github.com/oxmlcs/ML_bazaar/wiki/Probabilistic-Inference) and [Deep Learning](https://github.com/oxmlcs/ML_bazaar/wiki/Deep-Learning) reading groups.
 
-The meetings are currently held online via Microsoft Teams or Zoom.
+The meetings are currently held online via Microsoft Teams or Zoom. Email Yee Whye if you are interested in attending but not in the group.
 
 The meetings are held in the Department of Statistics. We'll meet on a weekly basis on ***Wednesdays 1300-1400***.  
 
