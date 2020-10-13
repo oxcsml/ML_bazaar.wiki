@@ -9,7 +9,7 @@ Organisers: Yee Whye Teh
 ## 2020
 | Date| Presentation | Admin | Lunch Talk | 
 |---|---|---|---|
-|28/10/2020| TBC (Jun Yang)|||
+|28/10/2020| [Validated Variational Inference via Practical Posterior Error Bounds](https://arxiv.org/abs/1910.04102) and more (Jun Yang)|||
 |21/10/2020| 4x15min presentations of interest papers (Adam Golinski, Cong Lu, Emile Mathieu, Yee Whye Teh)|||
 |14/10/2020| 30min org meeting, 2x15min presentations of interest papers (Mrinank Sharma, Michael Hutchinson)|||
 |16/09/2020| Break | | |
