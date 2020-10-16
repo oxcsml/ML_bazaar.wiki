@@ -11,7 +11,7 @@ Organizer: Alisa Kirichenko
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
 | 06/10/2020 | Matteo Giordano | Consistent Bayesian inference in elliptic nonlinear inverse problems |  |
-| 13/10/2020 | Badr | tba |  |
+| 13/10/2020 | Badr | A theoretical study of variational inference |  |
 | 20/10/2020 | Gregoir | tba |  |
 | 27/10/2020 | Caroline | tba |  |
 | 03/11/2020 | CANCELLED |  |  |
