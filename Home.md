@@ -5,12 +5,14 @@ Below is the schedule for the upcoming weekly meetings of the [OxCSML](http://cs
 
 Most meetings at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB).
  
-Time | Meeting|                           
-|----------------|-----------------|
-|W 1200-1300| [[Lunch talks]]| |
-|W 1300-1400| [[Deep Learning and Probabilistic Inference]]  |
-|T 1200-1300| [[Bayesian Nonparametrics]]  | 
-|F 1530-1630| [[Seminar]] |
+Weekday | Time | Meeting|                           
+|-------|---------|-----------------|
+|
+|Tuesdays |1500-1600| [[Bayesian Nonparametrics]]  | 
+|Tuesdays| 1530-1700| [Reading group on Learning Theory and Statistical Optimization](https://github.com/TomasVaskevicius/learning-and-statistical-optimization) |
+|Wednesdays |1200-1300| [[Lunch talks]]| |
+|Wednesdays |1300-1400| [[Deep and Probabilistic Machine Learning]]  |
+|Fridays |1530-1630| [[Seminar]] |
 
 Other machine learning meetings across Oxford:
 * Deep Reinforcement Learning reading group (CS)
