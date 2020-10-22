@@ -13,8 +13,8 @@ Organizer: Alisa Kirichenko
 | 06/10/2020 | Matteo Giordano | Consistent Bayesian inference in elliptic nonlinear inverse problems |  |
 | 13/10/2020 | Badr | A theoretical study of variational inference |  |
 | 20/10/2020 | Gregoir | Statistical framework for the reconstruction of the history of sign languages |  |
-| 27/10/2020 | Caroline | tba |  |
-| 03/11/2020 | CANCELLED |  |  |
+| 27/10/2020 | Caroline | Approximate Bayesian computation with the Wasserstein distance | [[1]](https://arxiv.org/pdf/1905.03747.pdf) |
+| 03/11/2020 | CANCELLED | Everyone is encouraged to attend Bayes Club instead |  |
 | 10/11/2020 | tba | tba |  |
 
 
