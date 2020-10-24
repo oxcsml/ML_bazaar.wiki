@@ -7,10 +7,12 @@ Most meetings at the Department of Statistics [St Giles' building](https://www.g
  
 Weekday | Time | Meeting|                           
 |-------|---------|-----------------|
+|Tuesdays |1000-1200| [Differential Geometry](https://oxcsml.slack.com/archives/C01C4SLT30A)  | 
 |Tuesdays |1500-1600| [[Bayesian Nonparametrics]]  | 
 |Tuesdays| 1530-1700| [Reading group on Learning Theory and Statistical Optimization](https://github.com/TomasVaskevicius/learning-and-statistical-optimization) |
 |Wednesdays |1200-1300| [[Lunch talks]]| |
 |Wednesdays |1300-1400| [[Deep and Probabilistic Machine Learning]]  |
+|Thursdays |1600-1700| [Symmetry and Invariance in ML](https://oxcsml.slack.com/archives/CTYEZ90PJ)  | 
 |Fridays |1530-1630| [[Seminar]] |
 
 Other machine learning meetings across Oxford:
