@@ -1,7 +1,4 @@
-
-The meetings are currently held online via Microsoft Teams or Zoom. Email Yee Whye if you are interested in attending but not in the group.
-
-We'll meet on a weekly basis on ***Wednesdays 1300-1400***.  
+This research meeting covers areas at the interface between deep learning and probabilistic learning, though individual topics can be in one or the other or both areas. The meetings are currently held online via Microsoft Teams or Zoom. Email Yee Whye if you are interested in attending but not in the group. We meet on a weekly basis on ***Wednesdays 1300-1400***.  
 
 Organisers: Yee Whye Teh
 
