@@ -1,4 +1,3 @@
-This reading group is a merge of the [Probabilistic Inference](https://github.com/oxmlcs/ML_bazaar/wiki/Probabilistic-Inference) and [Deep Learning](https://github.com/oxmlcs/ML_bazaar/wiki/Deep-Learning) reading groups.
 
 The meetings are currently held online via Microsoft Teams or Zoom. Email Yee Whye if you are interested in attending but not in the group.
 
@@ -124,7 +123,12 @@ Ideas:
 ### Probabilistic Learning
 * Gatsby Probabilistic learning course [[website](http://www.gatsby.ucl.ac.uk/teaching/courses/ml1/)]
 
+
+
 # Past Meetings
+
+This reading group is a merge of the [Probabilistic Inference](https://github.com/oxmlcs/ML_bazaar/wiki/Probabilistic-Inference) and [Deep Learning](https://github.com/oxmlcs/ML_bazaar/wiki/Deep-Learning) reading groups.
+
 ## Michaelmas 2019
 | Date| Presentation | Admin | Lunch Talk | 
 |---|---|---|---|
