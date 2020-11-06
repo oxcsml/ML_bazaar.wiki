@@ -4,9 +4,16 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 
 * Time: Fridays at 3:30 p.m.
 * Venue: Small Lecture Theatre (unless stated otherwise), 24 St Giles
-* Organisers: Tom Rainforth, Alex Shestopaloff
+* Organisers: Brieuc Lehmann, Jun Yang, Gonzalo Mena
 * Contact: oxcsml-public+owner@googlegroups.com
 * Calendar: [web](https://calendar.google.com/calendar/embed?src=jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com&ctz=Europe/London) || [iCal](https://calendar.google.com/calendar/ical/jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com/public/basic.ics)
+
+
+# Talks for Hilary Term 2021
+
+Date | Time |           Location   | Speaker |  Topic                  |
+|----------------|----------------|-------------|------------------------|-----------|
+| 26 March 2021 | 3:30 pm | TBA | Benjamin Guedj | TBA |
 
 # Talks for Hilary Term 2020
 
@@ -17,7 +24,8 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 14 February 2020 | 3:30 pm | small lecture theatre | Michael Arbel | TBA |
 | 28 February 2020 | 3:30 pm | small lecture theatre | Danielle Belgrave | TBA |
 | 6 March 2020 | 3:30 pm | small lecture theatre | David Pfau | TBA |
-| 13 March 2020 | 3:30 pm | small lecture theatre | Benjamin Guedj | A primer on PAC-Bayesian learning, and application to deep neural networks |
+| 13 March 2020 | 3:30 pm | small lecture theatre | Benjamin Guedj (cancelled)| A primer on PAC-Bayesian learning, and application to deep neural networks |
+
 
 # Talks for Michaelmas Term 2019
 
