@@ -3,7 +3,7 @@
 Join our mailing list by sending a blank email to oxcsml-public+subscribe@googlegroups.com.
 
 * Time: Fridays at 3:30 p.m.
-* Venue: Small Lecture Theatre (unless stated otherwise), 24 St Giles
+* Venue: Zoom until further notice. Otherwise, Small Lecture Theatre (unless stated otherwise), 24 St Giles
 * Organisers: Brieuc Lehmann, Jun Yang, Gonzalo Mena
 * Contact: oxcsml-public+owner@googlegroups.com
 * Calendar: [web](https://calendar.google.com/calendar/embed?src=jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com&ctz=Europe/London) || [iCal](https://calendar.google.com/calendar/ical/jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com/public/basic.ics)
