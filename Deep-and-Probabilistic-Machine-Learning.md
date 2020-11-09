@@ -3,8 +3,7 @@ This research meeting covers areas at the interface between deep learning and pr
 Organisers: Yee Whye Teh
 
 ## 2020
-### 11/11 - 2/12: Deep Dive into neural tangents and friends
-Organiser: Bobby He, Yee Whye Teh
+#### 11/11 - 2/12: Deep Dive into neural tangents and friends (Organisers: Bobby He, Yee Whye Teh)
 | Date| Presentation | Admin | 
 |---|---|---|
 |2/12/2020| [Deep learning vs kernel learning](https://arxiv.org/abs/2010.15110) | TBC |
