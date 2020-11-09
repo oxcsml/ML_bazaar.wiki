@@ -16,8 +16,8 @@ Organizer: Alisa Kirichenko
 | 27/10/2020 | Caroline | Approximate Bayesian computation with the Wasserstein distance | [[1]](https://arxiv.org/pdf/1905.03747.pdf) |
 | 03/11/2020 | CANCELLED | Everyone is encouraged to attend Bayes Club instead |  |
 | 10/11/2020 | tba | tba |  |
-| 17/11/2020 | Rianne de Heide | Bayesian Best-Arm Identification |  |
-| 24/11/2020 | tba | tba |  |
+| 17/11/2020 | CANCELLED | Everyone is encouraged to attend BAYSM instead  | https://j-isba.github.io/baysmo.html |
+| 24/11/2020 | Rianne de Heide | Bayesian Best-Arm Identification | [[1]](https://arxiv.org/abs/1910.10945) |
 | 01/12/2020 | CANCELLED | Everyone is encouraged to attend Bayes Club instead |  |
 | 08/12/2020 | tba | tba |  |
 | 15/12/2020 | tba | tba |  |
