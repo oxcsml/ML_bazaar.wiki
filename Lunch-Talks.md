@@ -48,8 +48,8 @@ Rest of May | No talks | NeurIPS hiatus |
 21/10/2020 | Tim Rudner | TBC (postponed) |
 28/10/2020 | Dominic Richards | Hubble Telescope and Deepfield |
 04/11/2020 | Charline Le Lan | A trip to Madrid from home |
-18/10/2020 | Tim Rudner | TBC |
-25/10/2020 | Yee Whye Teh | TBC |
+18/11/2020 | Tim Rudner | TBC |
+25/11/2020 | Yee Whye Teh | TBC |
 
 ### Next up:
 * Rob Zinkov
