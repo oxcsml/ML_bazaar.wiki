@@ -6,8 +6,8 @@ Organisers: Yee Whye Teh
 #### 11/11 - 2/12: Deep Dive into neural tangents and friends (Organisers: Bobby He, Yee Whye Teh)
 | Date| Presentation | Admin | 
 |---|---|---|
-|2/12/2020| [Deep learning vs kernel learning](https://arxiv.org/abs/2010.15110) | TBC |
-|25/11/2020| [Edge of chaos in deep NNs](https://arxiv.org/abs/1611.01232) (30min), [Stable ResNets](https://arxiv.org/abs/2010.12859) (30min) | Soufiane |
+|2/12/2020| [Edge of chaos in deep NNs](https://arxiv.org/abs/1611.01232) (30min), [Stable ResNets](https://arxiv.org/abs/2010.12859) (30min) |25/11/2020| [Deep learning vs kernel learning](https://arxiv.org/abs/2010.15110) | TBC |
+| Soufiane |
 |18/11/2020| [Frequency spectrum of NTKs](https://arxiv.org/abs/1906.00425) (30min), [Learning high frequency functions](https://arxiv.org/abs/2006.10739) (30min) | Emilien, Jef |
 |11/11/2020| Introduction to NNGPs and neural tangent kernels (NTKs) (30 min) ([NNGP1](https://arxiv.org/abs/1804.11271), [NNGP2](https://arxiv.org/abs/1711.00165), [NTK](https://arxiv.org/abs/1806.07572), [linearised NNs](https://arxiv.org/abs/1902.06720)) |Bobby He|
 
