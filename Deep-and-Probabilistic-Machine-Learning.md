@@ -3,7 +3,9 @@ This research meeting covers areas at the interface between deep learning and pr
 Organisers: Yee Whye Teh
 
 ## 2020
-#### 11/11 - 2/12: Deep Dive into neural tangents and friends (Organisers: Bobby He, Yee Whye Teh)
+#### 11/11 - 2/12: Theme: neural tangents and friends (Organisers: Bobby He, Yee Whye Teh)
+Except for the introductory talk, remember to read the papers beforehand in order that we can discuss it in depth during the meeting.
+
 | Date| Presentation | Admin | 
 |---|---|---|
 |2/12/2020| [Edge of chaos in deep NNs](https://arxiv.org/abs/1611.01232) (30min), [Stable ResNets](https://arxiv.org/abs/2010.12859) (30min)| Soufiane |
