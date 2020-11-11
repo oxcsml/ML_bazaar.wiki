@@ -45,12 +45,13 @@ Tsars: Yee Whye, Anthony
 Rest of May | No talks | NeurIPS hiatus |
 18/06/2020 | Jean-Francois Ton | Rubik's Cubes | 
 14/10/2020 | Joost van Amersfoort | The Unreasonable Effectiveness of Cycling |
-21/10/2020 | Tim Rudner | TBC |
-28/10/2020 | Dominic Richards | TBC |
-04/11/2020 | Charline Le Lan | TBC |
+21/10/2020 | Tim Rudner | TBC (postponed) |
+28/10/2020 | Dominic Richards | Hubble Telescope and Deepfield |
+04/11/2020 | Charline Le Lan | A trip to Madrid from home |
+18/10/2020 | Tim Rudner | TBC |
+25/10/2020 | Yee Whye Teh | TBC |
 
 ### Next up:
-* Yee Whye Teh
 * Rob Zinkov
 * Emilien Dupont
 * Robert Hu
