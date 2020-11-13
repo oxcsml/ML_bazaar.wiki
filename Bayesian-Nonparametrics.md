@@ -17,9 +17,9 @@ Organizer: Alisa Kirichenko
 | 03/11/2020 | CANCELLED | Everyone is encouraged to attend Bayes Club instead |  |
 | 10/11/2020 | Dan | Bayesian inference for spline-based hidden Markov models | [[1]](https://arxiv.org/pdf/2011.01567.pdf) |
 | 17/11/2020 | CANCELLED | Everyone is encouraged to attend BAYSM instead  | https://j-isba.github.io/baysmo.html |
-| 24/11/2020 | Rianne de Heide | Bayesian Best-Arm Identification | [[1]](https://arxiv.org/abs/1910.10945) |
+| 24/11/2020 | tba | tba |  |
 | 01/12/2020 | CANCELLED | Everyone is encouraged to attend Bayes Club instead |  |
-| 08/12/2020 | tba | tba |  |
+| 08/12/2020 | Rianne de Heide | Bayesian Best-Arm Identification | [[1]](https://arxiv.org/abs/1910.10945) |
 | 15/12/2020 | Francesca | tba |  |
 
 
