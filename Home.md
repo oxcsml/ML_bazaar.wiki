@@ -13,6 +13,7 @@ Weekday | Time | Meeting|
 |Wednesdays |1200-1300| [[Lunch talks]]| |
 |Wednesdays |1300-1400| [[Deep and Probabilistic Machine Learning]]  |
 |Thursdays |1600-1700| [Symmetry and Invariance in ML](https://oxcsml.slack.com/archives/CTYEZ90PJ)  | 
+|Fridays |1400-1500| [Probability in High Dimension (Suprema)](https://tylerkf.github.io/suprema/) |
 |Fridays |1530-1630| [[Seminar]] |
 
 Other machine learning meetings across Oxford:
