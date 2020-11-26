@@ -9,7 +9,7 @@ Except for the introductory talk, remember to read the papers beforehand in orde
 | Date| Presentation | Admin | 
 |---|---|---|
 |2/12/2020| [Edge of chaos in deep NNs](https://arxiv.org/abs/1611.01232) (30min), [Stable ResNets](https://arxiv.org/abs/2010.12859) (30min)| Soufiane |
-|25/11/2020| [Deep learning vs kernel learning](https://arxiv.org/abs/2010.15110) | TBC |
+|25/11/2020| [Deep learning vs kernel learning](https://arxiv.org/abs/2010.15110) | Stanislav Fort |
 |18/11/2020| [Learning high frequency functions](https://arxiv.org/abs/2006.10739) (main article), Frequency spectrum of NTKs [[1]](https://arxiv.org/abs/1905.12173) [[2]](https://arxiv.org/abs/1906.00425) | Emilien, Jef |
 |11/11/2020| Introduction to NNGPs and neural tangent kernels (NTKs) (30 min) ([NNGP1](https://arxiv.org/abs/1804.11271), [NNGP2](https://arxiv.org/abs/1711.00165), [NTK](https://arxiv.org/abs/1806.07572), [linearised NNs](https://arxiv.org/abs/1902.06720)) |Bobby He|
 
