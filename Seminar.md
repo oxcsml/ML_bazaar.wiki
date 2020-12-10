@@ -14,7 +14,7 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 15 January 2021 | 3:30 pm | TBA | Lénaïc Chizat | Faster Wasserstein distance estimation with the Sinkhorn divergence |
-| 22 January 2021 | 3:30 pm | TBA | Mark van der Wilk | TBA |
+| 22 January 2021 | 3:30 pm | TBA |  | TBA |
 | 12 February 2021 | 3:30 pm | TBA | Veronika.Rockova | TBA |
 | 26 February 2021 | 3:30 pm | TBA | Karolina Dziugaite | TBA |
 | 5 March 2021 | 3:30 pm | TBA | Linda Siew Li Tan | Use of model reparametrization to improve variational Bayes |
