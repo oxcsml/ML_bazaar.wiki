@@ -16,6 +16,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 15 January 2021 | 3:30 pm | TBA | Lénaïc Chizat | Faster Wasserstein distance estimation with the Sinkhorn divergence |
 | 22 January 2021 | 3:30 pm | TBA | Chris Gamble |  | TBA |
 | 12 February 2021 | 3:30 pm | TBA | Veronika Rockova | TBA |
+| 19 February 2021 | 3:30 pm | TBA | François-Xavier | TBA |
 | 26 February 2021 | 3:30 pm | TBA | Karolina Dziugaite | TBA |
 | 5 March 2021 | 3:30 pm | TBA | Linda Siew Li Tan | Use of model reparametrization to improve variational Bayes |
 | 12 March 2021 | 3:30 pm | TBA | Murat A. Erdogdu | TBA |
