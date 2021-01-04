@@ -14,8 +14,8 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 15 January 2021 | 3:30 pm | TBA | Lénaïc Chizat | Faster Wasserstein distance estimation with the Sinkhorn divergence |
-| 22 January 2021 | 3:30 pm | TBA | Chris Gamble |  | TBA |
-| 29 January 2021 | 3:30 pm | TBA | Victor Veitch |  | TBA |
+| 22 January 2021 | 3:30 pm | TBA | Chris Gamble | TBA | TBA |
+| 29 January 2021 | 3:30 pm | TBA | Victor Veitch |  TBA | TBA |
 | 5 February 2021 | 3:30 pm | TBA | Sinnead Williamsom |  | TBA |
 | 12 February 2021 | 3:30 pm | TBA | Veronika Rockova | TBA |
 | 19 February 2021 | 3:30 pm | TBA | François-Xavier | TBA |
