@@ -10,7 +10,7 @@ Organizer: Caroline Lawless and Deborah Sulem
 
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
-| 12/01/2021 |  |  |NeurIPS20 Session 1  |
+| 12/01/2021 |  |  NeurIPS20 Session 1  | |
 | 19/01/2021 | | NeurIPS20 Session 2  |  |
 | 27/01/2021 | TBA |  |  |
 | 02/02/2021 | TBA |  |  |
