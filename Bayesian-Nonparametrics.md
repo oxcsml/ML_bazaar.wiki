@@ -36,7 +36,7 @@ Organizer: Alisa Kirichenko
 | 24/11/2020 | Pierre Wolinski | Variational Inference for Neural Networks and Bayesian Interpretation of Penalties  |  |
 | 01/12/2020 | CANCELLED | Everyone is encouraged to attend Bayes Club instead |  |
 | 08/12/2020 | Rianne de Heide | Bayesian Best-Arm Identification | [[1]](https://arxiv.org/abs/1910.10945) |
-| 15/12/2020 | Francesca | tba |  |
+| 15/12/2020 | Francesca | Most important statistical ideas of the past 50 years | https://arxiv.org/abs/2012.00174 |
 
 
 
