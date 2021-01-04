@@ -5,6 +5,22 @@ In the BNP reading group we discuss Statistics and Machine learning papers relat
 * **When?** Every Tuesday **15:00pm-16:00pm** 
 * **Where?** Microsoft Teams, link available upon request
 
+## Schedule HT 2021
+Organizer: Caroline Lawless and Deborah Sulem
+
+| Date           | Presenter   | Title                  | Link |
+|----------------|-------------|------------------------|-----------|
+| 12/01/2021 |  |  |NeurIPS20 Session 1  |
+| 19/01/2021 | | NeurIPS20 Session 2  |  |
+| 27/01/2021 | TBA |  |  |
+| 02/02/2021 | TBA |  |  |
+| 19/02/2021 | TBA |  |  |
+| 16/02/2021 | TBA |  |  |
+| 23/02/2021 | TBA |  |  |
+| 02/03/2021 | TBA |  |  |
+| 09/03/2021 | TBA |  |  |
+| 16/03/2021 | TBA |  |  |
+
 ## Schedule MT 2020
 Organizer: Alisa Kirichenko
 
