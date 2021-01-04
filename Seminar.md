@@ -15,6 +15,8 @@ Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 15 January 2021 | 3:30 pm | TBA | Lénaïc Chizat | Faster Wasserstein distance estimation with the Sinkhorn divergence |
 | 22 January 2021 | 3:30 pm | TBA | Chris Gamble |  | TBA |
+| 29 January 2021 | 3:30 pm | TBA | Victor Veitch |  | TBA |
+| 5 February 2021 | 3:30 pm | TBA | Sinnead Williamsom |  | TBA |
 | 12 February 2021 | 3:30 pm | TBA | Veronika Rockova | TBA |
 | 19 February 2021 | 3:30 pm | TBA | François-Xavier | TBA |
 | 26 February 2021 | 3:30 pm | TBA | Karolina Dziugaite | TBA |
