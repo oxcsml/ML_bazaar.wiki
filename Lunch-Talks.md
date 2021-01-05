@@ -66,6 +66,18 @@ Rest of May | No talks | NeurIPS hiatus |
 * Bryn Elesedy
 * Jean-Francois Ton
 * Anthony Caterini
+* Tim Reichelt
+* Muhammad Faaiz Taufiq
+* Arni Gunnarsson
+* Desi Ivanova
+* Mrinank Sharma
+* Cong Lu
+* Gonzalo Mena
+* Yuyang Shi
+* Ning Miao
+* Jannik Kossen
+* Jun Yang
+* Andrew Campbell
 
 ## Past presentations:
 | Date           | Presenter   | Topic                  | Materials |
