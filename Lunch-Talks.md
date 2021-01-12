@@ -16,43 +16,16 @@ Tsars: Yee Whye, Anthony
 | Date           | Presenter   | Topic                  |
 |----------------|-------------|------------------------|
 || **Michaelmas** || |
-16/10/2019 | Dominic Richards | The role of cats throughout history |
-30/10/2019 | Yee Whye Teh | The azolla event |
-06/11/2019 | Tim Rudner | Existentialism |
-13/11/2019 | Aidan Gomez | Parties at NeurIPS |
-20/11/2019 | Anthony Caterini | Match-Fixing in sports |
-27/11/2019 | Bobby He | Suboptimal Transport |
-04/12/2019 | Robert Hu | Steak: A prime(r) cut , part 1 |
-|| **Hilary** || |
-15/01/2020 | Jin Xu | Wei-Jin Demeanor |
-22/01/2020 | Emile Mathieu | [The Myth of Green Growth](https://docs.google.com/presentation/d/1V0AD4AZjTPYeiUH9e9OOMNXQh4tc6E0DdIAuBkhll5I/edit?usp=sharing) |
-29/01/2020 | Sheheryar Zaidi  | Mass Extinctions | 
-05/02/2020 | No Speaker | ICML Deadline |
-12/02/2020 | Bryn Elesedy | Coffee |
-19/02/2020 | Bradley Gram-Hansen | How to Wild Camp |
-26/02/2020 | No Speaker | | 
-04/03/2020 | Michael Hutchinson | Origami and Math |
-11/03/2020 | No Speaker | Transition to remote | 
-18/03/2020 | No Speaker | Transition to remote |
-25/03/2020 | Emilien Dupont | Life in the Bay Area |
-01/04/2020 | Adam Foster| That Neil Ferguson Paper in Full |
-08/04/2020 | Adam Golinski | Life in Amsterdam |
-15/04/2020 | Joost van Amersfoort | The Psychedelic Renaissance |
-22/04/2020 | Yuan Zhou | Physical Limits of the Human Body |
-|| **Trinity** || |
-29/04/2020 | Charline Le Lan | Discovering Montreal |
-06/05/2020 | Rob Zinkov | Yo-yos |
-Rest of May | No talks | NeurIPS hiatus |
-18/06/2020 | Jean-Francois Ton | Rubik's Cubes | 
 14/10/2020 | Joost van Amersfoort | The Unreasonable Effectiveness of Cycling |
 21/10/2020 | Tim Rudner | TBC (postponed) |
 28/10/2020 | Dominic Richards | Hubble Telescope and Deepfield |
 04/11/2020 | Charline Le Lan | A trip to Madrid from home |
 18/11/2020 | Tim Rudner | The 2008 Financial Crisis and the ‘Run on Repo’ |
 25/11/2020 | Yee Whye Teh | Malaysian Cuisine |
+|| **Hilary** || |
+12/01/2021 | Rob Zinkov | Hitchhiking |
 
 ### Next up:
-* Rob Zinkov
 * Emilien Dupont
 * Robert Hu
 * Michael Hutchinson
@@ -82,6 +55,33 @@ Rest of May | No talks | NeurIPS hiatus |
 ## Past presentations:
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
+|| **2019-2020** || |
+16/10/2019 | Dominic Richards | The role of cats throughout history |
+30/10/2019 | Yee Whye Teh | The azolla event |
+06/11/2019 | Tim Rudner | Existentialism |
+13/11/2019 | Aidan Gomez | Parties at NeurIPS |
+20/11/2019 | Anthony Caterini | Match-Fixing in sports |
+27/11/2019 | Bobby He | Suboptimal Transport |
+04/12/2019 | Robert Hu | Steak: A prime(r) cut , part 1 |
+15/01/2020 | Jin Xu | Wei-Jin Demeanor |
+22/01/2020 | Emile Mathieu | [The Myth of Green Growth](https://docs.google.com/presentation/d/1V0AD4AZjTPYeiUH9e9OOMNXQh4tc6E0DdIAuBkhll5I/edit?usp=sharing) |
+29/01/2020 | Sheheryar Zaidi  | Mass Extinctions | 
+05/02/2020 | No Speaker | ICML Deadline |
+12/02/2020 | Bryn Elesedy | Coffee |
+19/02/2020 | Bradley Gram-Hansen | How to Wild Camp |
+26/02/2020 | No Speaker | | 
+04/03/2020 | Michael Hutchinson | Origami and Math |
+11/03/2020 | No Speaker | Transition to remote | 
+18/03/2020 | No Speaker | Transition to remote |
+25/03/2020 | Emilien Dupont | Life in the Bay Area |
+01/04/2020 | Adam Foster| That Neil Ferguson Paper in Full |
+08/04/2020 | Adam Golinski | Life in Amsterdam |
+15/04/2020 | Joost van Amersfoort | The Psychedelic Renaissance |
+22/04/2020 | Yuan Zhou | Physical Limits of the Human Body |
+29/04/2020 | Charline Le Lan | Discovering Montreal |
+06/05/2020 | Rob Zinkov | Yo-yos |
+Rest of May | No talks | NeurIPS hiatus |
+18/06/2020 | Jean-Francois Ton | Rubik's Cubes | 
 || **2018-2019** || |
 26/10/2018 | Emile Mathieu | Paris Commune 1871 | |
 2/11/2018 | Chris Maddison | Octopus Intelligence | |
