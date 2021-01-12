@@ -23,7 +23,7 @@ Tsars: Yee Whye, Anthony
 18/11/2020 | Tim Rudner | The 2008 Financial Crisis and the ‘Run on Repo’ |
 25/11/2020 | Yee Whye Teh | Malaysian Cuisine |
 || **Hilary** || |
-12/01/2021 | Rob Zinkov | Hitchhiking |
+13/01/2021 | Rob Zinkov | Hitchhiking |
 
 ### Next up:
 * Emilien Dupont
