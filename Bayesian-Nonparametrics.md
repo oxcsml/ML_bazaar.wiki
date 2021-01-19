@@ -14,7 +14,7 @@ Organizer: Caroline Lawless and Deborah Sulem
 | 19/01/2021 | Caroline, Pierre, Deborah | NeurIPS20 Session 2  |  |
 | 27/01/2021 | Judith & Caroline | NeurIPS20 Session 3 |  |
 | 02/02/2021 | Cian | TBA  |  |
-| 19/02/2021 | Jun | TBA |  |
+| 09/02/2021 | Jun | TBA |  |
 | 16/02/2021 | TBA |  |  |
 | 23/02/2021 | TBA |  |  |
 | 02/03/2021 | TBA |  |  |
