@@ -15,7 +15,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 15 January 2021 | 3:30 pm | Zoom | Lénaïc Chizat | Faster Wasserstein distance estimation with the Sinkhorn divergence |
 | 22 January 2021 | 11:00 am | Zoom | Chris Gamble |  DeepMind: AI as a Science and AI for Science |
-| 29 January 2021 | 3:30 pm | TBA | Victor Veitch |  TBA | TBA |
+| 29 January 2021 | 3:30 pm | Zoom | Victor Veitch |  TBA | TBA |
 | 5 February 2021 | 3:30 pm | TBA | Sinnead Williamsom | TBA | TBA |
 | 12 February 2021 | 3:30 pm | TBA | Veronika Rockova | TBA |
 | 19 February 2021 | 3:30 pm | TBA | François-Xavier | TBA |
