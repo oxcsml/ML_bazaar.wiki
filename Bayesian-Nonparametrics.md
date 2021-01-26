@@ -12,10 +12,10 @@ Organizer: Caroline Lawless and Deborah Sulem
 |----------------|-------------|------------------------|-----------|
 | 12/01/2021 | Dan, Badr, Cian  |  NeurIPS20 Session 1  | |
 | 19/01/2021 | Caroline, Pierre, Deborah | NeurIPS20 Session 2  |  |
-| 27/01/2021 | Judith & Caroline | NeurIPS20 Session 3 |  |
+| 27/01/2021 | Judith & Francesca | NeurIPS20 Session 3 |  |
 | 02/02/2021 | Cian | TBA  |  |
 | 09/02/2021 | Jun | TBA |  |
-| 16/02/2021 | TBA |  |  |
+| 16/02/2021 | Deborah |  |  |
 | 23/02/2021 | TBA |  |  |
 | 02/03/2021 | TBA |  |  |
 | 09/03/2021 | TBA |  |  |
