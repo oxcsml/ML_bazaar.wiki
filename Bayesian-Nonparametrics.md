@@ -10,10 +10,10 @@ Organizer: Caroline Lawless and Deborah Sulem
 
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
-| 12/01/2021 | Dan, Badr, Cian  |  NeurIPS20 Session 1  | |
+| 12/01/2021 | Dan, Badr, Cian  |  NeurIPS20 Session 1  | https://arxiv.org/pdf/2005.12601.pdf, https://arxiv.org/pdf/1912.08335.pdf, https://papers.nips.cc/paper/2020/hash/db957c626a8cd7a27231adfbf51e20eb-Abstract.html|
 | 19/01/2021 | Caroline, Pierre, Deborah | NeurIPS20 Session 2  |  |
-| 27/01/2021 | Judith & Francesca | NeurIPS20 Session 3 |  |
-| 02/02/2021 | Cian | TBA  |  |
+| 27/01/2021 | Judith | Synthetic Data Generators - Sequential and Private |  https://proceedings.neurips.cc/paper/2020/file/4eff0720836a198b6174eecf02cbfdbf-Paper.pdf |
+| 02/02/2021 | Francesca & Cian | TBA  |  |
 | 09/02/2021 | Jun | TBA |  |
 | 16/02/2021 | Deborah |  |  |
 | 23/02/2021 | TBA |  |  |
