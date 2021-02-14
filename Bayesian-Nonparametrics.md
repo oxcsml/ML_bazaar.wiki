@@ -13,10 +13,10 @@ Organizer: Caroline Lawless and Deborah Sulem
 | 12/01/2021 | Dan, Badr, Cian  |  NeurIPS20 Session 1  | https://arxiv.org/pdf/2005.12601.pdf, https://arxiv.org/pdf/1912.08335.pdf, https://papers.nips.cc/paper/2020/hash/db957c626a8cd7a27231adfbf51e20eb-Abstract.html|
 | 19/01/2021 | Caroline, Pierre, Deborah | NeurIPS20 Session 2  | https://arxiv.org/abs/2010.11665, https://proceedings.neurips.cc/paper/2020/file/32fcc8cfe1fa4c77b5c58dafd36d1a98-Paper.pdf, https://proceedings.neurips.cc/paper/2020/file/1fd09c5f59a8ff35d499c0ee25a1d47e-Paper.pdf |
 | 27/01/2021 | Judith | Synthetic Data Generators - Sequential and Private |  https://proceedings.neurips.cc/paper/2020/file/4eff0720836a198b6174eecf02cbfdbf-Paper.pdf |
-| 02/02/2021 | Francesca & Cian | Understanding Double Descent & Prediction of Information Cascades | https://arxiv.org/abs/2011.03321, https://arxiv.org/abs/2009.02092 |
-| 09/02/2021 | Jun | TBA |  |
-| 16/02/2021 | Deborah |  |  |
-| 23/02/2021 | TBA |  |  |
+| 02/02/2021 | Francesca | Understanding Double Descent | https://arxiv.org/abs/2011.03321,  |
+| 09/02/2021 | Jun | Convergence complexity of MCMC in high-dimensional settings |  |
+| 16/02/2021 | Cian | Prediction of Information Cascades  | https://arxiv.org/abs/2009.02092 |
+| 23/02/2021 | Deborah |  |  |
 | 02/03/2021 | TBA |  |  |
 | 09/03/2021 | TBA |  |  |
 | 16/03/2021 | TBA |  |  |
