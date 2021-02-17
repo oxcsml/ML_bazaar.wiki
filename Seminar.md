@@ -9,6 +9,13 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 * Calendar: [web](https://calendar.google.com/calendar/embed?src=jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com&ctz=Europe/London) || [iCal](https://calendar.google.com/calendar/ical/jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com/public/basic.ics)
 
 
+
+# Talks for Trinity Term 2021
+
+Date | Time |           Location   | Speaker |  Topic                  |
+|----------------|----------------|-------------|------------------------|-----------|
+| 18 June 2021 | 3:30 pm | Zoom | Qiang Liu | TBA |
+
 # Talks for Hilary Term 2021
 
 Date | Time |           Location   | Speaker |  Topic                  |
