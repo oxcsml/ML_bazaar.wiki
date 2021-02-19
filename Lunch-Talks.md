@@ -49,7 +49,6 @@ Tsars: Yee Whye, Anthony
 * Yuyang Shi
 * Ning Miao
 * Jannik Kossen
-* Jun Yang
 * Andrew Campbell
 
 ## Past presentations:
