@@ -14,8 +14,8 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
+| 23 April 2021 | 3:30 pm | Zoom | Roger Grosse | TBA |
 | 18 June 2021 | 3:30 pm | Zoom | Qiang Liu | TBA |
-
 # Talks for Hilary Term 2021
 
 Date | Time |           Location   | Speaker |  Topic                  |
