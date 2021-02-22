@@ -26,7 +26,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 5 February 2021 | 3:30 pm | Zoom | Sinnead Williamsom | Bayesian nonparametric models for interaction networks |
 | 12 February 2021 | 3:30 pm | Zoom | Veronika Rockova | METROPOLIS-HASTINGS VIA CLASSIFICATION |
 | 19 February 2021 | 3:30 pm | Zoom | François-Xavier Briol | Kernel-based robust inference for intractable likelihood models |
-| 26 February 2021 | 3:30 pm | Zoom | Karolina Dziugaite | TBA |
+| 26 February 2021 | 3:30 pm | Zoom | Karolina Dziugaite | Distribution-dependent generalization bounds for noisy, iterative learning algorithms |
 | 5 March 2021 | 3:30 pm | TBA | Linda Siew Li Tan | Use of model reparametrization to improve variational Bayes |
 | 12 March 2021 | 3:30 pm | TBA | Murat A. Erdogdu | TBA |
 | 19 March 2021 | 3:30 pm | TBA | Maire Florian | TBA |
