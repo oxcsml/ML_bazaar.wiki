@@ -16,7 +16,7 @@ Organizer: Caroline Lawless and Deborah Sulem
 | 02/02/2021 | Francesca | Understanding Double Descent | https://arxiv.org/abs/2011.03321,  |
 | 09/02/2021 | Jun | Convergence complexity of MCMC in high-dimensional settings |  |
 | 16/02/2021 | Cian | Prediction of Information Cascades  | https://arxiv.org/abs/2009.02092 |
-| 23/02/2021 | Deborah |  |  |
+| 23/02/2021 | Deborah | Berstein von Mises Theorems for functionals of covariance matrices | https://projecteuclid.org/euclid.ejs/1468849963 |
 | 02/03/2021 | TBA |  |  |
 | 09/03/2021 | TBA |  |  |
 | 16/03/2021 | TBA |  |  |
