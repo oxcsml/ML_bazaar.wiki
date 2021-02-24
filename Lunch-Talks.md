@@ -25,10 +25,10 @@ Tsars: Yee Whye, Anthony
 || **Hilary** || |
 13/01/2021 | Rob Zinkov | Hitchhiking |
 10/02/2021 | Robert Hu | Intro: Among Us |
+17/02/2021 | Emilien Dupont | Ice |
+24/02/2021 | Michael Hutchinson | GameStonks |
 
 ### Next up:
-* Emilien Dupont
-* Michael Hutchinson
 * Adam Golinski
 * Jin Xu
 * Sheheryar Zaidi
