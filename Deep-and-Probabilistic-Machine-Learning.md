@@ -5,6 +5,8 @@ Organisers: Yee Whye Teh
 ## 2021
 | Date| Presentation | Admin | 
 |---|---|---|
+|17/3/2021 | RL Theme: TBD |  |
+|17/3/2021 | RL Theme: viewing party | [Simons Institute Control Fundamentals](https://www.youtube.com/watch?v=mQckc9kM8N0&list=PLgKuh-lKre11De4uxkLE8a88n0InyJxa-&index=15) |
 |10/3/2021 | RL Theme: viewing party | [Simons Institute Planning & MDPs 2](https://www.youtube.com/watch?v=mQckc9kM8N0&list=PLgKuh-lKre11De4uxkLE8a88n0InyJxa-&index=1) |
 |3/3/2021 | RL Theme: viewing party | [Simons Institute Planning & MDPs 1](https://www.youtube.com/watch?v=XkfV0wv8GUQ&list=PLgKuh-lKre11De4uxkLE8a88n0InyJxa-&index=24) |
 |24/2/2021| Presentations of recent submissions | Bryn, Tim, Joost, Michael |
