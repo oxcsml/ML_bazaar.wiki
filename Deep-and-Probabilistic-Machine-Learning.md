@@ -3,7 +3,7 @@ This research meeting covers areas at the interface between deep learning and pr
 Organisers: Yee Whye Teh
 
 ## 2021
-| Date| Presentation | Admin | 
+| Date| Presentation | Speakers/notes | 
 |---|---|---|
 |17/3/2021 | RL Theme: TBD |  |
 |17/3/2021 | RL Theme: viewing party | [Simons Institute Control Fundamentals](https://www.youtube.com/watch?v=mQckc9kM8N0&list=PLgKuh-lKre11De4uxkLE8a88n0InyJxa-&index=15) |
@@ -16,7 +16,7 @@ Organisers: Yee Whye Teh
 #### 11/11 - 2/12: Theme: neural tangents and friends (Organisers: Bobby He, Yee Whye Teh)
 Except for the introductory talk, remember to read the papers beforehand in order that we can discuss it in depth during the meeting.
 
-| Date| Presentation | Admin | 
+| Date| Presentation | Speakers/notes | 
 |---|---|---|
 |2/12/2020| [Edge of chaos in deep NNs](https://arxiv.org/abs/1611.01232) (30min), [Stable ResNets](https://arxiv.org/abs/2010.12859) (30min)| Soufiane |
 |25/11/2020| [Deep learning vs kernel learning](https://arxiv.org/abs/2010.15110) | Stanislav Fort |
