@@ -28,7 +28,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 19 February 2021 | 3:30 pm | Zoom | François-Xavier Briol | Kernel-based robust inference for intractable likelihood models |
 | 26 February 2021 | 3:30 pm | Zoom | Karolina Dziugaite | Distribution-dependent generalization bounds for noisy, iterative learning algorithms |
 | 5 March 2021 | 3:30 pm | TBA | Linda Siew Li Tan | Use of model reparametrization to improve variational Bayes |
-| 12 March 2021 | 3:30 pm | TBA | Murat A. Erdogdu | TBA |
+| 12 March 2021 | 3:30 pm | TBA | Murat A. Erdogdu | Convergence of Online SGD under Infinite Noise |
 | 19 March 2021 | 3:30 pm | TBA | Maire Florian | TBA |
 | 26 March 2021 | 3:30 pm | TBA | Benjamin Guedj | TBA |
 
