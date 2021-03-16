@@ -17,8 +17,8 @@ Organizer: Caroline Lawless and Deborah Sulem
 | 09/02/2021 | Jun | Convergence complexity of MCMC in high-dimensional settings |  |
 | 16/02/2021 | Cian | Prediction of Information Cascades  | https://arxiv.org/abs/2009.02092 |
 | 23/02/2021 | Deborah | Berstein von Mises Theorems for functionals of covariance matrices | https://projecteuclid.org/euclid.ejs/1468849963 |
-| 02/03/2021 | TBA |  |  |
-| 09/03/2021 | TBA |  |  |
+| 02/03/2021 | Caroline | Hierarchical Dirichlet Processes | https://www.tandfonline.com/doi/pdf/10.1198/016214506000000302?casa_token=UNYsCGrnNaMAAAAA:dews-aD4HOwqGcJuJn_wi0Mi4-81Nr_9xIbiEIY73E2GXBZMSZaEJGEChJfAeOMfTuCWBZTzUEYIgw |
+| 09/03/2021 | Daniel | Density estimation on an unknown submanifold | https://arxiv.org/abs/1910.08477 |
 | 16/03/2021 | TBA |  |  |
 
 ## Schedule MT 2020
