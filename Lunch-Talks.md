@@ -27,11 +27,12 @@ Tsars: Yee Whye, Anthony
 10/02/2021 | Robert Hu | Intro: Among Us |
 17/02/2021 | Emilien Dupont | Ice |
 24/02/2021 | Michael Hutchinson | GameStonks |
+03/03/2021 | Jin Xu | Linguistic Relativity |
+10/03/2021 | Adam Golinski | Church in Poland |
+17/03/2021 | Sheheryar Zaidi | Incarceration in the Nordics |
+
 
 ### Next up:
-* Adam Golinski
-* Jin Xu
-* Sheheryar Zaidi
 * Emile Mathieu
 * Adam Foster
 * Bobby He
