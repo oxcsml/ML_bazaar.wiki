@@ -64,7 +64,7 @@ Tsars: Yee Whye, Anthony
 27/11/2019 | Bobby He | Suboptimal Transport |
 04/12/2019 | Robert Hu | Steak: A prime(r) cut , part 1 |
 15/01/2020 | Jin Xu | Wei-Jin Demeanor |
-22/01/2020 | Emile Mathieu | [The Myth of Green Growth](https://docs.google.com/presentation/d/1V0AD4AZjTPYeiUH9e9OOMNXQh4tc6E0DdIAuBkhll5I/edit?usp=sharing) |
+22/01/2020 | Emile Mathieu | The Myth of Green Growth | [Slides](https://docs.google.com/presentation/d/1V0AD4AZjTPYeiUH9e9OOMNXQh4tc6E0DdIAuBkhll5I/edit?usp=sharing)
 29/01/2020 | Sheheryar Zaidi  | Mass Extinctions | 
 05/02/2020 | No Speaker | ICML Deadline |
 12/02/2020 | Bryn Elesedy | Coffee |
@@ -83,7 +83,7 @@ Tsars: Yee Whye, Anthony
 Rest of May | No talks | NeurIPS hiatus |
 18/06/2020 | Jean-Francois Ton | Rubik's Cubes | 
 || **2018-2019** || |
-26/10/2018 | Emile Mathieu | Paris Commune 1871 | |
+26/10/2018 | Emile Mathieu | Paris Commune 1871 | [Slides](https://drive.google.com/file/d/1hjQiM8es7yaBKnD3j1WQ4-2W0Tu46jZW/view?usp=sharing) |
 2/11/2018 | Chris Maddison | Octopus Intelligence | |
 9/11/2018 | Tom Rainforth | NIPS Reviewing Experiment | |
 16/11/2018 | Ben Bloem-Reddy | Culture and Objectives in Stats and ML | [Slides](http://www.stats.ox.ac.uk/~bloemred/assets/slides/stats-ml-lunch-talk.pdf) |
@@ -125,7 +125,7 @@ Rest of May | No talks | NeurIPS hiatus |
 | 2/2/2018 | Maxime Rischard (invited) | | |
 | 16/2/2018 | Chris | | |
 | 2/3/2018 | Fadhel | | |
-| 9/3/2018 | Emile | Paris Commune 1871: [Keynote](https://drive.google.com/open?id=18yuuiG2SdnfrAcoAqvVLdAfxfzL2PO8r) & [PPT](https://drive.google.com/open?id=1F-XUn9q2gFS22qlVxomBZhcdM-FsW1ue) | |
+| 9/3/2018 | Emile | Paris Commune 1871 | [Slides](https://drive.google.com/file/d/1hjQiM8es7yaBKnD3j1WQ4-2W0Tu46jZW/view?usp=sharing) |
 | 16/3/2018 | AdamK | | |
 | 23/3/2018 | Dominic | Cambridge Analytica | |
 | 11/5/2018 | Xenia | | |
