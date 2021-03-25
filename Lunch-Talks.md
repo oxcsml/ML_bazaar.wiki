@@ -30,10 +30,11 @@ Tsars: Yee Whye, Anthony
 03/03/2021 | Jin Xu | Linguistic Relativity |
 10/03/2021 | Adam Golinski | Church in Poland |
 17/03/2021 | Sheheryar Zaidi | Incarceration in the Nordics |
+24/03/2021 | Emile Mathieu | [Rebound effect](https://docs.google.com/presentation/d/1tdkh8Z6m9zcV1Idwb2Yo19n8gyklMnRJeIwXBH1xiO0/edit?usp=sharing) |
+
 
 
 ### Next up:
-* Emile Mathieu
 * Adam Foster
 * Bobby He
 * Yuan Zhou
