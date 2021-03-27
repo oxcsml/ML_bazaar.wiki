@@ -16,6 +16,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 23 April 2021 | 3:30 pm | Zoom | Roger Grosse | TBA |
 | 7 May 2021 | 3:30 pm | Zoom | Aki Vehtari | TBA |
+| 14 May 2021 | 3:30 pm | Zoom | Cynthia Rudin | TBA |
 | 18 June 2021 | 3:30 pm | Zoom | Qiang Liu | TBA |
 # Talks for Hilary Term 2021
 
