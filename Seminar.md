@@ -19,8 +19,9 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 7 May 2021 | 3:30 pm | Zoom | Aki Vehtari | TBA |
 | 14 May 2021 | 3:30 pm | Zoom | Cynthia Rudin | TBA |
 | 28 May 2021 | 3:30 pm | Zoom | Alexandra Carpentier | TBA |
+| 4 June 2021 | 3:30 pm | Zoom | Qiang Liu | TBA |
 | 11 June 2021 | 3:30 pm | Zoom | Caroline Uhler | Causality and Autoencoders in the Light of Drug Repurposing for COVID-19 |
-| 18 June 2021 | 3:30 pm | Zoom | Qiang Liu | TBA |
+| 18 June 2021 | 3:30 pm | Zoom | Susan Murphy (Distinguished speaker series) | TBA |
 | 25 June 2021 | 3:30 pm | Zoom | Quan Zhou | TBA |
 # Talks for Hilary Term 2021
 
