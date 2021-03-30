@@ -18,6 +18,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 30 April 2021 | 3:30 pm | Zoom | Julyan Arbel | TBA |
 | 7 May 2021 | 3:30 pm | Zoom | Aki Vehtari | TBA |
 | 14 May 2021 | 3:30 pm | Zoom | Cynthia Rudin | TBA |
+| 21 May 2021 | 3:30 pm | Zoom | James Johndrow | TBA |
 | 28 May 2021 | 3:30 pm | Zoom | Alexandra Carpentier | TBA |
 | 4 June 2021 | 3:30 pm | Zoom | Qiang Liu | TBA |
 | 11 June 2021 | 3:30 pm | Zoom | Caroline Uhler | Causality and Autoencoders in the Light of Drug Repurposing for COVID-19 |
