@@ -17,10 +17,11 @@ Organizer: Caroline Lawless and Deborah Sulem
 | 09/02/2021 | Jun | Convergence complexity of MCMC in high-dimensional settings |  |
 | 16/02/2021 | Cian | Prediction of Information Cascades  | https://arxiv.org/abs/2009.02092 |
 | 23/02/2021 | Deborah | Berstein von Mises Theorems for functionals of covariance matrices | https://projecteuclid.org/euclid.ejs/1468849963 |
-| 02/03/2021 | Judith |  |  |
+| 02/03/2021 | Judith | High dimensional Bayesian clustering | https://arxiv.org/pdf/2006.02700.pdf |
 | 09/03/2021 | Caroline | Hierarchical Dirichlet Processes | https://www.tandfonline.com/doi/pdf/10.1198/016214506000000302?casa_token=UNYsCGrnNaMAAAAA:dews-aD4HOwqGcJuJn_wi0Mi4-81Nr_9xIbiEIY73E2GXBZMSZaEJGEChJfAeOMfTuCWBZTzUEYIgw |
 | 16/03/2021 | Daniel | Density estimation on an unknown submanifold | https://arxiv.org/abs/1910.08477 |
-| 23/03/2021 | TBA |  |  |
+| 23/03/2021 | Pierre | Stochastic Gradient Descent as Approximate Bayesian Inference | https://www.jmlr.org/papers/volume18/17-214/17-214.pdf |
+| 23/03/2021 | Badr |  Stochastic Gradient Descent algorithms for Variational Inference |https://arxiv.org/abs/1401.0118, https://arxiv.org/pdf/1806.04854.pdf |
 
 ## Schedule MT 2020
 Organizer: Alisa Kirichenko
