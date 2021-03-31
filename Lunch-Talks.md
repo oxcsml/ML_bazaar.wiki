@@ -36,7 +36,6 @@ Tsars: Yee Whye, Anthony
 
 ### Next up:
 * Bobby He
-* Yuan Zhou
 * Bryn Elesedy
 * Jean-Francois Ton
 * Anthony Caterini
@@ -51,6 +50,7 @@ Tsars: Yee Whye, Anthony
 * Ning Miao
 * Jannik Kossen
 * Andrew Campbell
+* Yuan Zhou
 
 ## Past presentations:
 | Date           | Presenter   | Topic                  | Materials |
