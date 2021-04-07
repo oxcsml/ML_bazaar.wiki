@@ -2,7 +2,7 @@ This research meeting covers areas at the interface between deep learning and pr
 
 Organisers: Yee Whye Teh
 
-Starting after Easter, we will have a rota, with students picking papers from a [[curated list]].
+Starting after Easter, we will have a rota, with students picking papers from a [[deep/prob curated list]].
 
 ## 2021
 | Date| Presentation | Speakers/notes | 
