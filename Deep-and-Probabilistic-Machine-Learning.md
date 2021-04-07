@@ -2,10 +2,15 @@ This research meeting covers areas at the interface between deep learning and pr
 
 Organisers: Yee Whye Teh
 
+Starting after Easter, we will have a rota, with students picking papers from a curated list
 ## 2021
 | Date| Presentation | Speakers/notes | 
 |---|---|---|
-|17/3/2021 | RL Theme: deep RL overview | [DQN](https://www.cs.toronto.edu/~vmnih/docs/dqn.pdf) [SAC](https://arxiv.org/abs/1812.05905) |
+|28/4/2021| Self-select| |
+|21/4/2021 | Intro to NERF and PointConv | Emilien |
+|7/4/2021, 14/4/2021 | Easter break ||
+|31/3/20201 | RL Theme: [SAC](https://arxiv.org/abs/1812.05905) and [TRPO](https://arxiv.org/abs/1502.05477) | Cong and Andrew|
+|24/3/2021 | RL Theme: [DQN](https://www.cs.toronto.edu/~vmnih/docs/dqn.pdf) | Desi|
 |17/3/2021 | RL Theme: [viewing party](https://w2g.tv/ggjs8qatn9lpvx9vqa) | [Simons Institute Control Fundamentals](https://www.youtube.com/watch?v=mQckc9kM8N0&list=PLgKuh-lKre11De4uxkLE8a88n0InyJxa-&index=15) |
 |10/3/2021 | RL Theme: [viewing party](https://w2g.tv/ggjs8qatn9lpvx9vqa) | [Simons Institute Planning & MDPs 2](https://www.youtube.com/watch?v=mQckc9kM8N0&list=PLgKuh-lKre11De4uxkLE8a88n0InyJxa-&index=1) |
 |3/3/2021 | RL Theme: [viewing party](https://w2g.tv/ggjs8qatn9lpvx9vqa) | [Simons Institute Planning & MDPs 1](https://www.youtube.com/watch?v=XkfV0wv8GUQ&list=PLgKuh-lKre11De4uxkLE8a88n0InyJxa-&index=24) |
