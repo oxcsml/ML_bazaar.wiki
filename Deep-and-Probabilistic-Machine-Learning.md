@@ -2,12 +2,9 @@ This research meeting covers areas at the interface between deep learning and pr
 
 Organisers: Yee Whye Teh
 
-Starting after Easter, we will have a rota, with students picking papers from a [[deep/prob curated list]].
-
 ## 2021
 | Date| Presentation | Speakers/notes | 
 |---|---|---|
-|28/4/2021| Self-select from list| |
 |21/4/2021 | Intro to NERF and PointConv | Emilien |
 |7/4/2021, 14/4/2021 | Easter break ||
 |31/3/20201 | RL Theme: [SAC](https://arxiv.org/abs/1812.05905) and [TRPO](https://arxiv.org/abs/1502.05477) | Cong and Andrew|
