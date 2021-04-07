@@ -32,10 +32,10 @@ Tsars: Yee Whye, Anthony
 17/03/2021 | Sheheryar Zaidi | Incarceration in the Nordics |
 24/03/2021 | Emile Mathieu | [Rebound effect](https://docs.google.com/presentation/d/1tdkh8Z6m9zcV1Idwb2Yo19n8gyklMnRJeIwXBH1xiO0/edit?usp=sharing) |
 31/03/2021 | Adam Foster | Plato vs. Piers Morgan |
+07/04/2021 | Bobby He | Sun, Sky & Suspicious Practice: the Murdoch Empire |
 
 
 ### Next up:
-* Bobby He
 * Bryn Elesedy
 * Jean-Francois Ton
 * Anthony Caterini
