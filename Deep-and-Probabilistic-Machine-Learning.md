@@ -5,7 +5,7 @@ Organisers: Yee Whye Teh
 ## 2021
 | Date| Presentation | Speakers/notes | 
 |---|---|---|
-|21/4/2021 | Intro to NERF and PointConv | Emilien |
+|21/4/2021 | Intro to implicit function representations and point clouds & sets | Emilien |
 |7/4/2021, 14/4/2021 | Easter break ||
 |31/3/20201 | RL Theme: [SAC](https://arxiv.org/abs/1812.05905) and [TRPO](https://arxiv.org/abs/1502.05477) | Cong and Andrew|
 |24/3/2021 | RL Theme: [DQN](https://www.cs.toronto.edu/~vmnih/docs/dqn.pdf) | Desi|
