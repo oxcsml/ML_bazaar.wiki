@@ -15,7 +15,7 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 23 April 2021 | 3:30 pm | Zoom | Roger Grosse | Self-tuning networks: Amortizing the hypergradient computation for hyperparameter optimization |
-| 30 April 2021 | 3:30 pm | Zoom | Julyan Arbel | TBA |
+| 30 April 2021 | 3:30 pm | Zoom | Julyan Arbel | Approximate Bayesian computation with surrogate posteriors |
 | 7 May 2021 | 3:30 pm | Zoom | Aki Vehtari | TBA |
 | 14 May 2021 | 3:30 pm | Zoom | Cynthia Rudin | TBA |
 | 21 May 2021 | 3:30 pm | Zoom | James Johndrow | TBA |
