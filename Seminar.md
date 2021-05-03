@@ -16,7 +16,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 23 April 2021 | 3:30 pm | Zoom | Roger Grosse | Self-tuning networks: Amortizing the hypergradient computation for hyperparameter optimization |
 | 30 April 2021 | 3:30 pm | Zoom | Julyan Arbel | Approximate Bayesian computation with surrogate posteriors |
-| 7 May 2021 | 3:30 pm | Zoom | Aki Vehtari | TBA |
+| 7 May 2021 | 3:30 pm | Zoom | Aki Vehtari | Practical pre-asymptotic diagnostic of Monte Carlo estimates in Bayesian inference and machine learning |
 | 14 May 2021 | 3:30 pm | Zoom | Cynthia Rudin | TBA |
 | 21 May 2021 | 3:30 pm | Zoom | James Johndrow | TBA |
 | 28 May 2021 | 3:30 pm | Zoom | Alexandra Carpentier | TBA |
