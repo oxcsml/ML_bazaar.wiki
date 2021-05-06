@@ -34,11 +34,12 @@ Tsars: Yee Whye, Anthony
 31/03/2021 | Adam Foster | Plato vs. Piers Morgan |
 07/04/2021 | Bobby He | Sun, Sky & Suspicious Practice: the Murdoch Empire |
 14/04/2021 | Jean-Francois Ton | Rubik's Cube |
+|| **Trinity** || |
+21/04/2021 | Bryn Elesedy | Philosophical Paradoxes |
+28/04/2021 | Anthony Caterini | Predicting win probabilities in baseball |
+05/05/2021 | Tim Reichelt | London House Prices |
 
 ### Next up:
-* Bryn Elesedy
-* Anthony Caterini
-* Tim Reichelt
 * Muhammad Faaiz Taufiq
 * Arni Gunnarsson
 * Desi Ivanova
