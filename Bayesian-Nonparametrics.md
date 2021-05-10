@@ -5,6 +5,16 @@ In the BNP reading group we discuss Statistics and Machine learning papers relat
 * **When?** Every Tuesday **15:00pm-16:00pm** 
 * **Where?** Microsoft Teams, link available upon request
 
+## Schedule TT 2021
+Organizer: Caroline Lawless and Deborah Sulem
+
+| Date           | Presenter   | Title                  | Link |
+|----------------|-------------|------------------------|-----------|
+| 20/04/2021 | Bo Ning |  Topological Data Analysis | |
+| 27/04/2021 | Deborah |  Bayesian Manifold Regression | https://arxiv.org/pdf/1305.0617.pdf |
+| 04/05/2021 | No meeting (MFO workshop) | | |
+| 11/05/2021 | Francesca |  How good is the Bayes posterior in DNN ? | https://arxiv.org/abs/2002.02405 |
+
 ## Schedule HT 2021
 Organizer: Caroline Lawless and Deborah Sulem
 
@@ -22,8 +32,6 @@ Organizer: Caroline Lawless and Deborah Sulem
 | 16/03/2021 | Daniel | Density estimation on an unknown submanifold | https://arxiv.org/abs/1910.08477 |
 | 23/03/2021 | Pierre | Stochastic Gradient Descent as Approximate Bayesian Inference | https://www.jmlr.org/papers/volume18/17-214/17-214.pdf |
 | 30/03/2021 | Badr |  Stochastic Gradient Descent algorithms for Variational Inference |https://arxiv.org/abs/1401.0118, https://arxiv.org/pdf/1806.04854.pdf |
-| 20/04/2021 | Bo Ning |  Topological Data Analysis | |
-
 
 ## Schedule MT 2020
 Organizer: Alisa Kirichenko
