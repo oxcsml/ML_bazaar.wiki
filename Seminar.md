@@ -18,7 +18,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 30 April 2021 | 3:30 pm | Zoom | Julyan Arbel | Approximate Bayesian computation with surrogate posteriors |
 | 7 May 2021 | 3:30 pm | Zoom | Aki Vehtari | Practical pre-asymptotic diagnostic of Monte Carlo estimates in Bayesian inference and machine learning |
 | 14 May 2021 | 3:30 pm | Zoom | Cynthia Rudin | Do simpler models exists and how can we find them? |
-| 21 May 2021 | 3:30 pm | Zoom | James Johndrow | TBA |
+| 21 May 2021 | 3:30 pm | Zoom | James Johndrow | Spectral gaps and error estimates for infinite-dimensional Metropolis-Hastings with non-Gaussian priors |
 | 28 May 2021 | 3:30 pm | Zoom | Alexandra Carpentier | TBA |
 | 4 June 2021 | 3:30 pm | Zoom | Qiang Liu | TBA |
 | 11 June 2021 | 3:30 pm | Zoom | Caroline Uhler | Causality and Autoencoders in the Light of Drug Repurposing for COVID-19 |
