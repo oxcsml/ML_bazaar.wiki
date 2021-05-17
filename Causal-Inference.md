@@ -14,4 +14,4 @@ Organizer: Robin Evans
 | 06/05/2021 | Robin Evans | Semiparametric Theory and Missing Data (chapter 3)| |
 
 ##  Some papers/topics/books
-* Semiparametric Theory and Missing Data by Anastasios A. Tsiatis
+* [_Semiparametric Theory and Missing Data_](https://www.google.co.uk/books/edition/Semiparametric_Theory_and_Missing_Data/xqZFi2EMB40C?hl=en&gbpv=1&dq=semiparametric+theory+and+missing+data&printsec=frontcover) by Anastasios A. Tsiatis, 2006.
