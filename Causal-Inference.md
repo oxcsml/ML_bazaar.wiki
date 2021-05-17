@@ -3,7 +3,7 @@ In the causal inference reading group, we discuss papers/books related to causal
 Organizer: Robin Evans
 
 * **Time** Every Thursday **14:30pm-15:30pm BST** 
-* **Location** Zoom. Contact Zhongyi Hu for the zoom link.
+* **Location** Zoom. Contact Zhongyi Hu or Bohao Yao for the zoom link.
 
 ## Schedule TT 2021
 | Date           | Presenter   | Title                  | Link |
