@@ -1,9 +1,9 @@
-In the causal inference reading group, we discuss papers/books related to causal inference and graphical models.
+In the causal inference reading group, we discuss papers and books related to causal inference and graphical models.
 
 Organizer: Robin Evans
 
-* **Time** Every Thursday **14:30-15:30 BST** 
-* **Location** Zoom. Contact Zhongyi Hu or Bohao Yao for the zoom link.
+* **Time**: every Thursday **14:30-15:30 BST** 
+* **Location**: Zoom. Contact Zhongyi Hu or Bohao Yao for the link.
 
 ## Schedule TT 2021
 | Date           | Presenter   | Title                  | Link |
