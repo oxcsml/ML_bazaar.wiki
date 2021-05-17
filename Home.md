@@ -12,6 +12,7 @@ Weekday | Time | Meeting|
 |Tuesdays| 1530-1700| [Reading group on Learning Theory and Statistical Optimization](https://github.com/TomasVaskevicius/learning-and-statistical-optimization) |
 |Wednesdays |1200-1300| [[Lunch talks]]| |
 |Wednesdays |1300-1400| [[Deep and Probabilistic Machine Learning]]  |
+|Thursdays |1430-1530| [[Causal Inference]]  | 
 |Thursdays |1600-1700| [Symmetry and Invariance in ML](https://oxcsml.slack.com/archives/CTYEZ90PJ)  | 
 |Fridays |1400-1500| [Probability in High Dimension (Suprema)](https://tylerkf.github.io/suprema/) |
 |Fridays |1530-1630| [[Seminar]] |
