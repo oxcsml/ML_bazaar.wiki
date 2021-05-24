@@ -8,7 +8,8 @@ Organizer: Robin Evans
 ## Schedule TT 2021
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
-| 27/05/2021 | Bohao Yao  | Semiparametric Theory and Missing Data (chapter 6) | |
+| 03/06/2021 | Bohao Yao  | Semiparametric Theory and Missing Data (chapter 7) | |
+| 27/05/2021 | Bruce Liu  | Semiparametric Theory and Missing Data (chapter 6) | |
 | 20/05/2021 | Oscar Clivio  | Semiparametric Theory and Missing Data (chapter 5) | |
 | 13/05/2021 | Jake Fawkes |  Semiparametric Theory and Missing Data (chapter 4)|  |
 | 06/05/2021 | Robin Evans | Semiparametric Theory and Missing Data (chapter 3)| |
