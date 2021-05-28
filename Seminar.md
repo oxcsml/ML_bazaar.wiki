@@ -21,9 +21,10 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 21 May 2021 | 3:30 pm | Zoom | James Johndrow | Spectral gaps and error estimates for infinite-dimensional Metropolis-Hastings with non-Gaussian priors |
 | 28 May 2021 | 3:30 pm | Zoom | Alexandra Carpentier | TBA |
 | 4 June 2021 | 3:30 pm | Zoom | Qiang Liu | TBA |
-| 11 June 2021 | 3:30 pm | Zoom | Caroline Uhler | Causality and Autoencoders in the Light of Drug Repurposing for COVID-19 |
+| 11 June 2021 | 3:30 pm | Zoom | (cancelled) |  |
 | 18 June 2021 | 3:30 pm | Zoom | Susan Murphy (Distinguished speaker series) | TBA |
 | 25 June 2021 | 3:30 pm | Zoom | Quan Zhou | TBA |
+| 2 July 2021 | 3:30 pm | Zoom | Caroline Uhler | Causality and Autoencoders in the Light of Drug Repurposing for COVID-19 |
 # Talks for Hilary Term 2021
 
 Date | Time |           Location   | Speaker |  Topic                  |
