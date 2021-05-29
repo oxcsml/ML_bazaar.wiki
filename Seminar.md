@@ -19,7 +19,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 7 May 2021 | 3:30 pm | Zoom | Aki Vehtari | Practical pre-asymptotic diagnostic of Monte Carlo estimates in Bayesian inference and machine learning |
 | 14 May 2021 | 3:30 pm | Zoom | Cynthia Rudin | Do simpler models exists and how can we find them? |
 | 21 May 2021 | 3:30 pm | Zoom | James Johndrow | Spectral gaps and error estimates for infinite-dimensional Metropolis-Hastings with non-Gaussian priors |
-| 28 May 2021 | 3:30 pm | Zoom | Alexandra Carpentier | TBA |
+| 28 May 2021 | 3:30 pm | Zoom | Alexandra Carpentier | Several structured thresholding bandit problems |
 | 4 June 2021 | 3:30 pm | Zoom | Qiang Liu | TBA |
 | 11 June 2021 | 3:30 pm | Zoom | (cancelled) |  |
 | 18 June 2021 | 3:30 pm | Zoom | Susan Murphy (Distinguished speaker series) | TBA |
