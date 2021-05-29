@@ -20,7 +20,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 14 May 2021 | 3:30 pm | Zoom | Cynthia Rudin | Do simpler models exists and how can we find them? |
 | 21 May 2021 | 3:30 pm | Zoom | James Johndrow | Spectral gaps and error estimates for infinite-dimensional Metropolis-Hastings with non-Gaussian priors |
 | 28 May 2021 | 3:30 pm | Zoom | Alexandra Carpentier | Several structured thresholding bandit problems |
-| 4 June 2021 | 3:30 pm | Zoom | Qiang Liu | TBA |
+| 4 June 2021 | 3:30 pm | Zoom | Qiang Liu | Recent Applications of Stein's Method in Machine Learning |
 | 11 June 2021 | 3:30 pm | Zoom | (cancelled) |  |
 | 18 June 2021 | 3:30 pm | Zoom | Susan Murphy (Distinguished speaker series) | TBA |
 | 25 June 2021 | 3:30 pm | Zoom | Quan Zhou | TBA |
