@@ -38,9 +38,9 @@ Tsars: Yee Whye, Anthony
 21/04/2021 | Bryn Elesedy | Philosophical Paradoxes |
 28/04/2021 | Anthony Caterini | Predicting win probabilities in baseball |
 05/05/2021 | Tim Reichelt | London House Prices |
+02/06/2021 | Muhammad Faaiz Taufiq | Digitization in South Asian Economies |
 
 ### Next up:
-* Muhammad Faaiz Taufiq
 * Arni Gunnarsson
 * Desi Ivanova
 * Mrinank Sharma
