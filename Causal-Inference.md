@@ -19,3 +19,16 @@ Organizer: Robin Evans
 
 ##  Some papers/topics/books
 * [_Semiparametric Theory and Missing Data_](https://www.google.co.uk/books/edition/Semiparametric_Theory_and_Missing_Data/xqZFi2EMB40C?hl=en&gbpv=1&dq=semiparametric+theory+and+missing+data&printsec=frontcover) by Anastasios A. Tsiatis, 2006.
+
+* [Tutorial: Deriving The Efficient Influence Curve for Large Models](https://arxiv.org/abs/1903.01706) by Jonathan Levy, 2019.
+
+* [Semiparametric theory for causal mediation analysis: Efficiency bounds, multiple robustness and sensitivity analysis](https://arxiv.org/abs/1210.4654) by Eric Tchetgen Tchetgen and Ilya Shpitser, _Annals of Statistics_, 2012.
+
+* (https://economics.mit.edu/files/12538) by Chernozhukov et al., _Econometrics Journal_, 2018.
+
+* [Estimating Identifiable Causal Effects through Double Machine Learning](https://www.aaai.org/AAAI21Papers/AAAI-8987.JungY.pdf) by 
+Jung, Tian and Bareinboim, _AAAI_, 2021.
+
+* [A Semiparametric Approach to Interpretable Machine Learning](https://arxiv.org/abs/2006.04732) by Sani, Lee, Nabi and Shpitser, 2020.
+
+* [Semiparametric Inference For Causal Effects In Graphical Models With Hidden Variables](https://arxiv.org/abs/2003.12659) by Bhattacharya, Nabi and Shpitser, 2020.
