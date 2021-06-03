@@ -24,7 +24,7 @@ Organizer: Robin Evans
 
 * [Semiparametric theory for causal mediation analysis: Efficiency bounds, multiple robustness and sensitivity analysis](https://arxiv.org/abs/1210.4654) by Eric Tchetgen Tchetgen and Ilya Shpitser, _Annals of Statistics_, 2012.
 
-* (https://economics.mit.edu/files/12538) by Chernozhukov et al., _Econometrics Journal_, 2018.
+* [Double/debiased machine learning for treatment and structural parameters](https://economics.mit.edu/files/12538) by Chernozhukov et al., _Econometrics Journal_, 2018.
 
 * [Estimating Identifiable Causal Effects through Double Machine Learning](https://www.aaai.org/AAAI21Papers/AAAI-8987.JungY.pdf) by 
 Jung, Tian and Bareinboim, _AAAI_, 2021.
