@@ -39,10 +39,10 @@ Tsars: Yee Whye, Anthony
 28/04/2021 | Anthony Caterini | Predicting win probabilities in baseball |
 05/05/2021 | Tim Reichelt | London House Prices |
 02/06/2021 | Muhammad Faaiz Taufiq | Digitization in South Asian Economies |
+09/06/2021 | Arni Gunnarsson | Viking Insults |
+16/06/2021 | Desi Ivanova | Gymnastics |
 
 ### Next up:
-* Arni Gunnarsson
-* Desi Ivanova
 * Mrinank Sharma
 * Cong Lu
 * Gonzalo Mena
