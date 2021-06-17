@@ -22,7 +22,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 28 May 2021 | 3:30 pm | Zoom | Alexandra Carpentier | Several structured thresholding bandit problems |
 | 4 June 2021 | 3:30 pm | Zoom | Qiang Liu | Recent Applications of Stein's Method in Machine Learning |
 | 11 June 2021 | 3:30 pm | Zoom | (cancelled) |  |
-| 18 June 2021 | 3:30 pm | Zoom | Susan Murphy (Distinguished speaker series) |  |
+| 18 June 2021 | 3:30 pm | Zoom | Susan Murphy | (Distinguished speaker series)  |
 | 25 June 2021 | 3:30 pm | Zoom | Quan Zhou | Complexity of local MCMC methods for high-dimensional model selection |
 | 2 July 2021 | 3:30 pm | Zoom | Caroline Uhler | Causality and Autoencoders in the Light of Drug Repurposing for COVID-19 |
 # Talks for Hilary Term 2021
