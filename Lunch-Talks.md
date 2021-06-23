@@ -41,9 +41,9 @@ Tsars: Yee Whye, Anthony
 02/06/2021 | Muhammad Faaiz Taufiq | Digitization in South Asian Economies |
 09/06/2021 | Arni Gunnarsson | Viking Insults |
 16/06/2021 | Desi Ivanova | Gymnastics |
+23/06/2021 | Mrinank Sharma | What I learnt in the first year of my PhD |
 
 ### Next up:
-* Mrinank Sharma
 * Cong Lu
 * Gonzalo Mena
 * Yuyang Shi
