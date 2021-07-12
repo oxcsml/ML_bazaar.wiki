@@ -42,10 +42,10 @@ Tsars: Yee Whye, Anthony
 09/06/2021 | Arni Gunnarsson | Viking Insults |
 16/06/2021 | Desi Ivanova | Gymnastics |
 23/06/2021 | Mrinank Sharma | What I learnt in the first year of my PhD |
+30/06/2021 | Cong Lu | Things to do in Scotland |
+07/07/2021 | Gonzalo Mena | Do coincidences exist? |
 
 ### Next up:
-* Cong Lu
-* Gonzalo Mena
 * Yuyang Shi
 * Ning Miao
 * Jannik Kossen
