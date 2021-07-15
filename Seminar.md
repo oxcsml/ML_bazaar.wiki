@@ -7,7 +7,7 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 * Organisers: Brieuc Lehmann, Gonzalo Mena, Jun Yang.
 * Contact: oxcsml-public+owner@googlegroups.com
 * Calendar: [web](https://calendar.google.com/calendar/embed?src=jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com&ctz=Europe/London) || [iCal](https://calendar.google.com/calendar/ical/jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com/public/basic.ics)
-
+* Recorded talks: [Oxford Statistics Podcasts](https://podcasts.ox.ac.uk/series/department-statistics)
 
 
 # Talks for Trinity Term 2021
