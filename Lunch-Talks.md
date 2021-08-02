@@ -44,13 +44,19 @@ Tsars: Yee Whye, Anthony
 23/06/2021 | Mrinank Sharma | What I learnt in the first year of my PhD |
 30/06/2021 | Cong Lu | Things to do in Scotland |
 07/07/2021 | Gonzalo Mena | Do coincidences exist? |
+14/07/2021 | Yuyang Shi | MSG in egg fried rice? |
+21/07/2021 | Ning Miao | Pandas |
+28/07/2021 | Andrew Campbell | The Timing of Evolutionary Transitions Suggests Intelligent Life is Rare |
+04/08/2021 | *Break* |  |
 
 ### Next up:
-* Yuyang Shi
-* Ning Miao
-* Jannik Kossen
+* Tyler Farghly
+* Adam Foster
+* Michael Hutchinson
+* Marcel Rød
 * Andrew Campbell
-* Yuan Zhou
+* Tim Rudner
+* Faaiz Taufiq
 
 ## Past presentations:
 | Date           | Presenter   | Topic                  | Materials |
