@@ -8,7 +8,9 @@ Organizer: Robin Evans
 ## Schedule TT 2021
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
-| 29/07/2021 (11:30) | Oscar Clivio | TBC | |
+| 12/08/2021 | Robin Evans | Causal ID Algorithm | ([Jung, Tian and Bareinboim, 2021](https://www.aaai.org/AAAI21Papers/AAAI-8987.JungY.pdf)) |
+| 05/08/2021 | Jake Fawkes | Explainability via Influence Functions | ([Koh and Liang, 2017](http://proceedings.mlr.press/v70/koh17a/koh17a.pdf)) and ([Alaa and van der Schaar, 2019](http://proceedings.mlr.press/v97/alaa19a/alaa19a.pdf)) |
+| 29/07/2021 (11:30) | Oscar Clivio | Double/debiased machine learning for treatment and structural parameters | |
 | | | BREAK | |
 | 01/07/2021 | Jake Fawkes | Semiparametric theory for causal mediation analysis | [Tchetgen Tchetgen and Shpitser](https://arxiv.org/abs/1210.4654) |
 | 24/06/2021 | | BREAK | |
@@ -25,6 +27,8 @@ Organizer: Robin Evans
 
 * [Tutorial: Deriving The Efficient Influence Curve for Large Models](https://arxiv.org/abs/1903.01706) by Jonathan Levy, 2019.
 
+### Particular Influence Functions
+
 * [Semiparametric theory for causal mediation analysis: Efficiency bounds, multiple robustness and sensitivity analysis](https://arxiv.org/abs/1210.4654) by Eric Tchetgen Tchetgen and Ilya Shpitser, _Annals of Statistics_, 2012.
 
 * [Double/debiased machine learning for treatment and structural parameters](https://economics.mit.edu/files/12538) by Chernozhukov et al., _Econometrics Journal_, 2018.
@@ -35,3 +39,10 @@ Jung, Tian and Bareinboim, _AAAI_, 2021.
 * [A Semiparametric Approach to Interpretable Machine Learning](https://arxiv.org/abs/2006.04732) by Sani, Lee, Nabi and Shpitser, 2020.
 
 * [Semiparametric Inference For Causal Effects In Graphical Models With Hidden Variables](https://arxiv.org/abs/2003.12659) by Bhattacharya, Nabi and Shpitser, 2020.
+
+### Explainability
+
+[Understanding Black-box Predictions via Influence Functions](http://proceedings.mlr.press/v70/koh17a/koh17a.pdf) by Koh and Liang, 2017.
+
+[Validating Causal Inference Models via Influence Functions](http://proceedings.mlr.press/v97/alaa19a/alaa19a.pdf) by Alaa and van der Schaar, 2019.
+
