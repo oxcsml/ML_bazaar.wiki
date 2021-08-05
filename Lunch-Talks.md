@@ -51,9 +51,9 @@ Tsars: Yee Whye, Anthony
 
 ### Next up:
 * Tyler Farghly
-* Adam Foster
-* Michael Hutchinson
 * Marcel Rød
+* Michael Hutchinson
+* Adam Foster
 * Andrew Campbell
 * Tim Rudner
 * Faaiz Taufiq
