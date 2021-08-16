@@ -2,12 +2,13 @@ In the causal inference reading group, we discuss papers and books related to ca
 
 Organizer: Robin Evans
 
-* **Time**: every Thursday **14:30-15:30 BST** 
+* **Time**: every Thursday **14:30-15:30 BST** (unless specified)
 * **Location**: Zoom. Contact Zhongyi Hu or Bohao Yao for the link.
 
 ## Schedule TT 2021
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
+| 19/08/2021 **(14:00)** | Zhongyi Hu  | Semiparametric Inference For Causal Effects In Graphical Models With Hidden Variables | [Bhattacharya et al. (2020)](https://arxiv.org/abs/2003.12659) |
 | 12/08/2021 | Robin Evans | Causal ID Algorithm | ([Jung, Tian and Bareinboim, 2021](https://www.aaai.org/AAAI21Papers/AAAI-8987.JungY.pdf)) |
 | 05/08/2021 | Jake Fawkes | Explainability via Influence Functions | ([Koh and Liang, 2017](http://proceedings.mlr.press/v70/koh17a/koh17a.pdf)) and ([Alaa and van der Schaar, 2019](http://proceedings.mlr.press/v97/alaa19a/alaa19a.pdf)) |
 | 29/07/2021 (11:30) | Oscar Clivio | Double/debiased machine learning for treatment and structural parameters | |
