@@ -48,15 +48,19 @@ Tsars: Yee Whye, Anthony
 21/07/2021 | Ning Miao | Pandas |
 28/07/2021 | Andrew Campbell | The Timing of Evolutionary Transitions Suggests Intelligent Life is Rare |
 04/08/2021 | *Break* |  |
+11/08/2021 | *Skipped due to mixup* |  |
+14/08/2021 | Marcel Rød | Compilers: How current advances in hardware are useless without good software |
 
 ### Next up:
-* Tyler Farghly
-* Marcel Rød
 * Michael Hutchinson
 * Adam Foster
 * Andrew Campbell
 * Tim Rudner
 * Faaiz Taufiq
+
+### To be scheduled:
+* Tyler Farghly
+
 
 ## Past presentations:
 | Date           | Presenter   | Topic                  | Materials |
