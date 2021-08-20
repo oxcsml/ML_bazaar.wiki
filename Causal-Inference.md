@@ -8,6 +8,7 @@ Organizer: Robin Evans
 ## Schedule TT 2021
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
+| 26/08/2021 | Bohao Yao | Identification Conditions | [Tian and Pearl (2002)](https://www.aaai.org/Papers/AAAI/2002/AAAI02-085.pdf) |
 | 19/08/2021 **(14:00)** | Zhongyi Hu  | Semiparametric Inference For Causal Effects In Graphical Models With Hidden Variables | [Bhattacharya et al. (2020)](https://arxiv.org/abs/2003.12659) |
 | 12/08/2021 | Robin Evans | Causal ID Algorithm | ([Jung, Tian and Bareinboim, 2021](https://www.aaai.org/AAAI21Papers/AAAI-8987.JungY.pdf)) |
 | 05/08/2021 | Jake Fawkes | Explainability via Influence Functions | ([Koh and Liang, 2017](http://proceedings.mlr.press/v70/koh17a/koh17a.pdf)) and ([Alaa and van der Schaar, 2019](http://proceedings.mlr.press/v97/alaa19a/alaa19a.pdf)) |
@@ -24,6 +25,8 @@ Organizer: Robin Evans
 | 06/05/2021 | Robin Evans | Semiparametric Theory and Missing Data (chapter 3)| |
 
 ##  Some papers/topics/books
+* [A General Identification Condition for Causal Effects](https://www.aaai.org/Papers/AAAI/2002/AAAI02-085.pdf) by J. Tian and J. Pearl, 2002.
+
 * [_Semiparametric Theory and Missing Data_](https://www.google.co.uk/books/edition/Semiparametric_Theory_and_Missing_Data/xqZFi2EMB40C?hl=en&gbpv=1&dq=semiparametric+theory+and+missing+data&printsec=frontcover) by Anastasios A. Tsiatis, 2006.
 
 * [Tutorial: Deriving The Efficient Influence Curve for Large Models](https://arxiv.org/abs/1903.01706) by Jonathan Levy, 2019.
