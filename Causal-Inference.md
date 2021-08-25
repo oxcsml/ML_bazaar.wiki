@@ -8,7 +8,7 @@ Organizer: Robin Evans
 ## Schedule TT 2021
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
-| | | BREAK | |
+| 02/09/2021 | | BREAK | |
 | 26/08/2021 | Bohao Yao | Identification Conditions | [Tian and Pearl (2002)](https://www.aaai.org/Papers/AAAI/2002/AAAI02-085.pdf) |
 | 19/08/2021 **(14:00)** | Zhongyi Hu  | Semiparametric Inference For Causal Effects In Graphical Models With Hidden Variables | [Bhattacharya et al. (2020)](https://arxiv.org/abs/2003.12659) |
 | 12/08/2021 | Robin Evans | Causal ID Algorithm | ([Jung, Tian and Bareinboim, 2021](https://www.aaai.org/AAAI21Papers/AAAI-8987.JungY.pdf)) |
