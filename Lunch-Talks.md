@@ -50,6 +50,7 @@ Tsars: Yee Whye, Anthony
 04/08/2021 | *Break* |  |
 11/08/2021 | *Skipped due to mixup* |  |
 14/08/2021 | Marcel Rød | Compilers: How current advances in hardware are useless without good software |
+01/09/2021 | Emile Mathieu | [Bikepacking](https://docs.google.com/presentation/d/1L1PX5XcJ17a5hrH1IrSl3nooB1vPOiEqAl3Nx5MqrKs/edit?usp=sharing) |
 
 ### Next up:
 * Michael Hutchinson
