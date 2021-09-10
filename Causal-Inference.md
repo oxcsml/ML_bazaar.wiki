@@ -8,6 +8,9 @@ Organizer: Robin Evans
 ## Schedule TT 2021
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
+| 23/09/2021 | Ryan Carey  | po-Calculus and Path Specific Effects | [Malinsky et al. (2021)](http://proceedings.mlr.press/v89/malinsky19b.html) |
+| 16/09/2021 | Robin Evans | Identifiability with hidden variables and selection bias | [Evans and Didelez (2015)](http://www.stats.ox.ac.uk/~evans/recover2.pdf) |
+| 09/09/2021 | | BREAK | |
 | 02/09/2021 | | BREAK | |
 | 26/08/2021 | Bohao Yao | Identification Conditions | [Tian and Pearl (2002)](https://www.aaai.org/Papers/AAAI/2002/AAAI02-085.pdf) |
 | 19/08/2021 **(14:00)** | Zhongyi Hu  | Semiparametric Inference For Causal Effects In Graphical Models With Hidden Variables | [Bhattacharya et al. (2020)](https://arxiv.org/abs/2003.12659) |
