@@ -52,13 +52,13 @@ Tsars: Yee Whye, Anthony
 18/08/2021 | Marcel Rød | Compilers: How current advances in hardware are useless without good software |
 25/08/2021 | Tyler Farghly | Breakfast Cereal |
 01/09/2021 | Emile Mathieu | [Bikepacking](https://docs.google.com/presentation/d/1L1PX5XcJ17a5hrH1IrSl3nooB1vPOiEqAl3Nx5MqrKs/edit?usp=sharing) |
+08/09/2021 | Adam Foster | Byzantine History: Fantastical But True |
+15/09/2021 | Andrew Campbell | The History and Future of Fusion Power |
 
 ### Next up:
-* Michael Hutchinson
-* Adam Foster
-* Andrew Campbell
 * Tim Rudner
 * Faaiz Taufiq
+* Michael Hutchinson
 
 
 ## Past presentations:
