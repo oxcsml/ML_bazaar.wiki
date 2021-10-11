@@ -3,7 +3,7 @@
 Join our mailing list by sending a blank email to oxcsml-public+subscribe@googlegroups.com.
 
 * Time: Fridays at 4 p.m. UTC
-* Venue: Small Lecture Theatre (or Zoom ), 24 St Giles
+* Venue: Small Lecture Theatre (and/or Zoom), 24 St Giles
 * Current Organisers: Gonzalo Mena, Jun Yang.
 * Contact: oxcsml-public+owner@googlegroups.com
 * Calendar: [web](https://calendar.google.com/calendar/embed?src=jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com&ctz=Europe/London) || [iCal](https://calendar.google.com/calendar/ical/jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com/public/basic.ics)
@@ -14,6 +14,13 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 15 Oct 2021 | 4 pm | small lecture theatre (and Zoom) | Seth Flaxman | Statistical challenges from a pandemic |
+| 22 Oct 2021 |  |  | (OxWaSP annual workshop) |  |
+| 29 Oct 2021 |  |  |  |  |
+| 5 Nov 2021 |  |  |  |  |
+| 12 Nov 2021 |  |  |  |  |
+| 19 Nov 2021 |  |  |  |  |
+| 26 Nov 2021 |  |  |  |  |
+| 3 Dec 2021 |  |  | (Corcoran Memorial Prize Award and Lecture) |  |
 
 
 # Talks for Trinity Term 2021
