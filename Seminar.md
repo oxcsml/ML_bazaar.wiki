@@ -13,7 +13,7 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
-| 15 Oct 2021 | 4 pm | small lecture theatre (and Zoom) | Seth Flaxman | Statistical challenges from a pandemic |
+| 15 Oct 2021 | 4:00 pm | small lecture theatre and Zoom | Seth Flaxman | Statistical challenges from a pandemic |
 | 22 Oct 2021 |  |  | (OxWaSP annual workshop) |  |
 | 29 Oct 2021 |  |  |  |  |
 | 5 Nov 2021 |  |  |  |  |
