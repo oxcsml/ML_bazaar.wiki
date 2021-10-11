@@ -2,12 +2,18 @@
 
 Join our mailing list by sending a blank email to oxcsml-public+subscribe@googlegroups.com.
 
-* Time: Fridays at 3:30 p.m. UTC
-* Venue: Zoom until further notice. Otherwise, Small Lecture Theatre (unless stated otherwise), 24 St Giles
-* Organisers: Brieuc Lehmann, Gonzalo Mena, Jun Yang.
+* Time: Fridays at 4 p.m. UTC
+* Venue: Small Lecture Theatre (or Zoom ), 24 St Giles
+* Current Organisers: Gonzalo Mena, Jun Yang.
 * Contact: oxcsml-public+owner@googlegroups.com
 * Calendar: [web](https://calendar.google.com/calendar/embed?src=jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com&ctz=Europe/London) || [iCal](https://calendar.google.com/calendar/ical/jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com/public/basic.ics)
 * Recorded talks: [Oxford Statistics Podcasts](https://podcasts.ox.ac.uk/series/department-statistics)
+
+# Talks for Michaelmas Term 2021
+
+Date | Time |           Location   | Speaker |  Topic                  |
+|----------------|----------------|-------------|------------------------|-----------|
+| 15 Oct 2021 | 4 pm | small lecture theatre (and Zoom) | Seth Flaxman | Statistical challenges from a pandemic |
 
 
 # Talks for Trinity Term 2021
