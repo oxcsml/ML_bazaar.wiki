@@ -22,6 +22,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 26 Nov 2021 |  |  |  |  |
 | 3 Dec 2021 |  |  | (Corcoran Memorial Prize Award and Lecture) |  |
 
+## Previous talks
 
 # Talks for Trinity Term 2021
 
@@ -108,7 +109,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 8 March 2019 | 3:30pm | __small lecture theatre__ | David Martínez [Oxford] | TBD  |
 | 15 March 2019 | 3:30pm | __small lecture theatre__ | Shimon Whiteson [Oxford] | TBD  |
 
-## Previous talks
+
 
 # Talks for Michaelmas Term 2018
 Date | Time |           Location   | Speaker |  Topic                  |
