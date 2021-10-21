@@ -17,9 +17,9 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 22 Oct 2021 |  |  | (OxWaSP annual workshop) |  |
 | 29 Oct 2021 |  |  |  |  |
 | 5 Nov 2021 |  |  |  |  |
-| 12 Nov 2021 |  |  |  |  |
-| 19 Nov 2021 |  |  |  |  |
-| 26 Nov 2021 |  |  |  |  |
+| 12 Nov 2021 |  |  | Jakob Foerster |  |
+| 19 Nov 2021 |  |  | Kamelia Daudel |  |
+| 26 Nov 2021 |  |  | Wenkai Xu |  |
 | 3 Dec 2021 |  |  | (Corcoran Memorial Prize Award and Lecture) |  |
 
 ## Previous talks
