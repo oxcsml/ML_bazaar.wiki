@@ -16,7 +16,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 15 Oct 2021 | 4:00 pm | small lecture theatre and Zoom | Seth Flaxman | Statistical challenges from a pandemic |
 | 22 Oct 2021 |  |  | (OxWaSP annual workshop) |  |
 | 29 Oct 2021 |  |  |  |  |
-| 5 Nov 2021 |  |  |  |  |
+| 5 Nov 2021 |  |  | Matteo Giordano |  |
 | 12 Nov 2021 |  |  | Jakob Foerster |  |
 | 19 Nov 2021 |  |  | Kamelia Daudel |  |
 | 26 Nov 2021 |  |  | Wenkai Xu |  |
