@@ -24,7 +24,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 
 ## Previous talks
 
-# Talks for Trinity Term 2021
+### Talks for Trinity Term 2021
 
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
@@ -39,7 +39,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 18 June 2021 | 3:30 pm | Zoom | Susan Murphy | (Distinguished speaker series)  |
 | 25 June 2021 | 3:30 pm | Zoom | Quan Zhou | Complexity of local MCMC methods for high-dimensional model selection |
 | 2 July 2021 | 3:30 pm | Zoom | Caroline Uhler | Causality and Autoencoders in the Light of Drug Repurposing for COVID-19 |
-# Talks for Hilary Term 2021
+### Talks for Hilary Term 2021
 
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
@@ -55,7 +55,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 19 March 2021 | 3:30 pm | Zoom | Maire Florian | Approximate asymptotic variance ordering for MCMC |
 | 26 March 2021 | 3:30 pm | Zoom | Benjamin Guedj | A primer on PAC-Bayesian learning *followed by* News from the PAC-Bayes frontline |
 
-# Talks for Hilary Term 2020
+### Talks for Hilary Term 2020
 
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
@@ -67,7 +67,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 13 March 2020 | 3:30 pm | small lecture theatre | Benjamin Guedj (cancelled)| A primer on PAC-Bayesian learning, and application to deep neural networks |
 
 
-# Talks for Michaelmas Term 2019
+### Talks for Michaelmas Term 2019
 
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
@@ -84,7 +84,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 6 December 2019 | 3:30 pm | small lecture theatre | Pierre Alquier | A Generalization Bound for Online Variational Inference |
 | 13 December 2019 | 3:30 pm | small lecture theatre | Saifuddin Syed | Non-reversible parallel tempering: a scalable, highly parallel MCMC algorithm |
 
-# Talks for Trinity Term 2019
+### Talks for Trinity Term 2019
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 3 May 2019 | 3:30pm | small lecture theatre | Xiaowen Dong [Oxford] | A maximum-mean-discrepancy goodness-of-fit test for censored data |
@@ -98,7 +98,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 14 June 2019 | 3:30pm | small lecture theatre | *Cancelled due to distinguished seminar* | TBD  |
 | 21 June 2019 | 3:30pm | small lecture theatre | Chris Nemeth [Lancaster] | TBD  |
 
-# Talks for Hilary Term 2019
+### Talks for Hilary Term 2019
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 1 February 2019 | 3:30pm | __small lecture theatre__ | Tamara Fernandez [UCL] | A maximum-mean-discrepancy goodness-of-fit test for censored data |
@@ -111,7 +111,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 
 
 
-# Talks for Michaelmas Term 2018
+### Talks for Michaelmas Term 2018
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 05 October 2018 | 3:30pm | __large lecture theatre__ | [Song Liu](http://allmodelsarewrong.net/) [Bristol] | Model Inference with Stein Density Ratio Estimation |
