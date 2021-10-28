@@ -2,13 +2,13 @@ In the causal inference reading group, we discuss papers and books related to ca
 
 Organizer: Robin Evans
 
-* **Time**: every Thursday **14:30-15:30 BST** (unless specified)
+* **Time**: every Thursday **13:00-14:00 BST** (unless specified)
 * **Location**: Zoom. Contact Zhongyi Hu or Bohao Yao for the link.
 
 ## Schedule TT 2021
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
-|04/11/2021|Xi Lin|Combining Experimental and Observational Data to Estimate Treatment Effects on Long Term Outcomes|[ Susan Athey, Raj Chetty and Guido Imbens.(2020)](https://arxiv.org/abs/2006.09676) |
+|04/11/2021 **(14:00)**|Xi Lin|Combining Experimental and Observational Data to Estimate Treatment Effects on Long Term Outcomes|[ Susan Athey, Raj Chetty and Guido Imbens.(2020)](https://arxiv.org/abs/2006.09676) |
 |28/10/2021|Jake Fawkes| Invariant risk minimization | [Arjovsky et al. (2019)](https://arxiv.org/abs/1907.02893) |
 |21/10/2021  | Zhongyi Hu | Causal inference by using invariant prediction |[Jonas Peters, Peter Bühlmann and Nicolai Meinshausen. (2016)](https://rss.onlinelibrary.wiley.com/doi/full/10.1111/rssb.12167) |
 | 07/10/2021 | Faaiz Taufiq | Path specific effects | [Avin, Shpitser, Pearl. (2005)](https://escholarship.org/content/qt45x689gq/qt45x689gq.pdf), [Shpitser and Pearl (2006) ](https://arxiv.org/ftp/arxiv/papers/1206/1206.6876.pdf), [Shpitser and Tchetgen Tchetgen (2016) ](https://projecteuclid.org/journals/annals-of-statistics/volume-44/issue-6/Causal-inference-with-a-graphical-hierarchy-of-interventions/10.1214/15-AOS1411.full)  |
