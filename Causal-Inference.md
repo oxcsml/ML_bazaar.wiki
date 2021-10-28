@@ -1,9 +1,9 @@
 In the causal inference reading group, we discuss papers and books related to causal inference and graphical models.
 
-Organizer: Robin Evans
+Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 
 * **Time**: every Thursday **13:00-14:00 BST** (unless specified)
-* **Location**: Zoom. Contact Zhongyi Hu or Bohao Yao for the link.
+* **Location**: Zoom (contact organizers for a link). 
 
 ## Schedule TT 2021
 | Date           | Presenter   | Title                  | Link |
