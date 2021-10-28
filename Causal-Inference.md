@@ -9,9 +9,9 @@ Organizer: Robin Evans
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
 |04/11/2021|Xi Lin|Combining Experimental and Observational Data to Estimate Treatment Effects on Long Term Outcomes|[ Susan Athey, Raj Chetty and Guido Imbens.(2020)](https://arxiv.org/abs/2006.09676) |
-|28/10/2021|Jake Fawkes| Invariant risk minimization | |
-|21/10/2021  | Zhongyi Hu | Causal inference by using invariant prediction |[Jonas Peters,Peter Bühlmann and Nicolai Meinshausen. (2016)](https://rss.onlinelibrary.wiley.com/doi/full/10.1111/rssb.12167) |
-| 07/10/2021 | Faaiz Taufiq | path specific effects | [Avin, Shpitser, Pearl. (2005)](https://escholarship.org/content/qt45x689gq/qt45x689gq.pdf); [Shpitser and Pearl (2006) ](https://arxiv.org/ftp/arxiv/papers/1206/1206.6876.pdf);[Shpitser and Tchetgen Tchetgen (2016) ](https://projecteuclid.org/journals/annals-of-statistics/volume-44/issue-6/Causal-inference-with-a-graphical-hierarchy-of-interventions/10.1214/15-AOS1411.full)  |
+|28/10/2021|Jake Fawkes| Invariant risk minimization | [Arjovsky et al. (2019)](https://arxiv.org/abs/1907.02893) |
+|21/10/2021  | Zhongyi Hu | Causal inference by using invariant prediction |[Jonas Peters, Peter Bühlmann and Nicolai Meinshausen. (2016)](https://rss.onlinelibrary.wiley.com/doi/full/10.1111/rssb.12167) |
+| 07/10/2021 | Faaiz Taufiq | Path specific effects | [Avin, Shpitser, Pearl. (2005)](https://escholarship.org/content/qt45x689gq/qt45x689gq.pdf), [Shpitser and Pearl (2006) ](https://arxiv.org/ftp/arxiv/papers/1206/1206.6876.pdf), [Shpitser and Tchetgen Tchetgen (2016) ](https://projecteuclid.org/journals/annals-of-statistics/volume-44/issue-6/Causal-inference-with-a-graphical-hierarchy-of-interventions/10.1214/15-AOS1411.full)  |
 | 30/09/2021 | | BREAK | | 
 | 23/09/2021 | Ryan Carey  | po-Calculus and Path Specific Effects | [Malinsky et al. (2019)](http://proceedings.mlr.press/v89/malinsky19b.html) |
 | 16/09/2021 | Robin Evans | Identifiability with hidden variables and selection bias | [Evans and Didelez (2015)](http://www.stats.ox.ac.uk/~evans/recover2.pdf) |
