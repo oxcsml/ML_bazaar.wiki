@@ -2,7 +2,7 @@ In the causal inference reading group, we discuss papers and books related to ca
 
 Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 
-* **Time**: every Thursday **13:00-14:00 BST** (unless specified)
+* **Time**: every Thursday **13:00-14:00 GMT** (unless specified)
 * **Location**: Zoom (contact organizers for a link). 
 
 ## Schedule MT 2021
