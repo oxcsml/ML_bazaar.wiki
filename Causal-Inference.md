@@ -37,6 +37,20 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 | 13/05/2021 | Jake Fawkes |  Semiparametric Theory and Missing Data (chapter 4)|  |
 | 06/05/2021 | Robin Evans | Semiparametric Theory and Missing Data (chapter 3)| |
 
+## Topics on invariant risk minimisation
+
+* [Invariant Risk Minimization](https://arxiv.org/abs/1907.02893) by M. Arjovsky, 2019.
+
+* [Invariant Representation Learning for Treatment Effect Estimation](https://arxiv.org/abs/2011.12379) by C. Shi, 2020.
+
+* [Fairness and Robustness in Invariant Learning: A Case Study in Toxicity Classification](https://arxiv.org/abs/2011.06485) by R. Adragna, 2020.
+
+* [Treatment Effect Estimation Using Invariant Risk Minimization](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9413705&casa_token=JqY143xsFoQAAAAA:cfyBXl0Y5dTZkslzZbFTjjzWHmuWGH6NI2hHy-fwRfNsP62Hs9rewAB5KnoHuhHzFpprGxk) by A. Shah, 2021.
+
+* [The Risks of Invariant Risk Minimization](https://arxiv.org/abs/2010.05761) by E. Rosenfeld, 2020.
+
+* [Does Invariant Risk Minimization Capture Invariance?](http://proceedings.mlr.press/v130/kamath21a.html) by P. Kamath, 2021.
+
 ## Identifiability Papers
 
 * [A General Identification Condition for Causal Effects](https://www.aaai.org/Papers/AAAI/2002/AAAI02-085.pdf) by J. Tian and J. Pearl, 2002.
