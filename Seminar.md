@@ -15,9 +15,9 @@ Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 15 Oct 2021 | 4:00 pm | small lecture theatre and Zoom | Seth Flaxman | Statistical challenges from a pandemic |
 | 22 Oct 2021 |  |  | (OxWaSP annual workshop) |  |
-| 29 Oct 2021 |  |  |  |  |
+| 29 Oct 2021 |  |  |  (cancelled)|  |
 | 5 Nov 2021 | 4:00 pm | large lecture theatre and Zoom | Matteo Giordano | Consistent Bayesian nonparametric inference in inverse problems |
-| 12 Nov 2021 |  |  | Jakob Foerster |  |
+| 12 Nov 2021 | 4:00 pm | large lecture theatre and Zoom | Jakob Foerster | Off-Belief Learning and Zero-Shot Coordination |
 | 19 Nov 2021 |  |  | Kamelia Daudel |  |
 | 26 Nov 2021 |  |  | Wenkai Xu |  |
 | 3 Dec 2021 |  |  | (Corcoran Memorial Prize Award and Lecture) |  |
