@@ -16,6 +16,51 @@ Tsars: Yee Whye, Anthony
 | Date           | Presenter   | Topic                  |
 |----------------|-------------|------------------------|
 || **Michaelmas** || |
+13/10/2021 | Michael Hutchinson | Origami Chill |
+20/10/2021 | Jin Xu | Game of Life |
+27/10/2021 | Tim Reichelt | Biathlon: the most exciting sport you've never heard of |
+03/11/2021 |  | Internships talk |
+10/11/2021 | Bobby He | TBC |
+
+
+### Next up:
+* Bobby He
+* Jean-Francois Ton
+* Arni Gunnarsson
+* Gonzalo Mena
+* Adam Golinski
+* Mrinank Sharma
+* Emilien Dupont
+* Yuyang Shi
+* Robert Hu
+* Jin Xu
+* Emile Mathieu
+* Cong Lu
+* Andrew Campbell
+* Muhammad Faaiz Taufiq
+* Tyler Farghly
+* Bryn Elesedy
+* Michael Hutchinson
+* Guneet Singh Dhillon
+* Ning Miao
+* Jun Yang
+* Eduard Oravkin
+* Leo Klarner
+* Sheheryar Zaidi
+* Arni Gunnarsson
+* Christopher Policastro
+* Joe Benton
+* Amitis Shidani 
+* Chris Williams
+* Freddie Bickford-Smith
+* Alex Bunamarginean
+
+
+## Past presentations:
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+|| **2020-2021** || |
+|| **Michaelmas** || |
 14/10/2020 | Joost van Amersfoort | The Unreasonable Effectiveness of Cycling |
 21/10/2020 | Tim Rudner | TBC (postponed) |
 28/10/2020 | Dominic Richards | Hubble Telescope and Deepfield |
@@ -54,16 +99,8 @@ Tsars: Yee Whye, Anthony
 01/09/2021 | Emile Mathieu | [Bikepacking](https://docs.google.com/presentation/d/1L1PX5XcJ17a5hrH1IrSl3nooB1vPOiEqAl3Nx5MqrKs/edit?usp=sharing) |
 08/09/2021 | Adam Foster | Byzantine History: Fantastical But True |
 15/09/2021 | Andrew Campbell | The History and Future of Fusion Power |
-
-### Next up:
-* Tim Rudner
-* Faaiz Taufiq
-* Michael Hutchinson
-
-
-## Past presentations:
-| Date           | Presenter   | Topic                  | Materials |
-|----------------|-------------|------------------------|-----------|
+21/09/2021 | Tim Rudner & Cong Lu | Using Notion for Personal Knowledge Management & Research Collaborations |
+28/09/2021 | Faaiz Taufiq | The Theranos Trial |
 || **2019-2020** || |
 16/10/2019 | Dominic Richards | The role of cats throughout history |
 30/10/2019 | Yee Whye Teh | The azolla event |
