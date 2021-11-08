@@ -24,7 +24,6 @@ Tsars: Yee Whye, Anthony
 
 
 ### Next up:
-* Bobby He
 * Jean-Francois Ton
 * Arni Gunnarsson
 * Gonzalo Mena
