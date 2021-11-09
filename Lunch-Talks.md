@@ -20,7 +20,7 @@ Tsars: Yee Whye, Anthony
 20/10/2021 | Jin Xu | Game of Life |
 27/10/2021 | Tim Reichelt | Biathlon: the most exciting sport you've never heard of |
 03/11/2021 |  | Internships talk |
-10/11/2021 | Bobby He | TBC |
+10/11/2021 | Bobby He | A few of my favorite violin pieces |
 
 
 ### Next up:
