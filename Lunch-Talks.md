@@ -24,7 +24,6 @@ Tsars: Yee Whye, Anthony
 
 
 ### Next up:
-* Jean-Francois Ton
 * Arni Gunnarsson
 * Gonzalo Mena
 * Adam Golinski
@@ -53,6 +52,7 @@ Tsars: Yee Whye, Anthony
 * Chris Williams
 * Freddie Bickford-Smith
 * Alex Bunamarginean
+* Jean-Francois Ton
 
 
 ## Past presentations:
