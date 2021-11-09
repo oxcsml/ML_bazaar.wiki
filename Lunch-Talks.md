@@ -30,6 +30,7 @@ Tsars: Yee Whye, Anthony
 * Mrinank Sharma
 * Emilien Dupont
 * Yuyang Shi
+* Desi Ivanova
 * Robert Hu
 * Jin Xu
 * Emile Mathieu
