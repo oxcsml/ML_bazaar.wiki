@@ -42,7 +42,6 @@ Tsars: Yee Whye, Anthony
 * Michael Hutchinson
 * Guneet Singh Dhillon
 * Ning Miao
-* Jun Yang
 * Eduard Oravkin
 * Leo Klarner
 * Sheheryar Zaidi
