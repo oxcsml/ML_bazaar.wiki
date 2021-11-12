@@ -2,7 +2,7 @@ In the causal inference reading group, we discuss papers and books related to ca
 
 Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 
-* **Time**: every Friday **13:00-14:00 GMT** (unless specified)
+* **Time**: every Friday **10:00-11:00 GMT** (unless specified)
 * **Location**: Zoom (contact organizers for a link). 
 
 ## Schedule MT 2021
@@ -18,25 +18,15 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 | 23/09/2021 | Ryan Carey  | po-Calculus and Path Specific Effects | [Malinsky et al. (2019)](http://proceedings.mlr.press/v89/malinsky19b.html) |
 | 16/09/2021 | Robin Evans | Identifiability with hidden variables and selection bias | [Evans and Didelez (2015)](http://www.stats.ox.ac.uk/~evans/recover2.pdf) |
 
-## Schedule TT 2021
+## Proximal Learning Papers
 
-| Date           | Presenter   | Title                  | Link |
-|----------------|-------------|------------------------|-----------|
-| 26/08/2021 | Bohao Yao | Identification Conditions | [Tian and Pearl (2002)](https://www.aaai.org/Papers/AAAI/2002/AAAI02-085.pdf) |
-| 19/08/2021 **(14:00)** | Zhongyi Hu  | Semiparametric Inference For Causal Effects In Graphical Models With Hidden Variables | [Bhattacharya et al. (2020)](https://arxiv.org/abs/2003.12659) |
-| 12/08/2021 | Robin Evans | Causal ID Algorithm | ([Jung, Tian and Bareinboim, 2021](https://www.aaai.org/AAAI21Papers/AAAI-8987.JungY.pdf)) |
-| 05/08/2021 | Jake Fawkes | Explainability via Influence Functions | ([Koh and Liang, 2017](http://proceedings.mlr.press/v70/koh17a/koh17a.pdf)) and ([Alaa and van der Schaar, 2019](http://proceedings.mlr.press/v97/alaa19a/alaa19a.pdf)) |
-| 29/07/2021 (11:30) | Oscar Clivio | Double/debiased machine learning for treatment and structural parameters | |
-| | | BREAK | |
-| 01/07/2021 | Jake Fawkes | Semiparametric theory for causal mediation analysis | [Tchetgen Tchetgen and Shpitser](https://arxiv.org/abs/1210.4654) |
-| 24/06/2021 | | BREAK | |
-| 17/06/2021 (11:30) | Robin Evans | Semiparametric Theory and Missing Data (chapter 13), and Levy's Tutorial | [Levy's Tutorial](https://arxiv.org/abs/1903.01706) |
-| 10/06/2021 | Zhongyi Hu | Semiparametric Theory and Missing Data (chapter 8) | |
-| 03/06/2021 | Bohao Yao  | Semiparametric Theory and Missing Data (chapter 7) | |
-| 27/05/2021 | Bruce Liu  | Semiparametric Theory and Missing Data (chapter 6) | |
-| 20/05/2021 | Oscar Clivio  | Semiparametric Theory and Missing Data (chapter 5) | |
-| 13/05/2021 | Jake Fawkes |  Semiparametric Theory and Missing Data (chapter 4)|  |
-| 06/05/2021 | Robin Evans | Semiparametric Theory and Missing Data (chapter 3)| |
+[Identifying causal effects with proxy variables of an unmeasured confounder](https://arxiv.org/abs/1609.08816) by Miao et al. (2018)
+
+[Introduction to proximal causal inference](https://arxiv.org/abs/2009.10982) by Tchetgen Tchetgen et al. (2020)
+
+[Semi-parametric proximal causal inference](https://arxiv.org/abs/2011.08411) by Cui et al. (2020)
+
+[The Proximal ID Algorithm](https://arxiv.org/abs/2108.06818) by Shpitser et al. (2021)
 
 ## Topics on invariant risk minimisation
 
@@ -63,6 +53,28 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 * [Causal inference with a graphical hierarchy of interventions](https://projecteuclid.org/journals/annals-of-statistics/volume-44/issue-6/Causal-inference-with-a-graphical-hierarchy-of-interventions/10.1214/15-AOS1411.full) by Shpitser and Tchetgen Tchetgen, 2016.
 
 * [A Potential Outcomes Calculus for Identifying Conditional Path-Specific Effects](http://proceedings.mlr.press/v89/malinsky19b.html) by Malinsky et al., 2019.
+
+
+
+## Schedule TT 2021
+
+| Date           | Presenter   | Title                  | Link |
+|----------------|-------------|------------------------|-----------|
+| 26/08/2021 | Bohao Yao | Identification Conditions | [Tian and Pearl (2002)](https://www.aaai.org/Papers/AAAI/2002/AAAI02-085.pdf) |
+| 19/08/2021 **(14:00)** | Zhongyi Hu  | Semiparametric Inference For Causal Effects In Graphical Models With Hidden Variables | [Bhattacharya et al. (2020)](https://arxiv.org/abs/2003.12659) |
+| 12/08/2021 | Robin Evans | Causal ID Algorithm | ([Jung, Tian and Bareinboim, 2021](https://www.aaai.org/AAAI21Papers/AAAI-8987.JungY.pdf)) |
+| 05/08/2021 | Jake Fawkes | Explainability via Influence Functions | ([Koh and Liang, 2017](http://proceedings.mlr.press/v70/koh17a/koh17a.pdf)) and ([Alaa and van der Schaar, 2019](http://proceedings.mlr.press/v97/alaa19a/alaa19a.pdf)) |
+| 29/07/2021 (11:30) | Oscar Clivio | Double/debiased machine learning for treatment and structural parameters | |
+| | | BREAK | |
+| 01/07/2021 | Jake Fawkes | Semiparametric theory for causal mediation analysis | [Tchetgen Tchetgen and Shpitser](https://arxiv.org/abs/1210.4654) |
+| 24/06/2021 | | BREAK | |
+| 17/06/2021 (11:30) | Robin Evans | Semiparametric Theory and Missing Data (chapter 13), and Levy's Tutorial | [Levy's Tutorial](https://arxiv.org/abs/1903.01706) |
+| 10/06/2021 | Zhongyi Hu | Semiparametric Theory and Missing Data (chapter 8) | |
+| 03/06/2021 | Bohao Yao  | Semiparametric Theory and Missing Data (chapter 7) | |
+| 27/05/2021 | Bruce Liu  | Semiparametric Theory and Missing Data (chapter 6) | |
+| 20/05/2021 | Oscar Clivio  | Semiparametric Theory and Missing Data (chapter 5) | |
+| 13/05/2021 | Jake Fawkes |  Semiparametric Theory and Missing Data (chapter 4)|  |
+| 06/05/2021 | Robin Evans | Semiparametric Theory and Missing Data (chapter 3)| |
 
 ##  Some papers/topics/books on Semiparametric Methods
 * [_Semiparametric Theory and Missing Data_](https://www.google.co.uk/books/edition/Semiparametric_Theory_and_Missing_Data/xqZFi2EMB40C?hl=en&gbpv=1&dq=semiparametric+theory+and+missing+data&printsec=frontcover) by Anastasios A. Tsiatis, 2006.
