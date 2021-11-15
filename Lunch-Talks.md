@@ -28,7 +28,6 @@ Tsars: Yee Whye, Anthony
 * Gonzalo Mena
 * Adam Golinski
 * Mrinank Sharma
-* Emilien Dupont
 * Yuyang Shi
 * Desi Ivanova
 * Robert Hu
