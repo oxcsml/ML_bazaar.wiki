@@ -100,3 +100,14 @@ Jung, Tian and Bareinboim, _AAAI_, 2021.
 
 [Validating Causal Inference Models via Influence Functions](http://proceedings.mlr.press/v97/alaa19a/alaa19a.pdf) by Alaa and van der Schaar, 2019.
 
+### List of speakers
+
+* 1.Robin
+* 2.Robert
+* 3.Zhongyi 
+* 4.Bohao
+* 5.Jake
+* 6.Faaiz
+* 7.Ryan
+* 8.Oscar
+* 9.Xi
