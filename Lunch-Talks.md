@@ -15,6 +15,7 @@ Tsars: Yee Whye, Anthony
 
 | Date           | Presenter   | Topic                  |
 |----------------|-------------|------------------------|
+|| **2021-2022** || |
 || **Michaelmas** || |
 13/10/2021 | Michael Hutchinson | Origami Chill |
 20/10/2021 | Jin Xu | Game of Life |
