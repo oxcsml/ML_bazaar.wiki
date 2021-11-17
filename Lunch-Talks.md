@@ -21,10 +21,9 @@ Tsars: Yee Whye, Anthony
 27/10/2021 | Tim Reichelt | Biathlon: the most exciting sport you've never heard of |
 03/11/2021 |  | Internships talk |
 10/11/2021 | Bobby He | A few of my favorite violin pieces |
-
+17/11/2021 | Arni Gunnarsson | DNA sequencing |
 
 ### Next up:
-* Arni Gunnarsson
 * Gonzalo Mena
 * Adam Golinski
 * Mrinank Sharma
