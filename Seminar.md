@@ -21,7 +21,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 19 Nov 2021 |  |  | Kamelia Daudel |  |
 | 26 Nov 2021 |  |  | Wenkai Xu |  |
 | 3 Dec 2021 |  |  | (Corcoran Memorial Prize Award and Lecture) |  |
-| 10 Dec 2021 | 4:00pm | Zoom | Jeffrey Negrea | Statistical Inference with Stochastic Gradient Algorithms |
+| 10 Dec 2021 | 4:00 pm | Zoom | Jeffrey Negrea | Statistical Inference with Stochastic Gradient Algorithms |
 
 ## Previous talks
 
