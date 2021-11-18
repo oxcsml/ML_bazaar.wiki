@@ -44,7 +44,6 @@ Tsars: Yee Whye, Anthony
 * Eduard Oravkin
 * Leo Klarner
 * Sheheryar Zaidi
-* Arni Gunnarsson
 * Christopher Policastro
 * Joe Benton
 * Amitis Shidani 
