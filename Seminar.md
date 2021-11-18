@@ -18,7 +18,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 29 Oct 2021 |  |  |  (cancelled)|  |
 | 5 Nov 2021 | 4:00 pm | large lecture theatre and Zoom | Matteo Giordano | Consistent Bayesian nonparametric inference in inverse problems |
 | 12 Nov 2021 | 4:00 pm | large lecture theatre and Zoom | Jakob Foerster | Off-Belief Learning and Zero-Shot Coordination |
-| 19 Nov 2021 |  |  | Kamelia Daudel |  |
+| 19 Nov 2021 | 4:00 pm |  | Kamelia Daudel | Infinite-dimensional Alpha-divergence minimisation for Variational Inference |
 | 26 Nov 2021 |  |  | Wenkai Xu |  |
 | 3 Dec 2021 |  |  | (Corcoran Memorial Prize Award and Lecture) |  |
 | 10 Dec 2021 | 4:00 pm | Zoom | Jeffrey Negrea | Statistical Inference with Stochastic Gradient Algorithms |
