@@ -9,7 +9,9 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
-| 19/11/2021 | Bohao Yao | TBC | |
+| 03/12/2021 | Bohao Yao | TBC | |
+| 26/11/2021 | Zhongyi Hu | TBC | |
+| 19/11/2021 | Robert Hu | Causal Discovery | |
 | 12/11/2021 | Robin Evans | Proximal Causal Inference | [Cui et al. (2020)](https://arxiv.org/abs/2011.08411)  |
 |04/11/2021 **(14:00)**|Xi Lin|Combining Experimental and Observational Data to Estimate Treatment Effects on Long Term Outcomes|[ Susan Athey, Raj Chetty and Guido Imbens.(2020)](https://arxiv.org/abs/2006.09676) |
 |28/10/2021|Jake Fawkes| Invariant risk minimization | [Arjovsky et al. (2019)](https://arxiv.org/abs/1907.02893) |
