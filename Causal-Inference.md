@@ -10,7 +10,7 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
 | 03/12/2021 | Bohao Yao | TBC | |
-| 26/11/2021 | Zhongyi Hu | TBC | |
+| 26/11/2021 | Zhongyi Hu | Maximal Ancestral Graph Structure Learning via Exact Search | [Rantanen et al. (2021)](https://www.auai.org/uai2021/pdf/uai2021.479.pdf) |
 | 19/11/2021 | Robert Hu | Causal Discovery | |
 | 12/11/2021 | Robin Evans | Proximal Causal Inference | [Cui et al. (2020)](https://arxiv.org/abs/2011.08411)  |
 |04/11/2021 **(14:00)**|Xi Lin|Combining Experimental and Observational Data to Estimate Treatment Effects on Long Term Outcomes|[ Susan Athey, Raj Chetty and Guido Imbens.(2020)](https://arxiv.org/abs/2006.09676) |
