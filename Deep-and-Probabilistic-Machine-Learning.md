@@ -5,6 +5,7 @@ Organisers: Yee Whye Teh
 ## 2021
 | Date| Presentation | Speakers/notes | 
 |---|---|---|
+|1/12/2021|Representation Learning for Reinforcement Learning|Marc Bellemare (Google Brain Montreal, MILA), <br>Clare Lyle (OatML) and Charline le Lan (OxCSML) <br>([recording](https://zoom.us/rec/share/ELBwf-W09SgyNRsjRSseVsTWtZ6qomXSBsv_V3JUF1CkUr0ztmxIcfm71l3pDBjJ.PiH1ipUcQazjt25z), password: ^Lv^1+Qh)) |
 |24/11/2021 | [Group Equivariant Subsampling](https://arxiv.org/pdf/2106.05886.pdf)<br>[Frame Averaging for Invariant and Equivariant Network Design](https://arxiv.org/pdf/2110.03336.pdf)<br>[Training independent subnetworks for robust prediction](https://openreview.net/forum?id=OGg9XnKxFAH) | Jin ([notes](https://docs.google.com/presentation/d/1EKYFiBAqUX4pVCElBFK4TsVYMOhp4QkvSabgEdx8hxo/edit?usp=sharing)) and Ning([notes](https://github.com/oxcsml/ML_bazaar/blob/master/slides/deepprob/paper_intro.pptx)) |
 |10/11/2021 | [On Optimal Interpolation in Linear Regression](https://proceedings.neurips.cc/paper/2021/hash/f3e0eb8f4ae5f3afd35b5e4b6e5a2d78-Abstract.html)<br>[Uniform Sampling over Episode Difficulty](https://openreview.net/forum?id=3GpcwM1slH8) | Eduard and Guneet |
 |13/10/2021 | [Small Data, Big Decisions: Model Selection in the Small-Data Regime](https://arxiv.org/abs/2009.12583)<br>[Prequential MDL for Causal Structure Learning with Neural Networks](https://arxiv.org/abs/2107.05481) | Cong and Andrew ([notes](https://github.com/oxcsml/ML_bazaar/blob/master/slides/deepprob/deepProbOct13.pdf)) |
