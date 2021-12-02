@@ -9,6 +9,12 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 * Calendar: [web](https://calendar.google.com/calendar/embed?src=jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com&ctz=Europe/London) || [iCal](https://calendar.google.com/calendar/ical/jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com/public/basic.ics)
 * Recorded talks: [Oxford Statistics Podcasts](https://podcasts.ox.ac.uk/series/department-statistics)
 
+# Talks for Hilary Term 2022
+
+Date | Time |           Location   | Speaker |  Topic                  |
+|----------------|----------------|-------------|------------------------|-----------|
+| 21 Jan 2022 |  |  | Robert Goudie |  |
+
 # Talks for Michaelmas Term 2021
 
 Date | Time |           Location   | Speaker |  Topic                  |
