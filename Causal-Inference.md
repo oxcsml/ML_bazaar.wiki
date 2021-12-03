@@ -9,7 +9,8 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
-| 03/12/2021 | Bohao Yao | TBC | |
+| 10/12/2021 | Jake Fawkes | Ignorability and Causal Fairness | [Fawkes et al. (2021)](https://openreview.net/pdf?id=QyrHhi-OPME) |
+| 03/12/2021 | Bohao Yao | Maximum Likelihood Estimations in Linear Structural Equation Models | [Drton et al. (2009)](https://www.jmlr.org/papers/volume10/drton09a/drton09a.pdf), [Drton et al. (2019)](https://arxiv.org/pdf/1610.03434.pdf) |
 | 26/11/2021 | Zhongyi Hu | Maximal Ancestral Graph Structure Learning via Exact Search | [Rantanen et al. (2021)](https://www.auai.org/uai2021/pdf/uai2021.479.pdf) |
 | 19/11/2021 | Robert Hu | Causal Discovery | |
 | 12/11/2021 | Robin Evans | Proximal Causal Inference | [Cui et al. (2020)](https://arxiv.org/abs/2011.08411)  |
