@@ -16,6 +16,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 21 Jan 2022 |  |  | Robert Goudie |  |
 | 4 Feb 2022 |  |  | James Martens |  |
 | 4 Mar 2022 | | | (Florence Nightingale Lecture) | |
+| 11 Mar 2022 | | | Guodong Zhang | |
 
 # Talks for Michaelmas Term 2021
 
