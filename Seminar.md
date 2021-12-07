@@ -14,6 +14,7 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
 | 21 Jan 2022 |  |  | Robert Goudie |  |
+| 4 Feb 2022 |  |  | James Martens |  |
 | 4 Mar 2022 | | | (Florence Nightingale Lecture) | |
 
 # Talks for Michaelmas Term 2021
