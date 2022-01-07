@@ -16,6 +16,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 21 Jan 2022 |  |  | Robert Goudie |  |
 | 4 Feb 2022 |  |  | James Martens |  |
 | 18 Feb 2022 |  |  | Lionel Riou-Durand | Metropolis Adjusted Underdamped Langevin Trajectories: a robust alternative to Hamiltonian Monte-Carlo |
+| 25 Feb 2022 |  |  | Konstantinos Zygalakis | |
 | 4 Mar 2022 | | | (Florence Nightingale Lecture) | |
 | 11 Mar 2022 | | | Guodong Zhang | |
 
