@@ -12,7 +12,7 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 # Talks for Hilary Term 2022
 
 Date | Time |           Location   | Speaker |  Topic                  |
-|----------------|----------------|-------------|------------------------|-----------|
+|----------------|--------------|----------------|------------------------|-----------|
 | 21 Jan 2022 |  |  | Robert Goudie |  |
 | 4 Feb 2022 |  |  | James Martens |  |
 | 18 Feb 2022 |  |  | Lionel Riou-Durand | Metropolis Adjusted Underdamped Langevin Trajectories: a robust alternative to Hamiltonian Monte-Carlo |
