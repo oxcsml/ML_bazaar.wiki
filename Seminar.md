@@ -2,7 +2,7 @@
 
 Join our mailing list by sending a blank email to oxcsml-public+subscribe@googlegroups.com.
 
-* Time: Fridays at 3:30 p.m. UTC
+* Time: Fridays at 4 p.m. UTC
 * Venue: Large Lecture Theatre (and/or Zoom), 24 St Giles
 * Current Organisers: Gonzalo Mena, Jun Yang.
 * Contact: oxcsml-public+owner@googlegroups.com
