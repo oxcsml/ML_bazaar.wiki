@@ -13,7 +13,7 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
-| 21 Jan 2022 | __2pm | large lecture theatre and zoom | Robert Goudie |  |
+| 21 Jan 2022 | __2pm__ | large lecture theatre and zoom | Robert Goudie |  |
 | 4 Feb 2022 | 4pm |  | James Martens |  |
 | 11 Feb 2022 | 4pm |  | Agni Orfanoudaki |  |
 | 18 Feb 2022 | 4pm |  | Lionel Riou-Durand | Metropolis Adjusted Underdamped Langevin Trajectories: a robust alternative to Hamiltonian Monte-Carlo |
