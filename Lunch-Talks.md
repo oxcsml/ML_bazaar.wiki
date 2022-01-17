@@ -23,16 +23,17 @@ Tsars: Yee Whye, Anthony
 03/11/2021 |  | Internships talk |
 10/11/2021 | Bobby He | A few of my favorite violin pieces |
 17/11/2021 | Arni Gunnarsson | DNA sequencing |
+24/11/2021 | Gonzalo Mena | Some tales on the history of probability and statistics |
+
 
 ### Next up:
-* Gonzalo Mena
-* Adam Golinski
 * Mrinank Sharma
 * Yuyang Shi
 * Desi Ivanova
 * Robert Hu
 * Jin Xu
 * Emile Mathieu
+* Adam Golinski
 * Cong Lu
 * Andrew Campbell
 * Muhammad Faaiz Taufiq
