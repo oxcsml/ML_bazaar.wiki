@@ -9,7 +9,7 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
-| 21/01/2022 | Oscar Clivio | Proximal Causal Learning with Kernels:Two-Stage Estimation and Moment Restriction | Conformal Inference of Counterfactuals and Individual Treatment Effects | [Lei et al. (2021)](https://arxiv.org/abs/2006.06138) |
+| 21/01/2022 | Oscar Clivio | Proximal Causal Learning with Kernels:Two-Stage Estimation and Moment Restriction | [Lei et al. (2021)](https://arxiv.org/abs/2006.06138) |
 | 14/01/2022 | Ryan Carey | Why Fair Labels Can Yield Unfair Predictions: Graphical Conditions for Introduced Unfairness| |
 | 07/01/2022 | Faaiz Taufiq | Conformal Inference of Counterfactuals and Individual Treatment Effects | [Lei et al. (2021)](https://arxiv.org/abs/2006.06138) |
 
