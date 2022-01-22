@@ -13,8 +13,8 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
-| 21 Jan 2022 | __2pm__ | large lecture theatre and zoom | Robert Goudie |  |
-| 28 Jan 2022 | | |  |  |
+| 21 Jan 2022 | __2pm__ | large lecture theatre and zoom | Robert Goudie | Joining Bayesian submodels with Markov melding |
+| 28 Jan 2022 | 4pm | large lecture theatre and zoom | Anastasia Ignatieva | Genealogy-based inference of recombination |
 | 4 Feb 2022 | 4pm |  | James Martens |  |
 | 11 Feb 2022 | 4pm |  | Agni Orfanoudaki |  |
 | 18 Feb 2022 | 4pm |  | Lionel Riou-Durand | Metropolis Adjusted Underdamped Langevin Trajectories: a robust alternative to Hamiltonian Monte-Carlo |
