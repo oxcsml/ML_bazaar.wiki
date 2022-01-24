@@ -10,7 +10,7 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
 | 11/02/2022 | Bruce Lui | TBA | |
-| 04/02/2022 | Robin Evans | Causal Survival Analysis | | 
+| 04/02/2022 | Robin Evans | Causal Survival Analysis | [Keogh et al. (2021)](https://onlinelibrary.wiley.com/doi/epdf/10.1002/bimj.202000040) | 
 | 28/01/2022 | Xi Lin | Combining Randomized and Observational Studies | | 
 | 21/01/2022 | Oscar Clivio | Proximal Causal Learning with Kernels:Two-Stage Estimation and Moment Restriction | [Mastouri et al. (2021)](http://proceedings.mlr.press/v139/mastouri21a/mastouri21a.pdf) |
 | 14/01/2022 | Ryan Carey | Why Fair Labels Can Yield Unfair Predictions: Graphical Conditions for Introduced Unfairness| |
