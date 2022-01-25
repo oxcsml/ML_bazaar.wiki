@@ -119,11 +119,12 @@ Jung, Tian and Bareinboim, _AAAI_, 2021.
 ## Order for speakers
 
 1. Robin
-2. Robert
-3. Zhongyi 
-4. Bohao
-5. Jake
-6. Faaiz
-7. Ryan
-8. Oscar
-9. Xi
+2. Bruce
+3. Robert
+4. Zhongyi 
+5. Bohao
+6. Jake
+7. Faaiz
+8. Ryan
+9. Oscar
+10. Xi
