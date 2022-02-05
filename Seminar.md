@@ -16,7 +16,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 21 Jan 2022 | __2pm__ | large lecture theatre and zoom | Robert Goudie | Joining Bayesian submodels with Markov melding |
 | 28 Jan 2022 | 4pm | large lecture theatre and zoom | Anastasia Ignatieva | Genealogy-based inference of recombination |
 | 4 Feb 2022 | 4pm | zoom | James Martens | Rapid training of deep neural networks without skip connections or normalization layers using Deep Kernel Shaping |
-| 11 Feb 2022 | 4pm |  | Agni Orfanoudaki |  |
+| 11 Feb 2022 | 4pm | Large lecture theatre and zoom | Agni Orfanoudaki |   Machine Learning Algorithms for Personalised Medicine & Insurance |
 | 18 Feb 2022 | 4pm |  | Lionel Riou-Durand | Metropolis Adjusted Underdamped Langevin Trajectories: a robust alternative to Hamiltonian Monte-Carlo |
 | 25 Feb 2022 | 4pm |  | Konstantinos Zygalakis | |
 | 4 Mar 2022 | | | (Florence Nightingale Lecture) | |
