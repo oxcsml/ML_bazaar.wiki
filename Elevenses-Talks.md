@@ -1,7 +1,7 @@
-# Lunch talks
-Lunch talks take place in the **2nd floor open research area, 12:00-13:00**.
+# Elevenses talks
+Elevenses talks take place 11-11:30 am on Wednesdays.
  
-Tsars: Yee Whye, Anthony
+Tsars: Yee Whye, Sheh
 
 
 ### Guidance notes:
@@ -11,7 +11,7 @@ Tsars: Yee Whye, Anthony
 * can be on topics outside of machine learning (science, technology, politics)
 * can use the screen, or just the whiteboard, or neither
 * If you find you cannot give a talk at your allocated date, try switching with others.
-* If you would like to discuss with somebody, or give a dry run, please contact Anthony or Yee Whye a few days in advance and we can meet to discuss.
+* If you would like to discuss with somebody, or give a dry run, please contact Sheh or Yee Whye a few days in advance and we can meet to discuss.
 
 | Date           | Presenter   | Topic                  |
 |----------------|-------------|------------------------|
