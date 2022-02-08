@@ -53,8 +53,53 @@ Tsars: Yee Whye, Sheh
 * Alex Bunamarginean
 * Jean-Francois Ton
 
+# Research talks
+Research talks take place 11:30-12 pm on Wednesdays.
+ 
+Tsars: Yee Whye, Sheh
 
-## Past presentations:
+
+Guidance: half hour research presentation. This can be on a paper/topic one finds interesting or your own research.
+
+| Date           | Presenter   | Topic                  |
+|----------------|-------------|------------------------|
+|| **2021-2022** || |
+|| **Hilary** || |
+
+Next up: 
+* Emile Mathieu
+* Mrinank Sharma
+* Joe Benton
+* Andrew Campbell
+* Chris Williams
+* Alex Bunamarginean
+* Jean-Francois Ton
+* Jin Xu
+* Arni Gunnarsson
+* Muhammad Faaiz Taufiq
+* Ning Miao
+* Christopher Policastro
+* Tyler Farghly
+* Jun Yang
+* Sheheryar Zaidi
+* Guneet Singh Dhillon
+* Freddie Bickford-Smith
+* Leo Klarner
+* Yuyang Shi
+* Amitis Shidani 
+* Emilien Dupont
+* Adam Golinski
+* Eduard Oravkin
+* Gonzalo Mena
+* Cong Lu
+* Tim Reichelt
+* Bryn Elesedy
+* Michael Hutchinson
+* Bobby He
+* Robert Hu
+
+
+## Past Elevenses presentations:
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 || **2020-2021** || |
