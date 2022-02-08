@@ -24,6 +24,7 @@ Tsars: Yee Whye, Sheh
 10/11/2021 | Bobby He | A few of my favorite violin pieces |
 17/11/2021 | Arni Gunnarsson | DNA sequencing |
 24/11/2021 | Gonzalo Mena | Some tales on the history of probability and statistics |
+|| **Hilary** || |
 26/01/2022 | Mrinank Sharma | Self-Love |
 02/02/2022 | Yuyang Shi | Making of the 2008 Olympics opening ceremony
 
