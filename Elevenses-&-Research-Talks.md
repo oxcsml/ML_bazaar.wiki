@@ -33,7 +33,6 @@ Tsars: Yee Whye, Sheh
 * Robert Hu
 * Jin Xu
 * Emile Mathieu
-* Adam Golinski
 * Cong Lu
 * Andrew Campbell
 * Muhammad Faaiz Taufiq
@@ -52,6 +51,7 @@ Tsars: Yee Whye, Sheh
 * Freddie Bickford-Smith
 * Alex Bunamarginean
 * Jean-Francois Ton
+* Adam Golinski
 
 # Research talks
 Research talks take place 11:30-12 pm on Wednesdays.
