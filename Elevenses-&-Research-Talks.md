@@ -80,7 +80,6 @@ Next up:
 * Ning Miao
 * Christopher Policastro
 * Tyler Farghly
-* Jun Yang
 * Sheheryar Zaidi
 * Guneet Singh Dhillon
 * Freddie Bickford-Smith
