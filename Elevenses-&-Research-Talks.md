@@ -96,6 +96,7 @@ Next up:
 * Michael Hutchinson
 * Bobby He
 * Robert Hu
+* Desi Ivanova
 
 
 ## Past Elevenses presentations:
