@@ -18,7 +18,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 4 Feb 2022 | 4pm | zoom | James Martens | Rapid training of deep neural networks without skip connections or normalization layers using Deep Kernel Shaping |
 | 11 Feb 2022 | 4pm | large lecture theatre and zoom | Agni Orfanoudaki |   Machine Learning Algorithms for Personalised Medicine & Insurance |
 | 18 Feb 2022 | 4pm | large lecture theatre and zoom | Lionel Riou-Durand | Metropolis Adjusted Underdamped Langevin Trajectories: a robust alternative to Hamiltonian Monte-Carlo |
-| 25 Feb 2022 | 4pm |  | Konstantinos Zygalakis | |
+| 25 Feb 2022 | 4pm |  | Konstantinos Zygalakis | Connection Between Optimization and Sampling Algorithms |
 | 4 Mar 2022 | | | (Florence Nightingale Lecture) | |
 | 11 Mar 2022 | 4pm | | Guodong Zhang | |
 
