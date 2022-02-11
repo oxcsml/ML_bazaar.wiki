@@ -9,8 +9,8 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
-| 18/02/2022 | Xi Lin | Combining Randomized and Observational Studies |[Rosenman et al.(2018)](https://arxiv.org/abs/1804.07863) [Kallus et al. (2018)](https://arxiv.org/pdf/1810.11646.pdf) [Peysakhovich and Lada(2016)](https://arxiv.org/pdf/1611.02385.pdf)| 
-| 11/02/2022 | Bruce Liu | TBA | |
+| 18/02/2022 | Xi Lin | Combining Randomized and Observational Studies |[Rosenman et al. (2018)](https://arxiv.org/abs/1804.07863) [Kallus et al. (2018)](https://arxiv.org/pdf/1810.11646.pdf) [Peysakhovich and Lada (2016)](https://arxiv.org/pdf/1611.02385.pdf)| 
+| 11/02/2022 | Bruce Liu | Nonlinear IV Estimation for Mendelian Randomization | [Staley and Burgess (2017)](https://onlinelibrary.wiley.com/doi/full/10.1002/gepi.22041), [Sun et al. (2019)](https://www.bmj.com/content/364/bmj.l1042.full) |
 | 04/02/2022 | Robin Evans | Causal Survival Analysis | [Keogh et al. (2021)](https://onlinelibrary.wiley.com/doi/epdf/10.1002/bimj.202000040) | 
 | 28/01/2022 | Break | | 
 | 21/01/2022 | Oscar Clivio | Proximal Causal Learning with Kernels:Two-Stage Estimation and Moment Restriction | [Mastouri et al. (2021)](http://proceedings.mlr.press/v139/mastouri21a/mastouri21a.pdf) |
