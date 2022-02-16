@@ -1,6 +1,20 @@
-This research meeting covers areas at the interface between deep learning and probabilistic learning, though individual topics can be in one or the other or both areas. The meetings are currently held online via Microsoft Teams or Zoom. Email Yee Whye if you are interested in attending but not in the group. We meet on a weekly basis on ***Wednesdays 1240-1400***.  
+This research meeting covers areas at the interface between deep learning and probabilistic learning, though individual topics can be in one or the other or both areas. The meetings are currently held online via Microsoft Teams or Zoom. Email Yee Whye if you are interested in attending but not in the group. We meet on a weekly basis on ***Wednesdays 1130-1200 and 1600-1700***.  
 
 Organisers: Yee Whye Teh
+
+## 2022
+### Elevenese Research Talk
+
+| Date| Presentation | Speakers/notes |
+|---|---|---| 
+|16/2/2022|Normalizing flows on manifolds|Emile Mathieu |
+
+### Afternoon Research Talk
+
+| Date| Presentation | Speakers/notes | 
+|---|---|---|
+|9/2/2022|[What Are Bayesian Neural Network Posteriors Really Like?](https://arxiv.org/abs/2104.14421)|Yee Whye Teh|
+|16/2/2022|BAX, InfoBAX, and Applications to Experimental Design and Reinforcement Learning|Willie Neiswanger (Stanford)|
 
 ## 2021
 | Date| Presentation | Speakers/notes | 
