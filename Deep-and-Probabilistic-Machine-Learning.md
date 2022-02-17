@@ -7,14 +7,14 @@ Organisers: Yee Whye Teh
 
 | Date| Presentation | Speakers/notes |
 |---|---|---| 
-|16/2/2022|Normalizing flows on manifolds|Emile Mathieu |
+|16/2/2022|Normalizing flows on manifolds|Emile Mathieu ([slides](https://docs.google.com/presentation/d/186Xc0Pgn0FWTQD5cOgKXi1QoqDp9mf9Ao3u-zQqMKs4/edit?usp=sharing))|
 
 ### Afternoon Research Talk
 
 | Date| Presentation | Speakers/notes | 
 |---|---|---|
 |9/2/2022|[What Are Bayesian Neural Network Posteriors Really Like?](https://arxiv.org/abs/2104.14421)|Yee Whye Teh|
-|16/2/2022|BAX, InfoBAX, and Applications to Experimental Design and Reinforcement Learning|Willie Neiswanger (Stanford)|
+|16/2/2022|BAX, InfoBAX, and Applications to Experimental Design and Reinforcement Learning|Willie Neiswanger (Stanford) <be>([recording](https://zoom.us/rec/share/kGp7T_ynOAdVnpoCRYCrnCYhuAivlO6Qw9rGBHlGXOVFmJVRqvJvQMPP9SgBDiAu.P-qloGS_P644cD1n), password: 4MX64%Ca)|
 
 ## 2021
 | Date| Presentation | Speakers/notes | 
