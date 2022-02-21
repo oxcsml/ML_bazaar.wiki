@@ -10,7 +10,7 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
 | 04/03/2022 | Robert Hu | TBA || 
-| 25/02/2022 | Zhongyi Hu | TBA || 
+| 25/02/2022 | Zhongyi Hu | Constraint-Based Causal Discovery using Partial Ancestral Graphs in the presence of Cycles |[Mooij and Claassen (2020)](http://proceedings.mlr.press/v124/m-mooij20a/m-mooij20a.pdf)| 
 | 18/02/2022 | Xi Lin | Combining Randomized and Observational Studies |[Rosenman et al. (2018)](https://arxiv.org/abs/1804.07863) [Kallus et al. (2018)](https://arxiv.org/pdf/1810.11646.pdf) [Peysakhovich and Lada (2016)](https://arxiv.org/pdf/1611.02385.pdf)| 
 | 11/02/2022 | Bruce Liu | Nonlinear IV Estimation for Mendelian Randomization | [Staley and Burgess (2017)](https://onlinelibrary.wiley.com/doi/full/10.1002/gepi.22041), [Sun et al. (2019)](https://www.bmj.com/content/364/bmj.l1042.full) |
 | 04/02/2022 | Robin Evans | Causal Survival Analysis | [Keogh et al. (2021)](https://onlinelibrary.wiley.com/doi/epdf/10.1002/bimj.202000040) | 
