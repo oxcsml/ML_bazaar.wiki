@@ -27,11 +27,12 @@ Tsars: Yee Whye, Sheh
 || **Hilary** || |
 26/01/2022 | Mrinank Sharma | Self-Love |
 02/02/2022 | Yuyang Shi | Making of the 2008 Olympics opening ceremony
+09/02/2022 | Desi Ivanova | How bad is plastic?
+16/02/2022 | Robert Hu | The history and relationship between Sweden, Denmark and Norway
+23/02/2022 | Jin Xu | Chinese Movie Recommendations
+
 
 ### Next up:
-* Desi Ivanova
-* Robert Hu
-* Jin Xu
 * Emile Mathieu
 * Cong Lu
 * Andrew Campbell
