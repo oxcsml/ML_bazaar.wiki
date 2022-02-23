@@ -67,9 +67,9 @@ Guidance: half hour research presentation. This can be on a paper/topic one find
 || **2021-2022** || |
 || **Hilary** || |
 16/02/2022 | Emile Mathieu | Normalizing Flows on Manifolds 
+23/02/2022 | Nic Fishman | FFCV: Fast Forward Computer Vision 
 
 Next up: 
-* Nic Fishman
 * Mrinank Sharma
 * Joe Benton
 * Andrew Campbell
