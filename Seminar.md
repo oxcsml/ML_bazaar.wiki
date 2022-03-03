@@ -20,7 +20,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 18 Feb 2022 | 4pm | large lecture theatre and zoom | Lionel Riou-Durand | Metropolis Adjusted Underdamped Langevin Trajectories: a robust alternative to Hamiltonian Monte-Carlo |
 | 25 Feb 2022 | 4pm | large lecture theatre and zoom | Konstantinos Zygalakis | Connection Between Optimization and Sampling Algorithms |
 | 4 Mar 2022 | | | (Florence Nightingale Lecture) | |
-| 11 Mar 2022 | 4pm | zoom | Guodong Zhang | |
+| 11 Mar 2022 | 4pm | zoom | Guodong Zhang | Training Deep Neural Networks without Shortcuts |
 
 # Talks for Michaelmas Term 2021
 
