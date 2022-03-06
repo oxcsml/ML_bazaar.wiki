@@ -17,6 +17,10 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 6 May 2022 | 3:30pm |  |  |  |
 | 13 May 2022 | 3:30pm |  |  |  |
 | 20 May 2022 | |  | (Oxford Maths and Stats Colloquium) |  |
+| 27 May 2022 | 3:30pm |  |  |  |
+| 3 Jun 2022 | 3:30pm |  |  |  |
+| 10 Jun 2022 | 3:30pm |  |  |  |
+| 17 Jun 2022 | 3:30pm |  |  |  |
 
 # Talks for Hilary Term 2022
 
