@@ -14,6 +14,9 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
 | 29 Apr 2022 | 3:30pm |  |  |  |
+| 6 May 2022 | 3:30pm |  |  |  |
+| 13 May 2022 | 3:30pm |  |  |  |
+| 20 May 2022 | 3:30pm |  | (Oxford Maths and Stats Colloquium) |  |
 
 # Talks for Hilary Term 2022
 
