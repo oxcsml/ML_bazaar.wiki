@@ -2,7 +2,7 @@
 
 Join our mailing list by sending a blank email to oxcsml-public+subscribe@googlegroups.com.
 
-* Time: Fridays at 4 p.m. UTC
+* Time: Fridays at 3:30 p.m. UTC
 * Venue: Large Lecture Theatre (and/or Zoom), 24 St Giles
 * Current Organisers: Gonzalo Mena, Jun Yang.
 * Contact: oxcsml-public+owner@googlegroups.com
@@ -14,13 +14,13 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
 | 29 Apr 2022 | 3:30pm |  |  |  |
-| 6 May 2022 | 3:30pm |  |  |  |
-| 13 May 2022 | 3:30pm |  |  |  |
+| 6 May 2022 |  |  |  |  |
+| 13 May 2022 |  |  |  |  |
 | 20 May 2022 | |  | (Oxford Maths and Stats Colloquium) |  |
-| 27 May 2022 | 3:30pm |  |  |  |
-| 3 Jun 2022 | 3:30pm |  |  |  |
-| 10 Jun 2022 | 3:30pm |  |  |  |
-| 17 Jun 2022 | 3:30pm |  |  |  |
+| 27 May 2022 |  |  |  |  |
+| 3 Jun 2022 |  |  |  |  |
+| 10 Jun 2022 |  |  |  |  |
+| 17 Jun 2022 |  |  |  |  |
 
 # Talks for Hilary Term 2022
 
