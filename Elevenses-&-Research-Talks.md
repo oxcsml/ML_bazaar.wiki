@@ -30,10 +30,11 @@ Tsars: Yee Whye, Sheh
 09/02/2022 | Desi Ivanova | How bad is plastic?
 16/02/2022 | Robert Hu | The history and relationship between Sweden, Denmark and Norway
 23/02/2022 | Jin Xu | Chinese Movie Recommendations
+02/03/2022 | Stuart McRobert | Compute Servers
+09/03/2022 | Emile Mathieu | Cycling in Oxford
 
 
 ### Next up:
-* Emile Mathieu
 * Cong Lu
 * Andrew Campbell
 * Muhammad Faaiz Taufiq
