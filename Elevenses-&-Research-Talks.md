@@ -69,10 +69,10 @@ Guidance: half hour research presentation. This can be on a paper/topic one find
 || **Hilary** || |
 16/02/2022 | Emile Mathieu | Normalizing Flows on Manifolds 
 23/02/2022 | Nic Fishman | FFCV: Fast Forward Computer Vision 
+02/03/2022 | Mrinank Sharma | Bootstrap your own latent
+09/03/2022 | Joe Benton | Denoising Diffusion Models on Arbitrary State Spaces
 
 Next up: 
-* Mrinank Sharma
-* Joe Benton
 * Andrew Campbell
 * Chris Williams
 * Alex Bunamarginean
