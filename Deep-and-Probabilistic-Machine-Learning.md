@@ -7,14 +7,22 @@ Organisers: Yee Whye Teh
 
 | Date| Presentation | Speakers/notes |
 |---|---|---| 
+|9/3/2022|Denoising Diffusion Models on Arbitrary State Spaces|Joe Benton ([slides](https://docs.google.com/presentation/d/1wfls-dvuhpJAFG7kUxJ1HYBgrd-tVRLv616DbftWPks/edit))|
+|2/3/2022|Bootstrap your own latent|Mrinank Sharma|
+|23/2/2022|[FFCV](https://github.com/libffcv/ffcv)|Nic Fishman([slides](https://docs.google.com/presentation/d/1sLmg9xJ1CjUNGWqg3h11ZMhw7ZAonpXH5849XFo6j1Q/edit?usp=sharing))|
 |16/2/2022|Normalizing flows on manifolds|Emile Mathieu ([slides](https://docs.google.com/presentation/d/186Xc0Pgn0FWTQD5cOgKXi1QoqDp9mf9Ao3u-zQqMKs4/edit?usp=sharing))|
+
+
 
 ### Afternoon Research Talk
 
 | Date| Presentation | Speakers/notes | 
 |---|---|---|
-|9/2/2022|[What Are Bayesian Neural Network Posteriors Really Like?](https://arxiv.org/abs/2104.14421)|Yee Whye Teh|
+|9/3/2022|[On the Role of Neural Collapse in Transfer Learning](https://arxiv.org/abs/2112.15121)|Tomer Galanti|
+|2/3/2022|DiffusionNet and Graph Neural Diffusion|Michael Hutchinson and Emile Mathieu([recording](https://zoom.us/rec/share/0MlvicdPyu9zcPEnOQJf7TMCBlN1jZINpxFrqd_aX0VycbQEYOVmKhZWeYSiR219.NqPW9c-3HdCSPpe7), passcode: DRdDcn1^)|
+|23/2/2022|Neural Collapse|Bobby He and Bryn Elesedy([slides](https://docs.google.com/presentation/d/1SQzw1B1l7-2NNiou5TbDK9BkHlqjI2fXOPpdQEGSyd0/edit))|
 |16/2/2022|BAX, InfoBAX, and Applications to Experimental Design and Reinforcement Learning|Willie Neiswanger (Stanford) <be>([recording](https://zoom.us/rec/share/kGp7T_ynOAdVnpoCRYCrnCYhuAivlO6Qw9rGBHlGXOVFmJVRqvJvQMPP9SgBDiAu.P-qloGS_P644cD1n), password: 4MX64%Ca)|
+|9/2/2022|[What Are Bayesian Neural Network Posteriors Really Like?](https://arxiv.org/abs/2104.14421)|Yee Whye Teh|
 
 ## 2021
 | Date| Presentation | Speakers/notes | 
