@@ -9,7 +9,7 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
-| 18/02/2022 | Jake Fawkes | TBA | |
+| 18/02/2022 | Jake Fawkes | Foundations of Structural Causal Models with Cycles and Latent Variables|(https://arxiv.org/pdf/1611.06221.pdf)|
 | 11/03/2022 | Bohao Yao | Hierachy of identifiability in linear SEMs| [Yao & Evans (2021)](https://arxiv.org/pdf/1911.12754.pdf), [Foygel et al. (2012)](https://arxiv.org/pdf/1107.5552.pdf),[Foygel et al. (2022)](https://arxiv.org/abs/2201.04457),  [Drton et al. (2011) ](https://arxiv.org/abs/2201.04457) |
 | 04/03/2022 | Robert Hu | End-to-End Causality | [Gruber and van der Laan (2009)](https://biostats.bepress.com/ucbbiostat/paper252/), [Geffner et al. (2022)](https://arxiv.org/pdf/2202.02195.pdf) | 
 | 25/02/2022 | Zhongyi Hu | Constraint-Based Causal Discovery using Partial Ancestral Graphs in the presence of Cycles |[Mooij and Claassen (2020)](http://proceedings.mlr.press/v124/m-mooij20a/m-mooij20a.pdf)| 
