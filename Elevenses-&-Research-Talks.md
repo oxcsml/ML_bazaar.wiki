@@ -37,21 +37,27 @@ Tsars: Yee Whye, Sheh
 ### Next up:
 * Cong Lu
 * Andrew Campbell
+* Ziz compute resources meeting
 * Muhammad Faaiz Taufiq
 * Tyler Farghly
 * Bryn Elesedy
+* Ziz compute resources meeting
 * Michael Hutchinson
 * Guneet Singh Dhillon
 * Ning Miao
+* Ziz compute resources meeting
 * Eduard Oravkin
 * Leo Klarner
 * Sheheryar Zaidi
+* Ziz compute resources meeting
 * Christopher Policastro
 * Joe Benton
 * Amitis Shidani 
+* Ziz compute resources meeting
 * Chris Williams
 * Freddie Bickford-Smith
 * Alex Bunamarginean
+* Ziz compute resources meeting
 * Jean-Francois Ton
 * Adam Golinski
 
