@@ -9,7 +9,7 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 
 | Date           | Presenter   | Title                  | Link |
 |----------------|-------------|------------------------|-----------|
-| 01/04/2022 |Faaiz Taufiq|TBA|
+| 01/04/2022 |Faaiz Taufiq|Near-Optimal Reinforcement Learning in Dynamic Treatment Regimes|[Zhang and Bareinboim (2019)](https://papers.nips.cc/paper/2019/file/8252831b9fce7a49421e622c14ce0f65-Paper.pdf)
 | 25/02/2022 |Break||
 | 18/02/2022 | Jake Fawkes | Foundations of Structural Causal Models with Cycles and Latent Variables|(https://arxiv.org/pdf/1611.06221.pdf)|
 | 11/03/2022 | Bohao Yao | Hierachy of identifiability in linear SEMs| [Yao & Evans (2021)](https://arxiv.org/pdf/1911.12754.pdf), [Foygel et al. (2012)](https://arxiv.org/pdf/1107.5552.pdf),[Foygel et al. (2022)](https://arxiv.org/abs/2201.04457),  [Drton et al. (2011) ](https://arxiv.org/abs/2201.04457) |
