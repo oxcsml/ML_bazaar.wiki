@@ -32,12 +32,12 @@ Tsars: Yee Whye, Sheh
 23/02/2022 | Jin Xu | Chinese Movie Recommendations
 02/03/2022 | Stuart McRobert | Compute Servers
 09/03/2022 | Emile Mathieu | Cycling in Oxford
+16/03/2022 | Cong Lu | How do things grow?
+23/03/2022 | Andrew Campbell | How It's Made
+30/03/2022 | Ziz compute resources meeting | 
 
 
 ### Next up:
-* Cong Lu
-* Andrew Campbell
-* Ziz compute resources meeting
 * Muhammad Faaiz Taufiq
 * Tyler Farghly
 * Bryn Elesedy
