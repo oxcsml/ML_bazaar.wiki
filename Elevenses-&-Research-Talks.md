@@ -77,13 +77,14 @@ Guidance: half hour research presentation. This can be on a paper/topic one find
 23/02/2022 | Nic Fishman | FFCV: Fast Forward Computer Vision 
 02/03/2022 | Mrinank Sharma | Bootstrap your own latent
 09/03/2022 | Joe Benton | Denoising Diffusion Models on Arbitrary State Spaces
+16/03/2022 | Andrew Campbell | Strange Behaviour of Generative Models
+23/03/2022 | Jin Xu | Latent SDEs and Infinitely Deep BNNs
+30/03/2022 | Chris Williams | Diffusions and Deep BSDE
+
 
 Next up: 
-* Andrew Campbell
 * Chris Williams
 * Alex Bunamarginean
-* Jean-Francois Ton
-* Jin Xu
 * Arni Gunnarsson
 * Muhammad Faaiz Taufiq
 * Ning Miao
