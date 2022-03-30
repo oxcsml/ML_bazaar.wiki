@@ -83,7 +83,6 @@ Guidance: half hour research presentation. This can be on a paper/topic one find
 
 
 Next up: 
-* Chris Williams
 * Alex Bunamarginean
 * Arni Gunnarsson
 * Muhammad Faaiz Taufiq
