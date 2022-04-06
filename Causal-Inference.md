@@ -9,6 +9,8 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 
 | Date           | Presenter   | Title                  | Link | Files
 |----------------|-------------|------------------------|-----------|-----|
+| 15/04/2022 |Break||
+| 08/04/2022 |Break||
 | 01/04/2022 |Faaiz Taufiq|Near-Optimal Reinforcement Learning in Dynamic Treatment Regimes|[Zhang and Bareinboim (2019)](https://papers.nips.cc/paper/2019/file/8252831b9fce7a49421e622c14ce0f65-Paper.pdf)|[Recording](https://unioxfordnexus-my.sharepoint.com/:v:/r/personal/scro4203_ox_ac_uk/Documents/Recordings/Causal%20Inference%20Reading%20Group-20220401_100437-Meeting%20Recording.mp4?csf=1&web=1&e=fKIQ1S)
 | 25/02/2022 |Break||
 | 18/02/2022 | Jake Fawkes | Foundations of Structural Causal Models with Cycles and Latent Variables|(https://arxiv.org/pdf/1611.06221.pdf)|
