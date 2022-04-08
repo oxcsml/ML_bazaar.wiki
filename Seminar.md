@@ -13,6 +13,7 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
+| 15 Apr 2022 | 4:30pm | Zoom | Geoffrey Schiebinger  | Towards a mathematical theory of development |
 | 29 Apr 2022 | 3:30pm |  |  |  |
 | 6 May 2022 |  |  |  |  |
 | 13 May 2022 |  |  |  |  |
