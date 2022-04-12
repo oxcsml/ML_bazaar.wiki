@@ -85,6 +85,7 @@ Guidance: half hour research presentation. This can be on a paper/topic one find
 Next up: 
 * Alex Bunamarginean
 * Arni Gunnarsson
+* Krunoslav Lehman Pavasovic
 * Muhammad Faaiz Taufiq
 * Ning Miao
 * Christopher Policastro
