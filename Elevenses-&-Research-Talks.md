@@ -39,8 +39,8 @@ Tsars: Yee Whye, Sheh
 
 ### Next up:
 * Muhammad Faaiz Taufiq
-* Tyler Farghly
 * Bryn Elesedy
+* Tyler Farghly
 * Ziz compute resources meeting
 * Michael Hutchinson
 * Guneet Singh Dhillon
