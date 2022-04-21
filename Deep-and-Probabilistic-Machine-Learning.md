@@ -7,6 +7,10 @@ Organisers: Yee Whye Teh
 
 | Date| Presentation | Speakers/notes |
 |---|---|---| 
+|6/4/2022|Implicit regularization in (stochastic) gradient descent|Alex Buna-Marginean|
+|30/3/2022|Diffusions and Deep BSDE|Chris WIlliams ([recording](https://zoom.us/rec/share/IFHNQD3AFEZ8kWl4Grd2gPlbSCWIXyQsBuuN1O9n4aYbYEnrdrupOboNlPyYEjcI.4YzwSIcfjjppUR0S), passcode: bnF0!@!*) |
+|23/3/2022|Latent SDEs and Infinitely Deep BNNs|Jin Xu ([slides](https://docs.google.com/presentation/d/1FvD5y0Vyrtdo01w0R812UFM2Ch427FH5cscBwXb9jPg/edit?usp=sharing)) |
+|16/3/2022|Strange Behaviour of Deep Generative Models|Andrew Campbell |
 |9/3/2022|Denoising Diffusion Models on Arbitrary State Spaces|Joe Benton ([slides](https://docs.google.com/presentation/d/1wfls-dvuhpJAFG7kUxJ1HYBgrd-tVRLv616DbftWPks/edit))|
 |2/3/2022|Bootstrap your own latent|Mrinank Sharma|
 |23/2/2022|[FFCV](https://github.com/libffcv/ffcv)|Nic Fishman([slides](https://docs.google.com/presentation/d/1sLmg9xJ1CjUNGWqg3h11ZMhw7ZAonpXH5849XFo6j1Q/edit?usp=sharing))|
@@ -18,6 +22,11 @@ Organisers: Yee Whye Teh
 
 | Date| Presentation | Speakers/notes | 
 |---|---|---|
+|20/4/2022|Tuning GPT-3 on a Single GPU via Zero-Shot Hyperparameter Transfer|Greg Yang ([slides](https://oxcsml.slack.com/files/UP92MEN0P/F03CYGAHDEU/tp5_oxford_talk.pdf) and [recording](https://zoom.us/rec/share/_9GTE4lcratiQ99WQqLI_kK0LXfmsp7UJNbgIhnmcze1bnJm_ATlSdLLnGrX-Uqy.yfQAR6TkTYXlvnYo), Passcode: zT#?Nsa1)|
+|6/4/2022|[PDO-eConvs: Partial Differential Operator Based Equivariant Convolutions](https://arxiv.org/abs/2007.10408) and [Steerable Partial Differential Operators for Equivariant Neural Networks](https://arxiv.org/abs/2106.10163)|Jin Xu and Ning Miao ([slides](https://docs.google.com/presentation/d/1JXpH-XGWZ_TM76pFdoo14K1k5Sh4y3TA6fm11edXdRc/edit?usp=sharing))|
+|30/3/2022|[Learning Differential Equations that are Easy to Solve](https://arxiv.org/abs/2007.04504)|Desi Ivanova|
+|23/3/2022|[Benign Overfitting without Linearity: Neural Network Classifiers Trained by Gradient Descent for Noisy Linear Data](https://arxiv.org/abs/2202.05928)|Spencer Frei|
+|16/3/2022|[Wide Mean-Field Bayesian Neural Networks Ignore the Data](https://arxiv.org/abs/2202.11670)|Mrinank Sharma|
 |9/3/2022|[On the Role of Neural Collapse in Transfer Learning](https://arxiv.org/abs/2112.15121)|Tomer Galanti|
 |2/3/2022|DiffusionNet and Graph Neural Diffusion|Michael Hutchinson and Emile Mathieu([recording](https://zoom.us/rec/share/0MlvicdPyu9zcPEnOQJf7TMCBlN1jZINpxFrqd_aX0VycbQEYOVmKhZWeYSiR219.NqPW9c-3HdCSPpe7), passcode: DRdDcn1^)|
 |23/2/2022|Neural Collapse|Bobby He and Bryn Elesedy([slides](https://docs.google.com/presentation/d/1SQzw1B1l7-2NNiou5TbDK9BkHlqjI2fXOPpdQEGSyd0/edit))|
