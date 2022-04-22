@@ -21,7 +21,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 27 May 2022 |  |  |  |  |
 | 3 Jun 2022 |  |  |  |  |
 | 10 Jun 2022 |  |  | (Fridays@4 Maths Meets Stats) |  |
-| 17 Jun 2022 |  |  |  |  |
+| 17 Jun 2022 |  |  | Cecilia Balocchi  |  |
 
 # Talks for Hilary Term 2022
 
