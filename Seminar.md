@@ -18,11 +18,11 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 6 May 2022 |  |  |  |  |
 | 13 May 2022 |  |  |  |  |
 | 20 May 2022 | |  | (Oxford Maths and Stats Colloquium) |  |
-| 27 May 2022 |  |  |  |  |
-| 3 Jun 2022 |  |  |  |  |
+| 27 May 2022 |  |  | Saif |  |
+| 3 Jun 2022 |  |  | Badr-Eddine |  |
 | 10 Jun 2022 |  |  | (Fridays@4 Maths Meets Stats) |  |
 | 17 Jun 2022 |  |  | Cecilia Balocchi  |  |
-
+| 24 Jun 2022 |  |  | Elizaveta Semenova |  |
 # Talks for Hilary Term 2022
 
 Date | Time |           Location   | Speaker |  Topic                  |
