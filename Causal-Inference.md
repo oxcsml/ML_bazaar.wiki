@@ -9,6 +9,7 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 
 | Date           | Presenter   | Title                  | Link | Files
 |----------------|-------------|------------------------|-----------|-----|
+| 29/04/2022 |Xi Lin|Bespoke Instrumental Variables|[Richardson and Tchetgen Tchetgen](https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwab288/6460645?login=true)||
 | 22/04/2022 |Break||
 | 15/04/2022 |Break||
 | 08/04/2022 |Break||
