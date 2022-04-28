@@ -10,7 +10,7 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 | Date           | Presenter   | Title                  | Link | Files
 |----------------|-------------|------------------------|-----------|-----|
 | 06/05/2022 |Frank Windmeijer|Proximal Learning|
-| 29/04/2022 |Xi Lin|Bespoke Instrumental Variables|[Richardson and Tchetgen Tchetgen (2021)](https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwab288/6460645?login=true), [Dukes et.al.(2022)] (https://arxiv.org/abs/2204.04119)||
+| 29/04/2022 |Xi Lin|Bespoke Instrumental Variables|[Richardson and Tchetgen Tchetgen (2021)](https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwab288/6460645?login=true), [Dukes et.al.(2022)](https://arxiv.org/abs/2204.04119)||
 | 22/04/2022 |Break||
 | 15/04/2022 |Break||
 | 08/04/2022 |Break||
