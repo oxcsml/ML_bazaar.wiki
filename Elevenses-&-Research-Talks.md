@@ -35,30 +35,33 @@ Tsars: Yee Whye, Sheh
 16/03/2022 | Cong Lu | How do things grow?
 23/03/2022 | Andrew Campbell | How It's Made
 30/03/2022 | Ziz compute resources meeting | 
+06/04/2022 | Muhammad Faaiz Taufiq | Quadriga - an unsolved mystery of the crypto world
+13/04/2022 | _Easter Break_ | 
+20/04/2022 | _Easter Break_ | 
+27/04/2022 | Ziz compute resources meeting | 
 
 
 ### Next up:
-* Muhammad Faaiz Taufiq
 * Bryn Elesedy
 * Tyler Farghly
-* Ziz compute resources meeting
 * Michael Hutchinson
+* Ziz compute resources meeting
 * Guneet Singh Dhillon
 * Ning Miao
-* Ziz compute resources meeting
 * Eduard Oravkin
+* Ziz compute resources meeting
 * Leo Klarner
 * Sheheryar Zaidi
-* Ziz compute resources meeting
 * Christopher Policastro
+* Ziz compute resources meeting
 * Joe Benton
 * Amitis Shidani 
-* Ziz compute resources meeting
 * Chris Williams
+* Ziz compute resources meeting
 * Freddie Bickford-Smith
 * Alex Bunamarginean
-* Ziz compute resources meeting
 * Jean-Francois Ton
+* Ziz compute resources meeting
 * Adam Golinski
 
 # Research talks
@@ -80,12 +83,13 @@ Guidance: half hour research presentation. This can be on a paper/topic one find
 16/03/2022 | Andrew Campbell | Strange Behaviour of Generative Models
 23/03/2022 | Jin Xu | Latent SDEs and Infinitely Deep BNNs
 30/03/2022 | Chris Williams | Diffusions and Deep BSDE
-
+06/04/2022 | Alex Bunamarginean | Implicit regularization in (stochastic) gradient descent
+13/04/2022 | _Easter Break_ | 
+20/04/2022 | _Easter Break_ | 
+27/04/2022 | Krunoslav Lehman Pavasovic | Bayesian deep learning: the “cold posterior” effect
 
 Next up: 
-* Alex Bunamarginean
 * Arni Gunnarsson
-* Krunoslav Lehman Pavasovic
 * Muhammad Faaiz Taufiq
 * Ning Miao
 * Christopher Policastro
