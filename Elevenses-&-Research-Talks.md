@@ -90,7 +90,6 @@ Guidance: half hour research presentation. This can be on a paper/topic one find
 
 Next up: 
 * Arni Gunnarsson
-* Muhammad Faaiz Taufiq
 * Ning Miao
 * Christopher Policastro
 * Tyler Farghly
@@ -111,6 +110,7 @@ Next up:
 * Bobby He
 * Robert Hu
 * Desi Ivanova
+* Muhammad Faaiz Taufiq
 
 
 ## Past Elevenses presentations:
