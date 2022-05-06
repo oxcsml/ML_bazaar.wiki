@@ -9,8 +9,8 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 
 | Date           | Presenter   | Title                  | Link | Files
 |----------------|-------------|------------------------|-----------|-----|
-| 06/05/2022 |Frank Windmeijer|Proximal Learning|
-| 29/04/2022 |Xi Lin|Bespoke Instrumental Variables|[Richardson and Tchetgen Tchetgen (2021)](https://academic.oup.com/aje/advance-article)|[Recordings](https://unioxfordnexus-my.sharepoint.com/personal/scro4203_ox_ac_uk/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fscro4203%5Fox%5Fac%5Fuk%2FDocuments%2FRecordings%2FCausal%20Inference%20Reading%20Group%2D20220429%5F100358%2DMeeting%20Recording%2Emp4&parent=%2Fpersonal%2Fscro4203%5Fox%5Fac%5Fuk%2FDocuments%2FRecordings&ga=1)
+| 06/05/2022 |Frank Windmeijer|Proximal Learning||[Recording](https://unioxfordnexus-my.sharepoint.com/personal/scro4203_ox_ac_uk/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fscro4203%5Fox%5Fac%5Fuk%2FDocuments%2FRecordings%2FCausal%20Inference%20Reading%20Group%2D20220506%5F100431%2DMeeting%20Recording%2Emp4&parent=%2Fpersonal%2Fscro4203%5Fox%5Fac%5Fuk%2FDocuments%2FRecordings&ga=1)
+| 29/04/2022 |Xi Lin|Bespoke Instrumental Variables|[Richardson and Tchetgen Tchetgen (2021)](https://academic.oup.com/aje/advance-article)|[Recording](https://unioxfordnexus-my.sharepoint.com/personal/scro4203_ox_ac_uk/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fscro4203%5Fox%5Fac%5Fuk%2FDocuments%2FRecordings%2FCausal%20Inference%20Reading%20Group%2D20220429%5F100358%2DMeeting%20Recording%2Emp4&parent=%2Fpersonal%2Fscro4203%5Fox%5Fac%5Fuk%2FDocuments%2FRecordings&ga=1)
 
 
 ## Schedule HT 2022
