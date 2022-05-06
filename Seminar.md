@@ -3,7 +3,7 @@
 Join our mailing list by sending a blank email to oxcsml-public+subscribe@googlegroups.com.
 
 * Time: Fridays at 3:30 p.m. UTC
-* Venue: Small Lecture Theatre (and/or Zoom), 24 St Giles
+* Venue: Large Lecture Theatre (and/or Zoom), 24 St Giles
 * Current Organisers: Gonzalo Mena, Jun Yang.
 * Contact: oxcsml-public+owner@googlegroups.com
 * Calendar: [web](https://calendar.google.com/calendar/embed?src=jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com&ctz=Europe/London) || [iCal](https://calendar.google.com/calendar/ical/jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com/public/basic.ics)
@@ -16,12 +16,12 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 15 Apr 2022 | 4:30pm | Zoom | Geoffrey Schiebinger  | Towards a mathematical theory of development |
 | 29 Apr 2022 | |  | (cancelled) |  |
 | 6 May 2022 | 3:30pm | small lecture theatre and Zoom | Siyuan Guo |  |
-| 13 May 2022 |  |  | Xin T. Tong |  |
+| 13 May 2022 |  | Zoom | Xin T. Tong |  |
 | 20 May 2022 | |  | (Oxford Maths and Stats Colloquium) |  |
-| 27 May 2022 |  |  | Saif |  |
+| 27 May 2022 |  | (TBA) | Saif |  |
 | 3 Jun 2022 |  |  | Badr-Eddine |  |
 | 10 Jun 2022 |  |  | (Fridays@4 Maths Meets Stats) |  |
-| 17 Jun 2022 |  |  | Cecilia Balocchi  |  |
+| 17 Jun 2022 |  | (TBA) | Cecilia Balocchi  |  |
 | 24 Jun 2022 |  |  | Elizaveta Semenova |  |
 # Talks for Hilary Term 2022
 
