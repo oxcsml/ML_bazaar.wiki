@@ -5,18 +5,21 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 * **Time**: every Friday **10:00-11:00 GMT** (unless specified)
 * **Location**: Zoom (contact organizers for a link). 
 
-## Schedule HT 2022
+## Schedule TT 2022
 
 | Date           | Presenter   | Title                  | Link | Files
 |----------------|-------------|------------------------|-----------|-----|
 | 06/05/2022 |Frank Windmeijer|Proximal Learning|
-| 29/04/2022 |Xi Lin|Bespoke Instrumental Variables|[Richardson and Tchetgen Tchetgen (2021)](https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwab288/6460645?login=true), [Dukes et.al.(2022)](https://arxiv.org/abs/2204.04119)||
-| 22/04/2022 |Break||
-| 15/04/2022 |Break||
-| 08/04/2022 |Break||
+| 29/04/2022 |Xi Lin|Bespoke Instrumental Variables|[Richardson and Tchetgen Tchetgen (2021)](https://academic.oup.com/aje/advance-article)
+
+
+## Schedule HT 2022
+
+| Date           | Presenter   | Title                  | Link | Files
+|----------------|-------------|------------------------|-----------|-----|
 | 01/04/2022 |Faaiz Taufiq|Near-Optimal Reinforcement Learning in Dynamic Treatment Regimes|[Zhang and Bareinboim (2019)](https://papers.nips.cc/paper/2019/file/8252831b9fce7a49421e622c14ce0f65-Paper.pdf)|[Recording](https://unioxfordnexus-my.sharepoint.com/:v:/r/personal/scro4203_ox_ac_uk/Documents/Recordings/Causal%20Inference%20Reading%20Group-20220401_100437-Meeting%20Recording.mp4?csf=1&web=1&e=fKIQ1S)
-| 25/02/2022 |Break||
-| 18/02/2022 | Jake Fawkes | Foundations of Structural Causal Models with Cycles and Latent Variables|(https://arxiv.org/pdf/1611.06221.pdf)|
+| 25/03/2022 |Break||
+| 18/03/2022 | Jake Fawkes | Foundations of Structural Causal Models with Cycles and Latent Variables|(https://arxiv.org/pdf/1611.06221.pdf)|
 | 11/03/2022 | Bohao Yao | Hierachy of identifiability in linear SEMs| [Yao & Evans (2021)](https://arxiv.org/pdf/1911.12754.pdf), [Foygel et al. (2012)](https://arxiv.org/pdf/1107.5552.pdf),[Foygel et al. (2022)](https://arxiv.org/abs/2201.04457),  [Drton et al. (2011) ](https://arxiv.org/abs/2201.04457) |
 | 04/03/2022 | Robert Hu | End-to-End Causality | [Gruber and van der Laan (2009)](https://biostats.bepress.com/ucbbiostat/paper252/), [Geffner et al. (2022)](https://arxiv.org/pdf/2202.02195.pdf) | 
 | 25/02/2022 | Zhongyi Hu | Constraint-Based Causal Discovery using Partial Ancestral Graphs in the presence of Cycles |[Mooij and Claassen (2020)](http://proceedings.mlr.press/v124/m-mooij20a/m-mooij20a.pdf)| 
