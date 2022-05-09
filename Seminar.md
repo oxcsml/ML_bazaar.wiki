@@ -15,7 +15,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
 | 15 Apr 2022 | 4:30pm | Zoom | Geoffrey Schiebinger  | Towards a mathematical theory of development |
 | 29 Apr 2022 | |  | (cancelled) |  |
-| 6 May 2022 | 3:30pm | small lecture theatre and Zoom | Siyuan Guo |  |
+| 6 May 2022 | 3:30pm | large lecture theatre and Zoom | Siyuan Guo |  |
 | 13 May 2022 |  | Zoom | Xin T. Tong |  |
 | 20 May 2022 | |  | (Oxford Maths and Stats Colloquium) |  |
 | 27 May 2022 |  | (TBA) | Saif |  |
