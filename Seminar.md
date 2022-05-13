@@ -18,10 +18,10 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 6 May 2022 | 3:30pm | large lecture theatre and Zoom | Siyuan Guo |  |
 | 13 May 2022 |  | Zoom | Xin T. Tong |  |
 | 20 May 2022 | |  | (Oxford Maths and Stats Colloquium) |  |
-| 27 May 2022 |  | (TBA) | Saif |  |
-| 3 Jun 2022 |  |  | Badr-Eddine |  |
+| 27 May 2022 |  | (TBA) | Saifuddin Syed|  |
+| 3 Jun 2022 |  |  | Badr-Eddine Chérief-Abdellatif |  |
 | 10 Jun 2022 |  |  | (Fridays@4 Maths Meets Stats) |  |
-| 17 Jun 2022 |  | (TBA) | Cecilia Balocchi  |  |
+| 22 Jun 2022 |  | (TBA) | Cecilia Balocchi  |  |
 | 24 Jun 2022 |  |  | Elizaveta Semenova |  |
 # Talks for Hilary Term 2022
 
