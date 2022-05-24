@@ -9,8 +9,7 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 
 | Date           | Presenter   | Title                  | Link | Files
 |----------------|-------------|------------------------|-----------|-----|
-| 10/06/2022|Yiqi Lin|On the instrumental variable estimation with potentially
-many (weak) and some invalid instruments||
+| 10/06/2022|Yiqi Lin|On the instrumental variable estimation with potentially many (weak) and some invalid instruments||
 | 03/06/2022|Break|||
 | 27/05/2022 |Robin Evans|Inflation Technique for Causal Inference|[Wolfe et.al.(2016)](https://arxiv.org/abs/1609.00672),[Navascues and Wolfe (2017)](https://arxiv.org/abs/1707.06476)|
 | 20/05/2022 |Oscar Clivio|Neural Score Matching for High-Dimensional Causal Inference|[Clivio et.al. (2021)](https://arxiv.org/abs/2203.00554)|
