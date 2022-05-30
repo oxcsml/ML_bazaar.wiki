@@ -18,8 +18,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 6 May 2022 | 3:30pm | large lecture theatre and Zoom | Siyuan Guo | Causal de Finetti: On the Identification of Invariant Causal Structure in Exchangeable Data |
 | 13 May 2022 |  | Zoom | Xin T. Tong | Can Algorithms Collaborate? The Replica Exchange Method and Its Spectral Gap |
 | 20 May 2022 | |  | (Oxford Maths and Stats Colloquium) |  |
-| 27 May 2022 |  | small lecture theatre and Zoom | Saifuddin Syed| Non-reversible parallel tempering
- |
+| 27 May 2022 |  | small lecture theatre and Zoom | Saifuddin Syed| Non-reversible parallel tempering |
 | 3 Jun 2022 |  |  | Badr-Eddine Chérief-Abdellatif |  |
 | 10 Jun 2022 |  |  | (Fridays@4 Maths Meets Stats) |  |
 | 22 Jun 2022 |  | (TBA) | Cecilia Balocchi  |  |
