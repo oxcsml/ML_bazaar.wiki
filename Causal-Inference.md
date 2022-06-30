@@ -9,6 +9,9 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 
 | Date           | Presenter   | Title                  | Link | Files
 |----------------|-------------|------------------------|-----------|-----|
+| 08/07/2022|Break|||
+| 01/07/2022|Break|||
+| 24/06/2022|Break|||
 | 17/06/2022|Bruce Liu|Quantile Methods|[Chernozhukov and Hansen (2013)](https://www.annualreviews.org/doi/full/10.1146/annurev-economics-080511-110952)
 | 10/06/2022|Yiqi Lin|On the instrumental variable estimation with potentially many (weak) and some invalid instruments||
 | 03/06/2022|Break|||
