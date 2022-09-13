@@ -21,8 +21,8 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 27 May 2022 | 4pm | small lecture theatre and Zoom | Saifuddin Syed| Non-reversible parallel tempering |
 | 3 Jun 2022 |  |  | Badr-Eddine Chérief-Abdellatif |  |
 | 10 Jun 2022 |  |  | (Fridays@4 Maths Meets Stats) |  |
-| 22 Jun 2022 |  | (TBA) | Cecilia Balocchi  |  |
-| 24 Jun 2022 |  |  | Elizaveta Semenova |  |
+| 22 Jun 2022 |  | (TBA) | Cecilia Balocchi  | Bayesian Nonparametric Analysis of Spatial Variation with Discontinuities |
+| 24 Jun 2022 |  |  | Elizaveta Semenova | Encoding spatial priors with VAEs for geospatial modelling |
 # Talks for Hilary Term 2022
 
 Date | Time |           Location   | Speaker |  Topic                  |
