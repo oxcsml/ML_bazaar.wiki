@@ -5,13 +5,16 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 * **Time**: every Friday **10:00-11:00 GMT** (unless specified)
 * **Location**: Zoom (contact organizers for a link). 
 
+## Schedule MT 2022
+
+| Date           | Presenter   | Title                  | Link | Files
+|----------------|-------------|------------------------|-----------|-----|
+| 14/10/2022     | Robin Evans | Markov equivalence for margins of DAGs | [Hu and Evans (2020)](https://proceedings.mlr.press/v124/hu20a.html), [Claassen and Bucur (2022)](https://proceedings.mlr.press/v180/claassen22a.html), [Wienöbst et al. (2022)](https://proceedings.mlr.press/v180/wienobst22a.html) | |
+
 ## Schedule TT 2022
 
 | Date           | Presenter   | Title                  | Link | Files
 |----------------|-------------|------------------------|-----------|-----|
-| 08/07/2022|Break|||
-| 01/07/2022|Break|||
-| 24/06/2022|Break|||
 | 17/06/2022|Bruce Liu|Quantile Methods|[Chernozhukov and Hansen (2013)](https://www.annualreviews.org/doi/full/10.1146/annurev-economics-080511-110952)
 | 10/06/2022|Yiqi Lin|On the instrumental variable estimation with potentially many (weak) and some invalid instruments||
 | 03/06/2022|Break|||
