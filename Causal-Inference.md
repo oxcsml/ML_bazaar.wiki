@@ -9,7 +9,7 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 
 | Date           | Presenter   | Title                  | Link | Files
 |----------------|-------------|------------------------|-----------|-----|
-| 14/10/2022     | Robin Evans | Markov equivalence for margins of DAGs | [Hu and Evans (2020)](https://proceedings.mlr.press/v124/hu20a.html), [Claassen and Bucur (2022)](https://proceedings.mlr.press/v180/claassen22a.html), [Wienöbst et al. (2022)](https://proceedings.mlr.press/v180/wienobst22a.html) | |
+| 14/10/2022     | Zhongyi Hu | Markov equivalence for margins of DAGs | [Hu and Evans (2020)](https://proceedings.mlr.press/v124/hu20a.html), [Claassen and Bucur (2022)](https://proceedings.mlr.press/v180/claassen22a.html), [Wienöbst et al. (2022)](https://proceedings.mlr.press/v180/wienobst22a.html) | |
 
 ## Schedule TT 2022
 
