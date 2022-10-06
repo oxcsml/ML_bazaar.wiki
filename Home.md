@@ -8,7 +8,7 @@ Most meetings at the Department of Statistics [St Giles' building](https://www.g
 ### Schedule
 Weekday | Time | Meeting|                           
 |-------|---------|-----------------|
-|Wednesdays |1200-1300| [[Elevenses & Research Talks]]| |
+|Wednesdays |1200-1300| [Elevenses & Research Talks](https://github.com/oxcsml/ML_bazaar/wiki/Elevenses-&-Research-Talks) | |
 |Wednesdays |1300-1400| [[Deep and Probabilistic Machine Learning]]  |
 |Fridays |1000-1100| [[Causal Inference]]  | 
 |Fridays (every other)| 1200-1330| [[Learning Theory and Statistical Optimization]] |
@@ -18,7 +18,7 @@ Other machine learning meetings across Oxford:
 * Deep Reinforcement Learning reading group (CS)
 * Robotics seminars (EngSci)
 
-Previously scheduled meetings
+Previously scheduled meetings:
 * [Symmetry and Invariance in ML](https://oxcsml.slack.com/archives/CTYEZ90PJ)
 * [[Bayesian Nonparametrics]]
 * [Differential Geometry](https://oxcsml.slack.com/archives/C01C4SLT30A)
