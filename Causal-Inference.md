@@ -3,12 +3,13 @@ In the causal inference reading group, we discuss papers and books related to ca
 Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 
 * **Time**: every Friday **10:00-11:00 GMT** (unless specified)
-* **Location**: Zoom (contact organizers for a link). 
+* **Location**: Teams (contact organizers for a link). 
 
 ## Schedule MT 2022
 
 | Date           | Presenter   | Title                  | Link | Files
 |----------------|-------------|------------------------|-----------|-----|
+| 21/10/2022     | Xi Lin     | TBA 
 | 14/10/2022     | Zhongyi Hu | Markov equivalence for margins of DAGs | [Hu and Evans (2020)](https://proceedings.mlr.press/v124/hu20a.html), [Claassen and Bucur (2022)](https://proceedings.mlr.press/v180/claassen22a.html), [Wienöbst et al. (2022)](https://proceedings.mlr.press/v180/wienobst22a.html) | |
 
 ## Schedule TT 2022
