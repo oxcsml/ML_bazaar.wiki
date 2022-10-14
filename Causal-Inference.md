@@ -9,6 +9,7 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 
 | Date           | Presenter   | Title                  | Link | Files
 |----------------|-------------|------------------------|-----------|-----|
+| 28/10/2022     | Yuchen Zhu (UCL)     | Causal Inference with Treatment Measurement Error: A Nonparametric Instrumental Variable Approach |[Zhu et.al. (2022)](https://arxiv.org/abs/2206.09186)
 | 21/10/2022     | Xi Lin     | TBA 
 | 14/10/2022     | Zhongyi Hu | Markov equivalence for margins of DAGs | [Hu and Evans (2020)](https://proceedings.mlr.press/v124/hu20a.html), [Claassen and Bucur (2022)](https://proceedings.mlr.press/v180/claassen22a.html), [Wienöbst et al. (2022)](https://proceedings.mlr.press/v180/wienobst22a.html) | |
 
