@@ -11,8 +11,8 @@ This term, the meetings will take place from 12:00-13:30 every second Friday. Th
 Date  | Speaker | Title
 ----- | ------- | ------
 28/10 | Carlo Alfano | Reinforcement learning: Theory of policy gradient methods
-11/11 | Eugenio Clerico | TBD (topic: PAC-Bayes)
-25/11 | Amitis Shidani | TBD (topic: Multi-armed bandits)
+11/11 | Eugenio Clerico | Transport inequalities and large deviations
+25/11 | Amitis Shidani | Stochastic bandits robust to adversarial corruptions
 09/12 | Tyler Farghly | Sampling with Langevin Monte Carlo: an analysis via convex optimization
 
 
