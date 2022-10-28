@@ -18,7 +18,7 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 
 | Date           | Presenter   | Title                  | Link | Files
 |----------------|-------------|------------------------|-----------|-----|
-| 17/06/2022|Bruce Liu|Quantile Methods|[Chernozhukov and Hansen (2013)](https://www.annualreviews.org/doi/full/10.1146/annurev-economics-080511-110952)
+| 17/06/2022|Bruce Liu|Quantile Methods|[Chernozhukov and Hansen (2013)](https://www.annualreviews.org/doi/full/10.1146/annurev-economics-080511-110952)|[Recording](https://unioxfordnexus-my.sharepoint.com/:v:/g/personal/scro4203_ox_ac_uk/EaGLtP8Jg1dMi3r2O2gykvEBWfN-vsc9neEatCOJdGVC0g)
 | 10/06/2022|Yiqi Lin|On the instrumental variable estimation with potentially many (weak) and some invalid instruments||
 | 03/06/2022|Break|||
 | 27/05/2022 |Robin Evans|Inflation Technique for Causal Inference|[Wolfe et.al.(2016)](https://arxiv.org/abs/1609.00672),[Navascues and Wolfe (2017)](https://arxiv.org/abs/1707.06476)|[Recording](https://unioxfordnexus-my.sharepoint.com/personal/scro4203_ox_ac_uk/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fscro4203%5Fox%5Fac%5Fuk%2FDocuments%2FRecordings%2FCausal%20Inference%20Reading%20Group%2D20220527%5F100452%2DMeeting%20Recording%2Emp4&parent=%2Fpersonal%2Fscro4203%5Fox%5Fac%5Fuk%2FDocuments%2FRecordings)
