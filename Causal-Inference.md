@@ -12,7 +12,7 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 | 4/11/2022     | Dan Manela   | Mitigating hidden confounders in Multiple Causal Inference |[Wang and blei (2018)](https://arxiv.org/abs/1805.06826),[Bia et al. (2020)](http://proceedings.mlr.press/v119/bica20a/bica20a.pdf)
 | 28/10/2022     | Yuchen Zhu (UCL)     | Causal Inference with Treatment Measurement Error: A Nonparametric Instrumental Variable Approach |[Zhu et.al. (2022)](https://arxiv.org/abs/2206.09186)
 | 21/10/2022     | Xi Lin     | Decision-theoretic perspective of causal inference | [Dawid (2020)](https://arxiv.org/abs/2004.12493)
-| 14/10/2022     | Zhongyi Hu | Markov equivalence for margins of DAGs | [Hu and Evans (2020)](https://proceedings.mlr.press/v124/hu20a.html), [Claassen and Bucur (2022)](https://proceedings.mlr.press/v180/claassen22a.html), [Wienöbst et al. (2022)](https://proceedings.mlr.press/v180/wienobst22a.html) | |
+| 14/10/2022     | Zhongyi Hu | Markov equivalence for margins of DAGs | [Hu and Evans (2020)](https://proceedings.mlr.press/v124/hu20a.html), [Claassen and Bucur (2022)](https://proceedings.mlr.press/v180/claassen22a.html), [Wienöbst et al. (2022)](https://proceedings.mlr.press/v180/wienobst22a.html) |Recording (https://unioxfordnexus-my.sharepoint.com/:v:/r/personal/scro4203_ox_ac_uk/Documents/Recordings/Causal%20Inference%20Reading%20Group-20221014_100400-Meeting%20Recording.mp4?csf=1&web=1&e=mLhoa2) |
 
 ## Schedule TT 2022
 
