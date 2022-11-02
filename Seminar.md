@@ -2,14 +2,17 @@
 
 Join our mailing list by sending a blank email to oxcsml-public+subscribe@googlegroups.com.
 
-* Time: Fridays at 3:30 p.m. UTC
+* Time: Fridays at 2:30 p.m. UTC
 * Venue: Large Lecture Theatre (and/or Zoom), 24 St Giles
 * Current Organisers: Gonzalo Mena, Jun Yang.
 * Contact: oxcsml-public+owner@googlegroups.com
 * Calendar: [web](https://calendar.google.com/calendar/embed?src=jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com&ctz=Europe/London) || [iCal](https://calendar.google.com/calendar/ical/jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com/public/basic.ics)
 * Recorded talks: [Oxford Statistics Podcasts](https://podcasts.ox.ac.uk/series/department-statistics)
 
-# Talks for Trinity Term 2022
+
+## Previous talks
+
+### Talks for Trinity Term 2022
 
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
@@ -23,7 +26,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 10 Jun 2022 |  |  | (Fridays@4 Maths Meets Stats) |  |
 | 22 Jun 2022 |  | (TBA) | Cecilia Balocchi  | Bayesian Nonparametric Analysis of Spatial Variation with Discontinuities |
 | 24 Jun 2022 |  |  | Elizaveta Semenova | Encoding spatial priors with VAEs for geospatial modelling |
-# Talks for Hilary Term 2022
+### Talks for Hilary Term 2022
 
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
@@ -36,7 +39,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 4 Mar 2022 | | | (Florence Nightingale Lecture) | |
 | 11 Mar 2022 | 4pm | zoom | Guodong Zhang | Training Deep Neural Networks without Shortcuts |
 
-# Talks for Michaelmas Term 2021
+### Talks for Michaelmas Term 2021
 
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|----------------|-------------|------------------------|-----------|
@@ -50,7 +53,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 3 Dec 2021 |  |  | (Corcoran Memorial Prize Award and Lecture) |  |
 | 10 Dec 2021 | 4:00 pm | Zoom | Jeffrey Negrea | Statistical Inference with Stochastic Gradient Algorithms |
 
-## Previous talks
+
 
 ### Talks for Trinity Term 2021
 
