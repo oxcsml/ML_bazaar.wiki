@@ -18,6 +18,14 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2022.11.25 | 2:30pm | Large Lecture Theatre | Hongseok Yang  |  |
 | 2022.12.02 | 2:30pm | Large Lecture Theatre | Francesca Panero |  |
 
+# Talks for Hilary Term 2023
+
+Date | Time |           Location   | Speaker |  Topic                  |
+|----------------|--------------|----------------|------------------------|-----------|
+| 2023.01.27 |  | Large Lecture Theatre | Benjamin Guedj  |  |
+
+
+
 ## Previous talks
 
 ### Talks for Trinity Term 2022
