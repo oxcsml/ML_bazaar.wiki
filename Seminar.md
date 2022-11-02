@@ -10,6 +10,14 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 * Recorded talks: [Oxford Statistics Podcasts](https://podcasts.ox.ac.uk/series/department-statistics)
 
 
+# Talks for Michaelmas Term 2022
+
+Date | Time |           Location   | Speaker |  Topic                  |
+|----------------|--------------|----------------|------------------------|-----------|
+| 2022.11.18 | 2:30pm | Large Lecture Theatre | Jakob Foerster  |  |
+| 2022.11.25 | 2:30pm | Large Lecture Theatre | Hongseok Yang  |  |
+| 2022.12.02 | 2:30pm | Large Lecture Theatre | Francesca Panero |  |
+
 ## Previous talks
 
 ### Talks for Trinity Term 2022
