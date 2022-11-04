@@ -9,6 +9,8 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 
 | Date           | Presenter   | Title                  | Link | Files
 |----------------|-------------|------------------------|-----------|-----|
+| 18/11/2022  (Room M01)   | Vik Shirvaikar | Causal Forest| 
+| 11/11/2022  (Room M01)   | Frank Windmeijer  | Falsification adaptive set | 
 | 4/11/2022  (Room M01)   | Dan Manela   | Mitigating hidden confounders in Multiple Causal Inference |[Wang and Blei (2018)](https://arxiv.org/abs/1805.06826), [Bia et al. (2020)](http://proceedings.mlr.press/v119/bica20a/bica20a.pdf)
 | 28/10/2022     | Yuchen Zhu (UCL)     | Causal Inference with Treatment Measurement Error: A Nonparametric Instrumental Variable Approach |[Zhu et al. (2022)](https://arxiv.org/abs/2206.09186)
 | 21/10/2022     | Xi Lin     | Decision-theoretic perspective of causal inference | [Dawid (2020)](https://arxiv.org/abs/2004.12493)
