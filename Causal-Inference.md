@@ -9,7 +9,7 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 
 | Date           | Presenter   | Title                  | Link | Files
 |----------------|-------------|------------------------|-----------|-----|
-| 18/11/2022  (Meeting Room 3, 3rd floor)   | Vik Shirvaikar | Causal Forest| [Wager and Athey(2018)[(https://www.tandfonline.com/doi/abs/10.1080/01621459.2017.1319839）,[Athey,Tibshirani and Wager (2018)](https://arxiv.org/pdf/1610.01271.pdf)
+| 18/11/2022  (Meeting Room 3, 3rd floor)   | Vik Shirvaikar | Causal Forest| [Wager and Athey(2018)](https://www.tandfonline.com/doi/abs/10.1080/01621459.2017.1319839）,[Athey,Tibshirani and Wager (2018)](https://arxiv.org/pdf/1610.01271.pdf)
 | 11/11/2022  (Meeting Room 3, 3rd floor)   | Frank Windmeijer  | Falsification adaptive set | [Masten and Poirier (2021)](https://onlinelibrary.wiley.com/doi/abs/10.3982/ECTA17969)
 | 4/11/2022  (Room M01)   | Dan Manela   | Mitigating hidden confounders in Multiple Causal Inference |[Wang and Blei (2018)](https://arxiv.org/abs/1805.06826), [Bia et al. (2020)](http://proceedings.mlr.press/v119/bica20a/bica20a.pdf)
 | 28/10/2022     | Yuchen Zhu (UCL)     | Causal Inference with Treatment Measurement Error: A Nonparametric Instrumental Variable Approach |[Zhu et al. (2022)](https://arxiv.org/abs/2206.09186)
