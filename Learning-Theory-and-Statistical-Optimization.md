@@ -12,8 +12,8 @@ Date  | Speaker | Title
 ----- | ------- | ------
 28/10 | Carlo Alfano | Reinforcement learning: Theory of policy gradient methods
 11/11 | Eugenio Clerico | Transport inequalities and large deviations
-25/11 | Amitis Shidani | Stochastic bandits robust to adversarial corruptions
-09/12 | Tyler Farghly | Sampling with Langevin Monte Carlo: an analysis via convex optimization
+25/11 | Amitis Shidani | Bandit learning: Theory of linear contextual setting
+09/12 | Tyler Farghly | Sampling via convex optimization: functional inequalities and Langevin Monte Carlo
 
 
 ***
