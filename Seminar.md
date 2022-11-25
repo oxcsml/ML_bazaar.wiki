@@ -16,7 +16,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
 | 2022.11.18 | 2:30pm | Large Lecture Theatre | Jakob Foerster  | Opponent-Shaping and Interference in General-Sum Games |
 | 2022.11.25 | 2:30pm | Large Lecture Theatre | Hongseok Yang  | Learning Symmetric Rules with SATNet |
-| 2022.12.02 | 2:30pm | Large Lecture Theatre | Francesca Panero |  |
+| 2022.12.02 | 2:30pm | Large Lecture Theatre | Francesca Panero | Achieving fairness with a simple ridge penalty |
 
 # Talks for Hilary Term 2023
 
