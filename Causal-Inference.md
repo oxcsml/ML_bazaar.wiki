@@ -9,7 +9,7 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 
 | Date           | Presenter   | Title                  | Link | Files
 |----------------|-------------|------------------------|-----------|-----|
-|BREAK|||||
+|01/12/2022|BREAK||||
 | 25/11/2022  (Meeting Room 3, 3rd floor)   | Robin Evans | Nested Markov Properties for Acyclic Directed Mixed Graphs| [Richardson et al. (2022)](https://arxiv.org/abs/1701.06686)
 | 18/11/2022  (Meeting Room 3, 3rd floor)   | Vik Shirvaikar | Causal Forest| [Wager and Athey(2018)](https://www.tandfonline.com/doi/abs/10.1080/01621459.2017.1319839), [Athey,Tibshirani and Wager (2018)](https://arxiv.org/pdf/1610.01271.pdf)
 | 11/11/2022  (Meeting Room 3, 3rd floor)   | Frank Windmeijer  | Falsification Adaptive Set | [Masten and Poirier (2021)](https://onlinelibrary.wiley.com/doi/abs/10.3982/ECTA17969)
