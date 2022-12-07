@@ -13,7 +13,7 @@ Date  | Speaker | Title
 28/10 | Carlo Alfano | Reinforcement learning: Theory of policy gradient methods
 11/11 | Eugenio Clerico | Transport inequalities and large deviations
 25/11 | Amitis Shidani | Bandit learning: Theory of linear contextual setting
-09/12 | Tyler Farghly | Sampling via optimization: functional inequalities and Langevin Monte Carlo
+09/12 | Tyler Farghly | The interface of sampling and optimization: functional inequalities and Langevin Monte Carlo
 
 ### Hilary 2023
 
