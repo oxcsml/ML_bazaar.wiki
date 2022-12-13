@@ -16,7 +16,11 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2023.01.27 |  | Large Lecture Theatre | Benjamin Guedj  |  |
 
 
-# Talks for Michaelmas Term 2022
+
+
+## Previous talks
+
+### Talks for Michaelmas Term 2022
 
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
@@ -25,9 +29,6 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2022.12.02 | 2:30pm | Large Lecture Theatre | Francesca Panero | Achieving fairness with a simple ridge penalty |
 
 
-
-
-## Previous talks
 
 ### Talks for Trinity Term 2022
 
