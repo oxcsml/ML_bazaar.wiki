@@ -9,6 +9,12 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 * Calendar: [web](https://calendar.google.com/calendar/embed?src=jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com&ctz=Europe/London) || [iCal](https://calendar.google.com/calendar/ical/jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com/public/basic.ics)
 * Recorded talks: [Oxford Statistics Podcasts](https://podcasts.ox.ac.uk/series/department-statistics)
 
+# Talks for Hilary Term 2023
+
+Date | Time |           Location   | Speaker |  Topic                  |
+|----------------|--------------|----------------|------------------------|-----------|
+| 2023.01.27 |  | Large Lecture Theatre | Benjamin Guedj  |  |
+
 
 # Talks for Michaelmas Term 2022
 
@@ -18,11 +24,6 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2022.11.25 | 2:30pm | Large Lecture Theatre | Hongseok Yang  | Learning Symmetric Rules with SATNet |
 | 2022.12.02 | 2:30pm | Large Lecture Theatre | Francesca Panero | Achieving fairness with a simple ridge penalty |
 
-# Talks for Hilary Term 2023
-
-Date | Time |           Location   | Speaker |  Topic                  |
-|----------------|--------------|----------------|------------------------|-----------|
-| 2023.01.27 |  | Large Lecture Theatre | Benjamin Guedj  |  |
 
 
 
