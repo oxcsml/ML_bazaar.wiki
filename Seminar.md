@@ -15,7 +15,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
 | 2023.01.20 |  |  |   |  |
 | 2023.01.27 |  | Large Lecture Theatre | Benjamin Guedj  |  |
-| 2023.02.03 |  | (Florence Nightingale Lecture) |   |  |
+| 2023.02.03 |  |  |  (Florence Nightingale Lecture) |  |
 | 2023.02.10 |  | Large Lecture Theatre | Sam Power  |  |
 | 2023.02.17 |  |  |   |  |
 | 2023.02.24 |  |  |   |  |
