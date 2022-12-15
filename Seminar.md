@@ -14,7 +14,8 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
 | 2023.01.27 |  | Large Lecture Theatre | Benjamin Guedj  |  |
-| 2023.02.03 |  | Large Lecture Theatre | Sam Power  |  |
+| 2023.02.03 |  | (Florence Nightingale Lecture) |   |  |
+|  |  | Large Lecture Theatre | Sam Power  |  |
 
 
 
