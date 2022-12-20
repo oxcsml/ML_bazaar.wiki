@@ -5,13 +5,18 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 * **Time**: every Friday **10:00-11:00 GMT** (unless specified)
 * **Location**: Teams (contact organizers for a link). 
 
+## Schedule HT 2023
+
+| Date           | Room | Presenter   | Title                  | Link      | Files
+|----------------|------| ------------|------------------------|-----------|-----|
+
+
 ## Schedule MT 2022
 
 | Date           | Presenter   | Title                  | Link | Files
 |----------------|-------------|------------------------|-----------|-----|
-|02/12/2022|BREAK||||
 | 25/11/2022  (Meeting Room 3, 3rd floor)   | Robin Evans | Nested Markov Properties for Acyclic Directed Mixed Graphs| [Richardson et al. (2022)](https://arxiv.org/abs/1701.06686)
-| 18/11/2022  (Meeting Room 3, 3rd floor)   | Vik Shirvaikar | Causal Forest| [Wager and Athey(2018)](https://www.tandfonline.com/doi/abs/10.1080/01621459.2017.1319839), [Athey,Tibshirani and Wager (2018)](https://arxiv.org/pdf/1610.01271.pdf)
+| 18/11/2022  (Meeting Room 3, 3rd floor)   | Vik Shirvaikar | Causal Forest| [Wager and Athey (2018)](https://www.tandfonline.com/doi/abs/10.1080/01621459.2017.1319839), [Athey, Tibshirani and Wager (2018)](https://arxiv.org/pdf/1610.01271.pdf)
 | 11/11/2022  (Meeting Room 3, 3rd floor)   | Frank Windmeijer  | Falsification Adaptive Set | [Masten and Poirier (2021)](https://onlinelibrary.wiley.com/doi/abs/10.3982/ECTA17969)
 | 4/11/2022  (Room M01)   | Dan Manela   | Mitigating hidden confounders in Multiple Causal Inference |[Wang and Blei (2018)](https://arxiv.org/abs/1805.06826), [Bia et al. (2020)](http://proceedings.mlr.press/v119/bica20a/bica20a.pdf)
 | 28/10/2022     | Yuchen Zhu (UCL)     | Causal Inference with Treatment Measurement Error: A Nonparametric Instrumental Variable Approach |[Zhu et al. (2022)](https://arxiv.org/abs/2206.09186)
@@ -149,16 +154,3 @@ Jung, Tian and Bareinboim, _AAAI_, 2021.
 [Understanding Black-box Predictions via Influence Functions](http://proceedings.mlr.press/v70/koh17a/koh17a.pdf) by Koh and Liang, 2017.
 
 [Validating Causal Inference Models via Influence Functions](http://proceedings.mlr.press/v97/alaa19a/alaa19a.pdf) by Alaa and van der Schaar, 2019.
-
-## Order for speakers
-
-1. Robin
-2. Bruce
-3. Robert
-4. Zhongyi 
-5. Bohao
-6. Jake
-7. Faaiz
-8. Ryan
-9. Oscar
-10. Xi
