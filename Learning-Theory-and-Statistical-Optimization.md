@@ -19,10 +19,10 @@ Date  | Speaker | Title
 
 Date  | Speaker | Title
 ----- | ------- | ------
-27/01 | Alex Buna-Marginean | TBD (topic: robust learning)
-10/02 | TBD | 
-24/02 | Emmeran Johnson | TBD (topic: reinforcement learning)
-10/03 | TBD | 
+27/01 | Alex Buna-Marginean | First order methods in robustness
+10/02 | Group lunch | No talk due to COLT deadline
+24/02 | TBD | 
+10/03 | Emmeran Johnson | Reinforcement Learning and the natural gradient
 
 ***
 
