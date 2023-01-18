@@ -1,8 +1,8 @@
 In these meetings, we invite speakers to present on a variety of topics addressing theoretical aspects of machine learning. These meetings are open to members of any department.
 
-This term, the meetings will take place from 12:00-13:30 every second Friday. They will take place in the large lecture theatre in the Department of Statistics. For people who wish to attend remotely – please contact the organisers for access to the Zoom call.
+This term, the meetings will take place from 11:00-12:30 every second Friday (check the schedule below). They will take place in the small seminar room (LG.04) in the Department of Statistics. For people who wish to attend remotely – please contact Tyler for access to the Zoom call.
 
-**Organisers**: [Patrick Rebeschini](http://www.stats.ox.ac.uk/~rebeschi/), [Tyler Farghly](https://csml.stats.ox.ac.uk/people/farghly/)
+**Organisers**: [Patrick Rebeschini](http://www.stats.ox.ac.uk/~rebeschi/), [Tyler Farghly](https://tylerkf.github.io/)
 
 ## Schedule
 
