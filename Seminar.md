@@ -20,7 +20,8 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | | 4pm |  Large Lecture Theatre | Sam Power  | Explicit convergence bounds for Metropolis Markov chains |
 | 2023.02.17 |  |  |  Jeremias Knoblauch  |  |
 | 2023.02.24 |  |  |   |  |
-| 2023.03.03 |  |  | Johan van der Molen  |  |
+| 2023.03.03 |  |  | Gergely Neu  |  |
+|  |  |  | Johan van der Molen  |  |
 | 2023.03.10 |  |  | Tui Nolan  |  |
 
 ## Previous talks
