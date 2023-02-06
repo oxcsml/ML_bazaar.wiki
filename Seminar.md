@@ -13,8 +13,8 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
-| 2023.01.20 |  |  | Lauren Kennedy  | Using structured priors for survey adjustment |
-| 2023.01.27 |  | Large Lecture Theatre |   |  |
+| 2023.01.20 | 4pm | Large Lecture Theatre | Lauren Kennedy  | Using structured priors for survey adjustment |
+| 2023.01.27 |  |  |   | (cancelled) |
 | 2023.02.03 |  |  |  (Florence Nightingale Lecture) |  |
 | 2023.02.10 | 4pm |  Large Lecture Theatre | Sam Power  | Explicit convergence bounds for Metropolis Markov chains |
 |  | 1pm | LG.04 | Viacheslav Borovitskiy  | Geometric Gaussian Processes |
