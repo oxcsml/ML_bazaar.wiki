@@ -16,8 +16,8 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2023.01.20 |  |  | Lauren Kennedy  | Using structured priors for survey adjustment |
 | 2023.01.27 |  | Large Lecture Theatre |   |  |
 | 2023.02.03 |  |  |  (Florence Nightingale Lecture) |  |
-| 2023.02.10 | 4:00 pm |  Large Lecture Theatre | Sam Power  | Explicit convergence bounds for Metropolis Markov chains |
-|  | 1:00 pm | LG.04 | Viacheslav Borovitskiy  | Geometric Gaussian Processes |
+| 2023.02.10 | 4 pm |  Large Lecture Theatre | Sam Power  | Explicit convergence bounds for Metropolis Markov chains |
+|  | 1 pm | LG.04 | Viacheslav Borovitskiy  | Geometric Gaussian Processes |
 | 2023.02.17 |  |  |  Jeremias Knoblauch  |  |
 | 2023.02.24 |  |  |   |  |
 | 2023.03.03 |  |  | Johan van der Molen  |  |
