@@ -18,8 +18,8 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2023.02.03 |  |  |  (Florence Nightingale Lecture) |  |
 | 2023.02.10 | 1pm | LG.04 | Viacheslav Borovitskiy  | Geometric Gaussian Processes |
 | | 4pm |  Large Lecture Theatre | Sam Power  | Explicit convergence bounds for Metropolis Markov chains |
-| 2023.02.17 |  |  |  Jeremias Knoblauch  | Optimisation-centric generalisations of Bayesian inference |
-| 2023.02.24 |  |  |  Chengchun Shi | Statistical Inference in Reinforcement Learning |
+| 2023.02.17 | 4pm |  |  Jeremias Knoblauch  | Optimisation-centric generalisations of Bayesian inference |
+| 2023.02.24 | 4pm |  |  Chengchun Shi | Statistical Inference in Reinforcement Learning |
 | 2023.03.03 |  |  | Gergely Neu  |  |
 |  | 4pm |  | Johan van der Molen  |  |
 | 2023.03.10 |  |  | Tui Nolan  |  |
