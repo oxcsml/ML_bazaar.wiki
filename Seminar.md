@@ -19,7 +19,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2023.02.10 | 1pm | LG.04 | Viacheslav Borovitskiy  | Geometric Gaussian Processes |
 | | 4pm |  Large Lecture Theatre | Sam Power  | Explicit convergence bounds for Metropolis Markov chains |
 | 2023.02.17 |  |  |  Jeremias Knoblauch  |  |
-| 2023.02.24 |  |  |   |  |
+| 2023.02.24 |  |  |  Chengchun Shi |  |
 | 2023.03.03 |  |  | Gergely Neu  |  |
 |  | 4pm |  | Johan van der Molen  |  |
 | 2023.03.10 |  |  | Tui Nolan  |  |
