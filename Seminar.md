@@ -22,7 +22,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2023.02.24 | 4pm |  |  Chengchun Shi | Statistical Inference in Reinforcement Learning |
 | 2023.03.03 | 2pm  |  | Johan van der Molen  | Dirichlet process mixture inconsistency for the number of components: how worried should we be in practice? |
 |  | 4pm |  | Gergely Neu  | Optimistic Planning by Regularized Dynamic Programming |
-| 2023.03.10 |  |  | Tui Nolan  |  |
+| 2023.03.10 | 4pm  |  | Tui Nolan  | Orthogonal Bayesian Functional Principal Components Analysis |
 
 ## Previous talks
 
