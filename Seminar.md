@@ -9,6 +9,15 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 * Calendar: [web](https://calendar.google.com/calendar/embed?src=jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com&ctz=Europe/London) || [iCal](https://calendar.google.com/calendar/ical/jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com/public/basic.ics)
 * Recorded talks: [Oxford Statistics Podcasts](https://podcasts.ox.ac.uk/series/department-statistics)
 
+# Talks for Trinity Term 2023
+
+Date | Time |           Location   | Speaker |  Topic                  |
+|----------------|--------------|----------------|------------------------|-----------|
+| 2023.04.21 | 12.30pm | Large Lecture Theatre | Kaifeng Lyu  | Why (and When) does Local SGD Generalize Better than SGD? |
+| | |  | Abhishek Panigrahi  | Task-Specific Skill Localization in Fine-tuned Language Models |
+| | |  | Sadhika Malladi  | Modeling SGD with Stochastic Differential Equations: Theory and Applications |
+
+
 # Talks for Hilary Term 2023
 
 Date | Time |           Location   | Speaker |  Topic                  |
