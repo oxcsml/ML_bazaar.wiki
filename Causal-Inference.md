@@ -14,6 +14,7 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 | 17/03/2023  (Meeting Room 3, 3rd floor)   | Ryan Carey | Network nonlocality via rigidity of token counting and color matching|[Renou and Beigi(2022)](https://arxiv.org/abs/2202.00905)
 | 03/03/2023  (Meeting Room 3, 3rd floor)   | Aleks Kissinger | Black-box" causal reasoning with string diagrams|
 | 24/02/2023  (Meeting Room 3, 3rd floor)   | Daniel Manela | Increasing the efficiency of randomized trial estimates via linear adjustment for a prognostic score|[Schuler(2021)](https://pubmed.ncbi.nlm.nih.gov/34957728/)
+| 17/02/2023  (Meeting Room 3, 3rd floor)   | Xi Lin | Negative Control Outcomes|
 | 10/02/2022|Break|||
 | 03/02/2023  (Meeting Room 3, 3rd floor)   | Vik Shirvaikar| Targeted Maximum Likelihood estimation| 
 | 27/01/2023  (Meeting Room 3, 3rd floor)   | Oscar | Dynamic treatment regime| 
