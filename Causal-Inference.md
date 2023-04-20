@@ -10,7 +10,7 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 | Date           | Room | Presenter   | Title                  | Link      | Files
 |----------------|------| ------------|------------------------|-----------|-----|
 | 28/04/2023  (Meeting Room 3, 3rd floor)   | Linying | CausalEGM: A General Causal Inference Framework by Encoding Generative Modelling|[Liu, Chen and Wong(2023)](https://arxiv.org/abs/2212.05925)
-| 24/03/2023  (Meeting Room 3, 3rd floor)   | Robin Evans | Parameterizing and Simulating from Causal Models|[Evans and [Didelez](https://arxiv.org/search/stat?searchtype=author&query=Didelez%2C+V)(2021)](https://arxiv.org/abs/2109.03694)
+| 24/03/2023  (Meeting Room 3, 3rd floor)   | Robin Evans | Parameterizing and Simulating from Causal Models|[Evans and Didelez(2021)](https://arxiv.org/abs/2109.03694)
 | 17/03/2023  (Meeting Room 3, 3rd floor)   | Ryan Carey | Network nonlocality via rigidity of token counting and color matching|[Renou and Beigi(2022)](https://arxiv.org/abs/2202.00905)
 | 03/03/2023  (Meeting Room 3, 3rd floor)   | Aleks Kissinger | Black-box" causal reasoning with string diagrams|
 | 24/02/2023  (Meeting Room 3, 3rd floor)   | Daniel Manela | Increasing the efficiency of randomized trial estimates via linear adjustment for a prognostic score|[Schuler(2021)](https://pubmed.ncbi.nlm.nih.gov/34957728/)
