@@ -10,6 +10,7 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 | Date           | Room | Presenter   | Title                  | Link      | Files
 |----------------|------| ------------|------------------------|-----------|-----|
 | 28/04/2022  (Meeting Room 3, 3rd floor)   | Linying | CausalEGM: A General Causal Inference Framework by Encoding Generative Modelling|[Liu, Chen and Wong(2023)](https://arxiv.org/abs/2212.05925)
+| 17/03/2022  (Meeting Room 3, 3rd floor)   | Ryan Carey | Network nonlocality via rigidity of token counting and color matching|[Renou and Beigi(2022)](https://arxiv.org/abs/2202.00905)
 | 10/02/2022|Break|||
 | 03/02/2022  (Meeting Room 3, 3rd floor)   | Vik Shirvaikar| Targeted Maximum Likelihood estimation| 
 | 27/01/2022  (Meeting Room 3, 3rd floor)   | Oscar | Dynamic treatment regime| 
