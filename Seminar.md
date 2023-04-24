@@ -16,6 +16,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2023.04.21 | 12.30pm | Large Lecture Theatre | Kaifeng Lyu  | Why (and When) does Local SGD Generalize Better than SGD? |
 | | |  | Abhishek Panigrahi  | Task-Specific Skill Localization in Fine-tuned Language Models |
 | | |  | Sadhika Malladi  | Modeling SGD with Stochastic Differential Equations: Theory and Applications |
+| 2023.04.28 | 2pm | Large Lecture Theatre | Aki Nishimura  | Zigzag path connects two Monte Carlo paradigms: Hamiltonian counterparts to piecewise deterministic Markov processes |
 
 
 # Talks for Hilary Term 2023
