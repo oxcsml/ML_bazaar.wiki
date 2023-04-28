@@ -9,7 +9,7 @@ Organizers: Jake Fawkes, Zhongyi Hu and Xi Lin.
 
 | Date           | Room | Presenter   | Title                  | Link      | Files
 |----------------|------| ------------|------------------------|-----------|-----|
-| 05/05/2023 | MR3   |  Jakob Zeitler | Introduction to Partial Identification|[Zeitler and Silva (2022)](https://arxiv.org/abs/2202.13851),[Padh, Zeitler and Silva(2023)](https://arxiv.org/abs/2202.10806)
+| 05/05/2023 | MR3   |  Jakob Zeitler | Introduction to Partial Identification|[Zeitler and Silva (2022)](https://arxiv.org/abs/2202.13851),[Padh, Zeitler, Watson, Kusner, Silva and Kilbertusand(2023)](https://arxiv.org/abs/2202.10806)
 | 28/04/2023 | MR3   | Linying Yang | CausalEGM: A General Causal Inference Framework by Encoding Generative Modelling|[Liu, Chen and Wong (2023)](https://arxiv.org/abs/2212.05925)
 
 
