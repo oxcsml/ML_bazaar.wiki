@@ -21,7 +21,6 @@ Date  | Speaker | Title
 ----- | ------- | ------
 27/01 | Alex Buna-Marginean | First order methods in robustness
 10/02 | Group lunch | No talk due to COLT deadline
-24/02 | TBD | 
 10/03 | Emmeran Johnson | Minimax lower bounds for policy evaluation in reinforcement learning
 
 ### Michelmas 2022
