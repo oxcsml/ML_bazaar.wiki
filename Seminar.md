@@ -2,8 +2,8 @@
 
 Join our mailing list by sending a blank email to oxcsml-public+subscribe@googlegroups.com.
 
-* Time: Fridays at 4 p.m. UTC
-* Venue: Large Lecture Theatre (and/or Zoom), 24 St Giles
+* Time: Fridays at 4 p.m. UTC (time varies on a week-by-week basis, please see below)
+* Venue: Small/Large Lecture Theatre (and/or Zoom), 24 St Giles
 * Current Organisers: Hai-Dang Dau, Gonzalo Mena, Saifuddin Syed, Jun Yang.
 * Contact: oxcsml-public+owner@googlegroups.com
 * Calendar: [web](https://calendar.google.com/calendar/embed?src=jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com&ctz=Europe/London) || [iCal](https://calendar.google.com/calendar/ical/jtrnptilfvpoe5phevnlrv2a6k%40group.calendar.google.com/public/basic.ics)
