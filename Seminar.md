@@ -17,6 +17,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | | |  | Abhishek Panigrahi  | Task-Specific Skill Localization in Fine-tuned Language Models |
 | | |  | Sadhika Malladi  | Modeling SGD with Stochastic Differential Equations: Theory and Applications |
 | 2023.04.28 | 2pm | Large Lecture Theatre | Aki Nishimura  | Zigzag path connects two Monte Carlo paradigms: Hamiltonian counterparts to piecewise deterministic Markov processes |
+| 2023.05.05 | 2pm | Small Lecture Theatre | Leonard Henckel  | Graphical Tools for Selecting Conditional Instrumental Sets |
 
 
 # Talks for Hilary Term 2023
