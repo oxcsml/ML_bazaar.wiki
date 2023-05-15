@@ -18,6 +18,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2023.04.28 | 2pm | Large Lecture Theatre | Aki Nishimura  | Zigzag path connects two Monte Carlo paradigms: Hamiltonian counterparts to piecewise deterministic Markov processes |
 | 2023.05.05 | 2pm | Small Lecture Theatre | Leonard Henckel  | Graphical Tools for Selecting Conditional Instrumental Sets |
 | 2023.05.12 | 4pm | Small Lecture Theatre | Paolo Perrone  | Probability, symmetry, and entropy with Markov categories |
+| 2023.05.19 | 4pm | Small Lecture Theatre | Benedicte Colnet | Risk ratio, odds ratio, risk difference... Which causal measure is easier to generalize?|
 
 
 # Talks for Hilary Term 2023
