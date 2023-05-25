@@ -19,6 +19,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2023.05.05 | 2pm | Small Lecture Theatre | Leonard Henckel  | Graphical Tools for Selecting Conditional Instrumental Sets |
 | 2023.05.12 | 4pm | Small Lecture Theatre | Paolo Perrone  | Probability, symmetry, and entropy with Markov categories |
 | 2023.05.19 | 4pm | Small Lecture Theatre | Benedicte Colnet | Risk ratio, odds ratio, risk difference... Which causal measure is easier to generalize?|
+| 2023.06.02 | 2pm | Small Lecture Theatre | Ardjen Pengel |  Gaussian approximation and variance estimation for high-dimensional MCMC |
 
 
 # Talks for Hilary Term 2023
