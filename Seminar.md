@@ -20,6 +20,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2023.05.12 | 4pm | Small Lecture Theatre | Paolo Perrone  | Probability, symmetry, and entropy with Markov categories |
 | 2023.05.19 | 4pm | Small Lecture Theatre | Benedicte Colnet | Risk ratio, odds ratio, risk difference... Which causal measure is easier to generalize?|
 | 2023.06.02 | 2pm | Small Lecture Theatre | Ardjen Pengel |  Gaussian approximation and variance estimation for high-dimensional MCMC |
+| 2023.06.09 | 2pm | Small Lecture Theatre | Louis Sharrock |  Coin Sampling: Gradient-Based Bayesian Inference without Learning Rates |
 
 
 # Talks for Hilary Term 2023
