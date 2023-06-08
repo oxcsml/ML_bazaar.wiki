@@ -12,8 +12,7 @@ Date  | Speaker | Title
 ----- | ------- | ------
 05/05 | Kaja Gruntkowska | Distributed Optimisation with Bidirectional Compression
 19/05 | Shahine Bouabid | Learning with Kernels
-02/06 | TBD | 
-16/06 | TBD |
+16/06 | Alireza Amanihamedani | Decentralized Online Learning
 
 ### Hilary 2023
 
