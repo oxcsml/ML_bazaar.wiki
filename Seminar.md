@@ -21,6 +21,9 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2023.05.19 | 4pm | Small Lecture Theatre | Benedicte Colnet | Risk ratio, odds ratio, risk difference... Which causal measure is easier to generalize?|
 | 2023.06.02 | 2pm | Small Lecture Theatre | Ardjen Pengel |  Gaussian approximation and variance estimation for high-dimensional MCMC |
 | 2023.06.09 | 2pm | Small Lecture Theatre | Louis Sharrock |  Coin Sampling: Gradient-Based Bayesian Inference without Learning Rates |
+| 2023.06.16 | 1.30pm | Large Lecture Theatre | Jakiw Pidstrigach | Infinite-Dimensional Diffusion Models for Function Spaces |
+|| 3pm || Brian Trippe | Twisted diffusion sampling for accurate conditional generation with application to protein design |
+|| 4.30pm || Sanjeev Arora | A Theory for Emergence of Complex Skills in Large Language Models | 
 
 
 # Talks for Hilary Term 2023
