@@ -24,6 +24,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2023.06.16 | 1.30pm | Large Lecture Theatre | Jakiw Pidstrigach | Infinite-Dimensional Diffusion Models for Function Spaces |
 || 3pm || Brian Trippe | Twisted diffusion sampling for accurate conditional generation with application to protein design |
 || 4.30pm || Sanjeev Arora | A Theory for Emergence of Complex Skills in Large Language Models | 
+| 2023.06.23 | 2pm | Small Lecture Theatre | Sifan Liu | An Exact Sampler for Inference after Polyhedral Model Selection |
 
 
 # Talks for Hilary Term 2023
