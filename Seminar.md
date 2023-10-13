@@ -13,6 +13,8 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
 | 2023.10.13 | 2.00pm | Small Lecture Theatre | Spencer Frei  | Learning linear models in-context with transformers |
+| 2023.10.19 | 3.30pm | Large Lecture Theatre | Kerrie Mengersen | Dealing with Sensitive Data |
+| 2023.10.20 | 2.00pm | Small Lecture Theatre | O. Deniz Akyildiz | Interacting Particle Langevin Algorithm for Maximum Marginal Likelihood Estimation |
 
 
 # Talks for Trinity Term 2023
