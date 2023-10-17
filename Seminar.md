@@ -4,7 +4,8 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 
 * Time: Fridays at 4 p.m. UTC (time varies on a week-by-week basis, please see below)
 * Venue: Small/Large Lecture Theatre (and/or Zoom), 24 St Giles
-* Current Organisers: Hai-Dang Dau, Gonzalo Mena, Saifuddin Syed, Jun Yang.
+* Current Organisers: Hai-Dang Dau and Saifuddin Syed
+* Past Organisers: Gonzalo Mena and Jun Yang
 * Contact: oxcsml-seminars@stats.ox.ac.uk
 * Recorded talks: [Oxford Statistics Podcasts](https://podcasts.ox.ac.uk/series/department-statistics)
 
