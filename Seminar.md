@@ -17,6 +17,8 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2023.10.19 | 3.30pm | Large Lecture Theatre | Kerrie Mengersen | Dealing with Sensitive Data |
 | 2023.10.20 | 2.00pm | Small Lecture Theatre | O. Deniz Akyildiz | Interacting Particle Langevin Algorithm for Maximum Marginal Likelihood Estimation |
 | 2023.10.27 | 2.00pm | Small Lecture Theatre | Georgios Batzolis | Your diffusion model secretly knows the dimension of the data manifold |
+| 2023.11.02 | 3.30pm | Large Lecture Theatre | Arno Solin | Structured Inductive Biases in Machine Learning: Approaches to Magnetic SLAM and Multi-scale Generative Modelling |
+| 2023.11.03 | 2.00pm | Small Lecture Theatre | Stathi Fotiadis | Accelerating Diffusion Model Sampling: Techniques for Training and Inference |
 
 
 # Talks for Trinity Term 2023
