@@ -1,47 +1,42 @@
-In these meetings, we invite speakers to present on a variety of topics addressing theoretical aspects of machine learning. These meetings are open to members of any department.
+In these meetings, we invite speakers to present on a variety of topics addressing theoretical aspects of machine learning. These
+meetings are open to members of any department.
+  This term, the meetings will take place from 16:15-17:15 every Friday (check the schedule below). They will take place in the
+small lecture theatre in the Department of Statistics. For people who wish to attend remotely – please contact Alex for access to the
+Zoom call.
+  **Organisers**: [Patrick Rebeschini](http://www.stats.ox.ac.uk/~rebeschi/), [Alex Buna-Marginean](https://www.stats.ox.ac.uk/people/alex-buna-marginean)
+  ## Schedule
 
-This term, the meetings will take place from 11:00-12:30 every second Friday (check the schedule below). They will take place in the small lecture theatre in the Department of Statistics. For people who wish to attend remotely – please contact Tyler for access to the Zoom call.
+### Michelmas 2023
+  Date | Speaker | Title
+----- | ------- | ------
+03/11 | Alex Buna-Marginean | First order methods through Fenchel games  
 
-**Organisers**: [Patrick Rebeschini](http://www.stats.ox.ac.uk/~rebeschi/), [Tyler Farghly](https://tylerkf.github.io/)
-
-## Schedule
+    ***
+    ## Previous talks
+  For notes and more information, refer to the [old github page](https://github.com/TomasVaskevicius/learning-and-statistical
+optimization).
 
 ### Trinity 2023
-
-Date  | Speaker | Title
+  Date | Speaker | Title
 ----- | ------- | ------
 05/05 | Kaja Gruntkowska | Distributed Optimisation with Bidirectional Compression
 19/05 | Shahine Bouabid | Learning with Kernels
 16/06 | Alireza Amanihamedani | Decentralized Online Learning
-
-### Hilary 2023
-
-Date  | Speaker | Title
+  ### Hilary 2023
+  Date | Speaker | Title
 ----- | ------- | ------
 27/01 | Alex Buna-Marginean | First order methods in robustness
 10/02 | Group lunch | No talk due to COLT deadline
 10/03 | Emmeran Johnson | Minimax lower bounds for policy evaluation in reinforcement learning
-
-### Michelmas 2022
-
-Date  | Speaker | Title
+  ### Michelmas 2022
+  Date | Speaker | Title
 ----- | ------- | ------
 28/10 | Carlo Alfano | Reinforcement learning: Theory of policy gradient methods
 11/11 | Eugenio Clerico | Transport inequalities and large deviations
 25/11 | Amitis Shidani | Bandit learning: Theory of linear contextual setting
 09/12 | Tyler Farghly | The interface between sampling and optimization: functional inequalities and Langevin Monte Carlo
-
-
-***
-
-
-## Previous talks
-
-For notes and more information, refer to the [old github page](https://github.com/TomasVaskevicius/learning-and-statistical-optimization).
-
-### Michaelmas 2020
-
-Week  | Speaker | Title
+  ### Michaelmas 2020
+ Week | Speaker | Title
 ----- | ------- | ------
 2 | Dominic Richards | Learning with Gradient Descent and Weakly Convex Losses (with M. Rabbat)
 3 | --- | ---
@@ -50,10 +45,8 @@ Week  | Speaker | Title
 6 | Carlo Alfano | On the Theory of Policy Gradient Methods: Optimality, Approximation, and Distribution Shift
 7 | Tyler Farghly | A Non-Asymptotic Analysis of Stochastic Gradient Langevin Dynamics
 8 | Tomas Vaskevicius | Fast Rates and Sparse Linear Prediction
-
-### Hilary 2021
-
-Week  | Speaker | Title
+  ### Hilary 2021
+  Week | Speaker | Title
 ----- | ------- | ------
 2 | Amartya Sanyal | Linear Convergence of Gradient and Proximal-Gradient Methods Under the Polyak- Lojasiewicz Condition
 3 | Gonzalo Mena | Statistical Bounds for Entropic Optimal Transport and Sinkhorn EM
