@@ -19,7 +19,9 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2023.10.27 | 2.00pm | Small Lecture Theatre | Georgios Batzolis | Your diffusion model secretly knows the dimension of the data manifold |
 | 2023.11.02 | 3.30pm | Large Lecture Theatre | Arno Solin | Structured Inductive Biases in Machine Learning: Approaches to Magnetic SLAM and Multi-scale Generative Modelling |
 | 2023.11.03 | 2.00pm | Small Lecture Theatre | Stathi Fotiadis | Accelerating Diffusion Model Sampling: Techniques for Training and Inference |
+| 2023.11.10 | 1.00pm | Small Lecture Theatre | Bobby He | Simplifying Transformer Blocks |
 | 2023.11.10 | 2.00pm | Small Lecture Theatre | Nicolas Flammarion | Saddle-to-saddle dynamics in diagonal linear networks |
+| 2023.11.17 | 2.00pm | Small Lecture Theatre | Laurence Midgley | Flow Annealed Importance Sampling Bootstrap |
 
 
 # Talks for Trinity Term 2023
