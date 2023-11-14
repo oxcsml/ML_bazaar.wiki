@@ -5,15 +5,18 @@ Organizers: Xi Lin and Vik Shirvaikar.
 * **Time**: every Friday **10:00-11:00 BST** (unless specified)
 * **Location**: Meeting Room 3, 3rd Floor of the Statistics Department (24-29 St Giles')
 
-# Schedule for MT 2023
+# Schedules
+
+## MT 2023
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
+| 17/11/2023 | Jack Foxabbott | Amortized Inference for Causal Structure Learning | [Lorch at al. (2022)](https://openreview.net/pdf?id=eV4JI-MMeX)
+| 10/11/2023 | BREAK |
+| 03/11/2023 | BREAK |
 | 27/10/2023 | Oscar Clivio | Towards Representation Learning for General Weighting Problems in Causal Inference |
 | 20/10/2023 | BREAK |
 | 13/10/2023 | Vik Shirvaikar and Dan Manela | Causal reinforcement learning |
-
-# Past Schedules
 
 ## TT 2023
 
