@@ -11,7 +11,7 @@ Weekday | Time | Meeting|
 |Wednesdays |1100-1200| [Elevenses & Research Talks](https://github.com/oxcsml/ML_bazaar/wiki/Elevenses-&-Research-Talks) | |
 |Wednesdays |1600-1700| [[Deep and Probabilistic Machine Learning]]  |
 |Fridays |1000-1100| [[Causal Inference]]  | 
-|Fridays (see dates)| 1100-1230| [[Learning Theory and Statistical Optimization]] |
+|Fridays (see dates)| 1615-1715| [[Learning Theory and Statistical Optimization]] |
 |Fridays |1530-1630| [[Seminar]] |
 
 Other machine learning meetings across Oxford:
