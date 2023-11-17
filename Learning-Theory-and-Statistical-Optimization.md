@@ -8,7 +8,7 @@ This term, the meetings will take place from 16:15 - 17:15 every Friday (check t
 ### Michaelmas 2023
 Date | Speaker | Title
 ----- | ------- | ------
-01/12 | Charlie London | TBC
+01/12 | Charlie London | Generalization Bounds via Convex Analysis [(paper)](https://arxiv.org/pdf/2202.04985.pdf)
 24/11 | Sam Howard | Optimal Transport, Sinkhorn's Algorithm and the Entropic Mapping Estimator [(paper)](https://arxiv.org/pdf/2109.12004.pdf)
 17/11 | Carlo Alfano | Ordering-based Conditions for Global Convergence of Policy Gradient Methods [(paper)](https://nips.cc/virtual/2023/oral/73818)
 10/11 | -- | --
