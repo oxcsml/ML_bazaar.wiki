@@ -1,18 +1,21 @@
 In these meetings, we invite speakers to present on a variety of topics addressing theoretical aspects of machine learning. These meetings are open to members of any department.
 
 This term, the meetings will take place from 16:15 - 17:15 every Friday (check the schedule below). They will take place in the small lecture theatre in the Department of Statistics. For people who wish to attend remotely – please contact Alex for access to the Zoom call.
+
 **Organisers**: [Patrick Rebeschini](http://www.stats.ox.ac.uk/~rebeschi/), [Alex Buna-Marginean](https://www.stats.ox.ac.uk/people/alex-buna-marginean)
 ## Schedule
 
 ### Michaelmas 2023
 Date | Speaker | Title
 ----- | ------- | ------
-03/11 | Alex Buna-Marginean | First order methods through Fenchel games  
+01/12 | Charlie London | TBC
+24/11 | Sam Howard | Optimal Transport, Sinkhorn's Algorithm and the Entropic Mapping Estimator [(paper)](https://arxiv.org/pdf/2109.12004.pdf)
+17/11 | Carlo Alfano | Ordering-based Conditions for Global Convergence of Policy Gradient Methods [(paper)](https://nips.cc/virtual/2023/oral/73818)
+10/11 | -- | --
+03/11 | Alex Buna-Marginean | First Order Methods through Fenchel Games  [(paper)](https://arxiv.org/pdf/2111.11309.pdf)
 
 ***
 ## Previous talks
-For notes and more information, refer to the [old github page](https://github.com/TomasVaskevicius/learning-and-statistical
-optimization).
 
 ### Trinity 2023
 Date | Speaker | Title
@@ -53,3 +56,5 @@ Week | Speaker | Title
 6 | Carlo Alfano | On the Theory of Policy Gradient Methods: Optimality, Approximation, and Distribution Shift
 7 | Tyler Farghly | A Non-Asymptotic Analysis of Stochastic Gradient Langevin Dynamics
 8 | Tomas Vaskevicius | Fast Rates and Sparse Linear Prediction
+
+For notes and more information, refer to the [old github page](https://github.com/TomasVaskevicius/learning-and-statistical-optimization).
