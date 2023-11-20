@@ -22,6 +22,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2023.11.10 | 1.00pm | Small Lecture Theatre | Bobby He | Simplifying Transformer Blocks |
 | 2023.11.10 | 2.00pm | Small Lecture Theatre | Nicolas Flammarion | Saddle-to-saddle dynamics in diagonal linear networks |
 | 2023.11.17 | 2.00pm | Small Lecture Theatre | Laurence Midgley | Flow Annealed Importance Sampling Bootstrap |
+| 2023.11.24 | 2.00pm | Small Lecture Theatre | Richard Turner | Neural Processes for Environmental Prediction |
 
 
 # Talks for Trinity Term 2023
