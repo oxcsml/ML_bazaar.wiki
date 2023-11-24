@@ -11,6 +11,8 @@ Organizers: Xi Lin and Vik Shirvaikar.
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
+| 01/12/2023 | Xi Lin | Data fusion: method review and case study |
+| 24/11/2023 | BREAK |
 | 17/11/2023 | Jack Foxabbott | Amortized Inference for Causal Structure Learning | [Lorch at al. (2022)](https://openreview.net/pdf?id=eV4JI-MMeX)
 | 10/11/2023 | BREAK |
 | 03/11/2023 | BREAK |
