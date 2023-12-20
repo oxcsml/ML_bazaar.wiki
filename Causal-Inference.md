@@ -2,7 +2,7 @@ In the causal inference reading group, we discuss papers and books related to ca
 
 Organizers: Xi Lin and Vik Shirvaikar.
 
-* **Time**: every Friday **10:00-11:00 BST** (unless specified)
+* **Time**: every Friday **10:00-11:00 GMT/BST** (unless specified)
 * **Location**: Meeting Room 3, 3rd Floor of the Statistics Department (24-29 St Giles')
 
 # Schedules
