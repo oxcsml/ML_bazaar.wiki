@@ -11,9 +11,9 @@ Organizers: Xi Lin and Vik Shirvaikar.
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
-| 12/01/2024 | Linying Yang | TBD |
-| 19/01/2024 | Dan Manela and Vik Shirvaikar | Double/debiased machine learning (part 1) | [Chernozhukov at al. (2018)](https://academic.oup.com/ectj/article/21/1/C1/5056401?login=true)
-| 26/01/2024 | Dan Manela and Vik Shirvaikar | Double/debiased machine learning (part 2) | [Chernozhukov at al. (2018)](https://academic.oup.com/ectj/article/21/1/C1/5056401?login=true)
+| 12/01/2024 | Linying Yang | Offline policy learning | [Jin et al. (2023)](https://arxiv.org/pdf/2212.09900.pdf)
+| 19/01/2024 | Dan Manela and Vik Shirvaikar | Double/debiased machine learning (part 1) | [Chernozhukov et al. (2018)](https://academic.oup.com/ectj/article/21/1/C1/5056401?login=true)
+| 26/01/2024 | Dan Manela and Vik Shirvaikar | Double/debiased machine learning (part 2) | [Chernozhukov et al. (2018)](https://academic.oup.com/ectj/article/21/1/C1/5056401?login=true)
 | 02/02/2024 | Robin Evans | TBD |
 | 09/02/2024 | Andrew Yiu | TBD |
 | 16/02/2024 | Ziyu Wang | TBD |
