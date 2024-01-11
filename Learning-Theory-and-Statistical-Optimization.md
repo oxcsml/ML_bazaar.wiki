@@ -5,6 +5,14 @@ This term, the meetings will take place from 16:15 - 17:15 every Friday (check t
 **Organisers**: [Patrick Rebeschini](http://www.stats.ox.ac.uk/~rebeschi/), [Alex Buna-Marginean](https://www.stats.ox.ac.uk/people/alex-buna-marginean)
 ## Schedule
 
+### Hilary 2024
+Date | Speaker | Title
+----- | ------- | ------
+07/03 | TBA | TBA
+29/02 | TBA | TBA
+22/02 | Emmeran Johnshon | TBA
+15/02 | Amitis Shidani | TBA
+
 ### Michaelmas 2023
 Date | Speaker | Title
 ----- | ------- | ------
