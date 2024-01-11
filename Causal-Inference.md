@@ -7,6 +7,22 @@ Organizers: Xi Lin and Vik Shirvaikar.
 
 # Schedules
 
+## HT 2024 (planned)
+
+| Date           | Presenter  | Title                  | Paper(s)  |
+|----------------|------------|------------------------|-----------|
+| 12/01/2024 | Linying Yang | TBD |
+| 19/01/2024 | Dan Manela and Vik Shirvaikar | Double/debiased machine learning (part 1) |
+| 26/01/2024 | Dan Manela and Vik Shirvaikar | Double/debiased machine learning (part 1) |
+| 02/02/2024 | Robin Evans | TBD |
+| 09/02/2024 | Andrew Yiu | TBD |
+| 16/02/2024 | Ziyu Wang | TBD |
+| 23/02/2024 | Xi Lin | TBD |
+| 01/03/2024 (4 PM) | Oscar Clivio | TBD |
+| 08/03/2024 | Frank Windmeijer | TBD |
+| 15/03/2024 | Fatima Kasenally | TBD |
+| 22/03/2024 | Jack Foxabbott | TBD |
+
 ## MT 2023
 
 | Date           | Presenter  | Title                  | Paper(s)  |
@@ -51,7 +67,7 @@ Organizers: Xi Lin and Vik Shirvaikar.
 | 25/11/2022  | Robin Evans | Nested Markov Properties for Acyclic Directed Mixed Graphs | [Richardson et al. (2022)](https://arxiv.org/abs/1701.06686)
 | 18/11/2022  | Vik Shirvaikar | Causal Forests | [Wager and Athey (2018)](https://www.tandfonline.com/doi/abs/10.1080/01621459.2017.1319839); [Athey, Tibshirani and Wager (2018)](https://arxiv.org/pdf/1610.01271.pdf)
 | 11/11/2022  | Frank Windmeijer  | Falsification Adaptive Set | [Masten and Poirier (2021)](https://onlinelibrary.wiley.com/doi/abs/10.3982/ECTA17969)
-| 4/11/2022   | Dan Manela   | Mitigating hidden confounders in Multiple Causal Inference |[Wang and Blei (2018)](https://arxiv.org/abs/1805.06826); [Bia et al. (2020)](http://proceedings.mlr.press/v119/bica20a/bica20a.pdf)
+| 04/11/2022   | Dan Manela   | Mitigating hidden confounders in Multiple Causal Inference |[Wang and Blei (2018)](https://arxiv.org/abs/1805.06826); [Bia et al. (2020)](http://proceedings.mlr.press/v119/bica20a/bica20a.pdf)
 | 28/10/2022  | Yuchen Zhu (UCL)     | Causal Inference with Treatment Measurement Error: A Nonparametric Instrumental Variable Approach |[Zhu et al. (2022)](https://arxiv.org/abs/2206.09186)
 | 21/10/2022  | Xi Lin     | Decision-theoretic perspective of causal inference | [Dawid (2020)](https://arxiv.org/abs/2004.12493)
 | 14/10/2022  | Zhongyi Hu | Markov equivalence for margins of DAGs [(Recording)](https://unioxfordnexus-my.sharepoint.com/:v:/r/personal/scro4203_ox_ac_uk/Documents/Recordings/Causal%20Inference%20Reading%20Group-20221014_100400-Meeting%20Recording.mp4?csf=1&web=1&e=mLhoa2) | [Hu and Evans (2020)](https://proceedings.mlr.press/v124/hu20a.html); [Claassen and Bucur (2022)](https://proceedings.mlr.press/v180/claassen22a.html); [Wienöbst et al. (2022)](https://proceedings.mlr.press/v180/wienobst22a.html)|
@@ -96,7 +112,7 @@ Organizers: Xi Lin and Vik Shirvaikar.
 | 26/11/2021 | Zhongyi Hu | Maximal Ancestral Graph Structure Learning via Exact Search | [Rantanen et al. (2021)](https://www.auai.org/uai2021/pdf/uai2021.479.pdf) |
 | 19/11/2021 | Robert Hu | Causal Discovery | |
 | 12/11/2021 | Robin Evans | Proximal Causal Inference | [Cui et al. (2020)](https://arxiv.org/abs/2011.08411)|
-| 04/11/2021 (14:00) | Xi Lin | Combining Experimental and Observational Data to Estimate Treatment Effects on Long Term Outcomes | [Athey et al. (2020)](https://arxiv.org/abs/2006.09676) |
+| 04/11/2021 (2 PM) | Xi Lin | Combining Experimental and Observational Data to Estimate Treatment Effects on Long Term Outcomes | [Athey et al. (2020)](https://arxiv.org/abs/2006.09676) |
 | 28/10/2021 | Jake Fawkes | Invariant risk minimization | [Arjovsky et al. (2019)](https://arxiv.org/abs/1907.02893) |
 | 21/10/2021  | Zhongyi Hu | Causal inference by using invariant prediction |[Peters et al. (2016)](https://rss.onlinelibrary.wiley.com/doi/full/10.1111/rssb.12167) |
 | 07/10/2021 | Faaiz Taufiq | Path specific effects | [Avin, Shpitser, Pearl. (2005)](https://escholarship.org/content/qt45x689gq/qt45x689gq.pdf); [Shpitser and Pearl (2006)](https://arxiv.org/ftp/arxiv/papers/1206/1206.6876.pdf); [Shpitser and Tchetgen Tchetgen (2016)](https://projecteuclid.org/journals/annals-of-statistics/volume-44/issue-6/Causal-inference-with-a-graphical-hierarchy-of-interventions/10.1214/15-AOS1411.full)  |
@@ -109,10 +125,10 @@ Organizers: Xi Lin and Vik Shirvaikar.
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
 | 26/08/2021 | Bohao Yao | Identification Conditions | [Tian and Pearl (2002)](https://www.aaai.org/Papers/AAAI/2002/AAAI02-085.pdf) |
-| 19/08/2021 (14:00) | Zhongyi Hu  | Semiparametric Inference For Causal Effects In Graphical Models With Hidden Variables | [Bhattacharya et al. (2020)](https://arxiv.org/abs/2003.12659) |
+| 19/08/2021 (2 PM) | Zhongyi Hu  | Semiparametric Inference For Causal Effects In Graphical Models With Hidden Variables | [Bhattacharya et al. (2020)](https://arxiv.org/abs/2003.12659) |
 | 12/08/2021 | Robin Evans | Causal ID Algorithm | [Jung, Tian and Bareinboim, 2021](https://www.aaai.org/AAAI21Papers/AAAI-8987.JungY.pdf) |
 | 05/08/2021 | Jake Fawkes | Explainability via Influence Functions | [Koh and Liang, 2017](http://proceedings.mlr.press/v70/koh17a/koh17a.pdf); [Alaa and van der Schaar, 2019](http://proceedings.mlr.press/v97/alaa19a/alaa19a.pdf) |
-| 29/07/2021 (11:30) | Oscar Clivio | Double/debiased machine learning for treatment and structural parameters | |
+| 29/07/2021 (11:30 AM) | Oscar Clivio | Double/debiased machine learning for treatment and structural parameters | |
 
 ## TT 2021
 
@@ -120,7 +136,7 @@ Organizers: Xi Lin and Vik Shirvaikar.
 |----------------|------------|------------------------|-----------|
 | 01/07/2021 | Jake Fawkes | Semiparametric theory for causal mediation analysis | [Tchetgen Tchetgen and Shpitser, 2012](https://arxiv.org/abs/1210.4654) |
 | 24/06/2021 | BREAK |
-| 17/06/2021 (11:30) | Robin Evans | Semiparametric Theory and Missing Data (chapter 13) and Levy's Tutorial | [Levy, 2019](https://arxiv.org/abs/1903.01706) |
+| 17/06/2021 (11:30 AM) | Robin Evans | Semiparametric Theory and Missing Data (chapter 13) and Levy's Tutorial | [Levy, 2019](https://arxiv.org/abs/1903.01706) |
 | 10/06/2021 | Zhongyi Hu | Semiparametric Theory and Missing Data (chapter 8) | |
 | 03/06/2021 | Bohao Yao  | Semiparametric Theory and Missing Data (chapter 7) | |
 | 27/05/2021 | Bruce Liu  | Semiparametric Theory and Missing Data (chapter 6) | |
