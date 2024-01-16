@@ -8,8 +8,8 @@ This term, the meetings will take place from 16:15 - 17:15 every Friday (check t
 ### Hilary 2024
 Date | Speaker | Title
 ----- | ------- | ------
-07/03 | TBA | TBA
-29/02 | TBA | TBA
+07/03 | Šimon Váry | TBA
+29/02 | Peter Potaptchik | TBA
 22/02 | Emmeran Johnshon | TBA
 15/02 | Amitis Shidani | TBA
 
