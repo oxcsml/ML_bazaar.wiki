@@ -4,12 +4,12 @@ In these meetings, we invite speakers to present on a variety of topics addressi
 ## Schedule
 
 ### Hilary 2024
-This term, the meetings will take place from 16:15 - 17:15 every Thursday of weeks 5, 6, 7, and 8. They will take place in the Small Lecture Theatre or the Open Research Area, in the Department of Statistics.
+This term, the meetings will take place from 16:15 - 17:15 every Thursday of weeks 5, 6, 7, and 8. They will take place in the Small Lecture Theatre or the Open Research Zone, in the Department of Statistics.
 
 Date | Location | Speaker | Title 
 ----- | ------- | ------ | -----
-07/03 | ORA | Šimon Váry | TBA 
-29/02 | ORA | Peter Potaptchik | TBA
+07/03 | ORZ | Šimon Váry | TBA 
+29/02 | ORZ | Peter Potaptchik | TBA
 22/02 | SLT | Emmeran Johnshon | TBA
 15/02 | SLT | Amitis Shidani | Information Theory, Generative Process and Contrastive Learning
 
