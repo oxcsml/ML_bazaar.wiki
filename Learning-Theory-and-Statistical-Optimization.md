@@ -1,17 +1,17 @@
-In these meetings, we invite speakers to present on a variety of topics addressing theoretical aspects of machine learning. These meetings are open to members of any department.
-
-This term, the meetings will take place from 16:15 - 17:15 every Friday (check the schedule below). They will take place in the small lecture theatre in the Department of Statistics. For people who wish to attend remotely – please contact Alex for access to the Zoom call.
+In these meetings, we invite speakers to present on a variety of topics addressing theoretical aspects of machine learning. These meetings are open to members of any department. For people who wish to attend remotely – please contact Alex for access to the Zoom call.
 
 **Organisers**: [Patrick Rebeschini](http://www.stats.ox.ac.uk/~rebeschi/), [Alex Buna-Marginean](https://www.stats.ox.ac.uk/people/alex-buna-marginean)
 ## Schedule
 
 ### Hilary 2024
-Date | Speaker | Title
------ | ------- | ------
-07/03 | Šimon Váry | TBA
-29/02 | Peter Potaptchik | TBA
-22/02 | Emmeran Johnshon | TBA
-15/02 | Amitis Shidani | Information Theory, Generative Process and Contrastive Learning
+This term, the meetings will take place from 16:15 - 17:15 every Thursday of weeks 5, 6, 7, and 8. They will take place in the Small Lecture Theatre or the Open Research Area, in the Department of Statistics.
+
+Date | Location | Speaker | Title | Location
+----- | ------- | ------ | -----
+07/03 | ORA | Šimon Váry | TBA 
+29/02 | ORA | Peter Potaptchik | TBA
+22/02 | SLT | Emmeran Johnshon | TBA
+15/02 | SLT | Amitis Shidani | Information Theory, Generative Process and Contrastive Learning
 
 ### Michaelmas 2023
 Date | Speaker | Title
