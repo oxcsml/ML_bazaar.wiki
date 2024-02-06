@@ -11,7 +11,7 @@ Date | Speaker | Title
 07/03 | Šimon Váry | TBA
 29/02 | Peter Potaptchik | TBA
 22/02 | Emmeran Johnshon | TBA
-15/02 | Amitis Shidani | TBA
+15/02 | Amitis Shidani | Information Theory, Generative Process and Contrastive Learning
 
 ### Michaelmas 2023
 Date | Speaker | Title
