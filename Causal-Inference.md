@@ -7,21 +7,29 @@ Organizers: Xi Lin and Vik Shirvaikar.
 
 # Schedules
 
-## HT 2024 (planned)
+## HT 2024
+
+### Planned Talks
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
-| 12/01/2024 | Linying Yang | Offline policy learning | [Jin et al. (2023)](https://arxiv.org/pdf/2212.09900.pdf)
-| 19/01/2024 | Dan Manela and Vik Shirvaikar | Double/debiased machine learning (part 1) | [Chernozhukov et al. (2018)](https://academic.oup.com/ectj/article/21/1/C1/5056401?login=true)
-| 26/01/2024 | Dan Manela and Vik Shirvaikar | Double/debiased machine learning (part 2) | [Chernozhukov et al. (2018)](https://academic.oup.com/ectj/article/21/1/C1/5056401?login=true)
-| 02/02/2024 | Robin Evans | Causal Discovery with Latent Variables | [Cai et al. (2019)](https://proceedings.neurips.cc/paper/2019/hash/8c66bb19847dd8c21413c5c8c9d68306-Abstract.html) [Chen et al. (2022)](https://ojs.aaai.org/index.php/AAAI/article/view/20585) [Dong et al. (2023)](https://arxiv.org/abs/2312.11001) [Huang et al. (2022)](https://arxiv.org/abs/2210.01798) [Kong et al. (2023)](https://arxiv.org/abs/2306.07916) [Salehkaleybar et al. (2020)](https://jmlr.org/papers/v21/19-260.html) [Xie et al. (2020)](https://proceedings.neurips.cc/paper/2020/hash/aa475604668730af60a0a87cc92604da-Abstract.html)
-| 09/02/2024 | Andrew Yiu | TBD |
-| 16/02/2024 | Ziyu Wang | TBD |
-| 23/02/2024 | Xi Lin | TBD |
-| 01/03/2024 (4 PM) | Oscar Clivio | TBD |
-| 08/03/2024 | Frank Windmeijer | TBD |
-| 15/03/2024 | Fatima Kasenally | TBD |
 | 22/03/2024 | Jack Foxabbott | TBD |
+| 15/03/2024 | Fatima Kasenally | TBD |
+| 08/03/2024 | Frank Windmeijer | TBD |
+| 01/03/2024 (4 PM) | Oscar Clivio | TBD |
+| 23/02/2024 | Andrew Yiu | Semi-parametric inference (part 2) | |
+| 16/02/2024 | Ziyu Wang | Weak Instruments | |
+
+### Presented Talks
+
+| Date           | Presenter  | Title                  | Paper(s)  |
+|----------------|------------|------------------------|-----------|
+| 09/02/2024 | Andrew Yiu | Semi-parametric inference | |
+| 02/02/2024 | Robin Evans | Causal Discovery with Latent Variables | [Chen et al. (2022)](https://ojs.aaai.org/index.php/AAAI/article/view/20585) [Dong et al. (2023)](https://arxiv.org/abs/2312.11001) [Huang et al. (2022)](https://arxiv.org/abs/2210.01798)  [Xie et al. (2020)](https://proceedings.neurips.cc/paper/2020/hash/aa475604668730af60a0a87cc92604da-Abstract.html)
+| 26/01/2024 | Dan Manela and Vik Shirvaikar | Double/debiased machine learning (part 2) | [Chernozhukov et al. (2018)](https://academic.oup.com/ectj/article/21/1/C1/5056401?login=true)
+| 19/01/2024 | Dan Manela and Vik Shirvaikar | Double/debiased machine learning (part 1) | [Chernozhukov et al. (2018)](https://academic.oup.com/ectj/article/21/1/C1/5056401?login=true)
+| 12/01/2024 | Linying Yang | Offline policy learning | [Jin et al. (2023)](https://arxiv.org/pdf/2212.09900.pdf)
+
 
 ## MT 2023
 
