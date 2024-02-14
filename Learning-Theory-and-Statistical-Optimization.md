@@ -10,7 +10,7 @@ Date | Location | Speaker | Title
 ----- | ------- | ------ | -----
 07/03 | ORZ | Šimon Váry | TBA 
 29/02 | ORZ | Peter Potaptchik | TBA
-22/02 | SLT | Emmeran Johnshon | TBA
+22/02 | SLT | Emmeran Johnshon | The role of switching cost on minimax rates in online learning
 15/02 | SLT | Amitis Shidani | Information Theory, Generative Process and Contrastive Learning
 
 ### Michaelmas 2023
