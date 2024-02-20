@@ -17,14 +17,14 @@ Organizers: Xi Lin and Vik Shirvaikar.
 | 15/03/2024 | Fatima Kasenally | TBD |
 | 08/03/2024 | Frank Windmeijer | TBD |
 | 01/03/2024 (4 PM) | Oscar Clivio | TBD |
-| 23/02/2024 | Andrew Yiu | Semi-parametric inference (part 2) | |
-| 16/02/2024 | Ziyu Wang | Weak Instruments | |
+| 23/02/2024 | Andrew Yiu | Intro to semiparametric theory (part 2) |
 
 ### Presented Talks
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
-| 09/02/2024 | Andrew Yiu | Semi-parametric inference | |
+| 16/02/2024 | Ziyu Wang | Selection of valid instruments | [Windmeijer (2019)](https://academic.oup.com/ectj/article/22/1/1/5317152) [Windmeijer et al. (2019)](https://www.tandfonline.com/doi/full/10.1080/01621459.2018.1498346) [Windmeijer et al. (2021)](https://academic.oup.com/jrsssb/article/83/4/752/7056021)
+| 09/02/2024 | Andrew Yiu | Intro to semiparametric theory (part 1) | 
 | 02/02/2024 | Robin Evans | Causal Discovery with Latent Variables | [Chen et al. (2022)](https://ojs.aaai.org/index.php/AAAI/article/view/20585) [Dong et al. (2023)](https://arxiv.org/abs/2312.11001) [Huang et al. (2022)](https://arxiv.org/abs/2210.01798)  [Xie et al. (2020)](https://proceedings.neurips.cc/paper/2020/hash/aa475604668730af60a0a87cc92604da-Abstract.html)
 | 26/01/2024 | Dan Manela and Vik Shirvaikar | Double/debiased machine learning (part 2) | [Chernozhukov et al. (2018)](https://academic.oup.com/ectj/article/21/1/C1/5056401?login=true)
 | 19/01/2024 | Dan Manela and Vik Shirvaikar | Double/debiased machine learning (part 1) | [Chernozhukov et al. (2018)](https://academic.oup.com/ectj/article/21/1/C1/5056401?login=true)
