@@ -9,7 +9,7 @@ This term, the meetings will take place from 16:15 - 17:15 every Thursday of wee
 Date | Location | Speaker | Title 
 ----- | ------- | ------ | -----
 07/03 | ORZ | Šimon Váry | Optimization without retraction on the random generalized Stiefel manifold 
-29/02 | ORZ | Peter Potaptchik | TBA
+29/02 | ORZ | Peter Potaptchik | Diffusion models in infinite dimensions
 22/02 | SLT | Emmeran Johnshon | The role of switching cost on minimax rates in online learning
 15/02 | SLT | Amitis Shidani | Information Theory, Generative Process and Contrastive Learning
 
