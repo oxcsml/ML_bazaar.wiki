@@ -16,7 +16,7 @@ Organizers: Xi Lin and Vik Shirvaikar.
 | 22/03/2024 | Jack Foxabbott | TBD |
 | 15/03/2024 | Fatima Kasenally | TBD |
 | 08/03/2024 | Frank Windmeijer | TBD |
-| 01/03/2024 (4 PM) | Oscar Clivio | Causal reasoning in LLMs | [Yang et al. (2024)] (https://openreview.net/forum?id=mRwgczYZFJ)
+| 01/03/2024 (4 PM) | Oscar Clivio | Causal reasoning in LLMs | [Yang et al. (2024)](https://openreview.net/forum?id=mRwgczYZFJ)
 
 
 ### Presented Talks
