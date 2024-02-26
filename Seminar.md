@@ -15,6 +15,8 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2024.01.19 | 2.00pm | Small Lecture Theatre | Rebecca Lewis  | High-dimensional logistic regression with separated data |
 | 2024.02.02 | 2.00pm | Small Lecture Theatre | Alessandro Barp  | What is a distribution? Constructing a geometric backbone for statistical methodologies |
 | 2024.02.16 | 2.00pm | Small Lecture Theatre | Laurence Aitchison | Deep kernel processes and machines |
+| 2024.02.22 | 2.00pm | Small Lecture Theatre | David Burt | Consistent Validation for Predictive Methods in Spatial Settings |
+| 2024.03.01 | 2.00pm | Small Lecture Theatre | Thomas Berrett | Nonparametric tests of Missing Completely At Random |
 
 
 # Talks for Michaelmas Term 2023
