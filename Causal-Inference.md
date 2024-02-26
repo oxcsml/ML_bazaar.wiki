@@ -16,13 +16,13 @@ Organizers: Xi Lin and Vik Shirvaikar.
 | 22/03/2024 | Jack Foxabbott | TBD |
 | 15/03/2024 | Fatima Kasenally | TBD |
 | 08/03/2024 | Frank Windmeijer | TBD |
-| 01/03/2024 (4 PM) | Oscar Clivio | TBD |
-| 23/02/2024 | Andrew Yiu | Intro to semiparametric theory (part 2) |
+| 01/03/2024 (4 PM) | Oscar Clivio | Causal reasoning in LLMs | [Yang et al. (2024)] (https://openreview.net/forum?id=mRwgczYZFJ)
 
 ### Presented Talks
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
+| 23/02/2024 | Andrew Yiu | Intro to semiparametric theory (part 2) |
 | 16/02/2024 | Ziyu Wang | Selection of valid instruments | [Windmeijer (2019)](https://academic.oup.com/ectj/article/22/1/1/5317152) [Windmeijer et al. (2019)](https://www.tandfonline.com/doi/full/10.1080/01621459.2018.1498346) [Windmeijer et al. (2021)](https://academic.oup.com/jrsssb/article/83/4/752/7056021)
 | 09/02/2024 | Andrew Yiu | Intro to semiparametric theory (part 1) | 
 | 02/02/2024 | Robin Evans | Causal Discovery with Latent Variables | [Chen et al. (2022)](https://ojs.aaai.org/index.php/AAAI/article/view/20585) [Dong et al. (2023)](https://arxiv.org/abs/2312.11001) [Huang et al. (2022)](https://arxiv.org/abs/2210.01798)  [Xie et al. (2020)](https://proceedings.neurips.cc/paper/2020/hash/aa475604668730af60a0a87cc92604da-Abstract.html)
