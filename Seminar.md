@@ -17,6 +17,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2024.02.16 | 2.00pm | Small Lecture Theatre | Laurence Aitchison | Deep kernel processes and machines |
 | 2024.02.22 | 2.00pm | Small Lecture Theatre | David Burt | Consistent Validation for Predictive Methods in Spatial Settings |
 | 2024.03.01 | 2.00pm | Small Lecture Theatre | Thomas Berrett | Nonparametric tests of Missing Completely At Random |
+| 2024.03.08 | 2.00pm | Large Lecture Theatre | Mathieu Gerber | Online parameter and state estimation in state space models |
 
 
 # Talks for Michaelmas Term 2023
