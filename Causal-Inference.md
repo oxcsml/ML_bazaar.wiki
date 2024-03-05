@@ -13,16 +13,15 @@ Organizers: Xi Lin and Vik Shirvaikar.
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
-| 22/03/2024 | Jack Foxabbott | TBD |
 | 15/03/2024 | Fatima Kasenally | TBD |
 | 08/03/2024 | Frank Windmeijer | The Falsification Adaptive Set in Linear Models with Instrumental Variables that Violate the Exogeneity or Exclusion Restriction | [Apfel and Windmeijer (2022)](https://arxiv.org/abs/2212.04814)
-| 01/03/2024 (4 PM) | Oscar Clivio | Causal reasoning in LLMs | [Yang et al. (2024)](https://openreview.net/forum?id=mRwgczYZFJ)
 
 
 ### Presented Talks
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
+| 01/03/2024 (4 PM) | Oscar Clivio | Causal reasoning in LLMs | [Yang et al. (2024)](https://openreview.net/forum?id=mRwgczYZFJ)
 | 23/02/2024 | Andrew Yiu | Intro to semiparametric theory (part 2) |
 | 16/02/2024 | Ziyu Wang | Selection of valid instruments | [Windmeijer (2019)](https://academic.oup.com/ectj/article/22/1/1/5317152) [Windmeijer et al. (2019)](https://www.tandfonline.com/doi/full/10.1080/01621459.2018.1498346) [Windmeijer et al. (2021)](https://academic.oup.com/jrsssb/article/83/4/752/7056021)
 | 09/02/2024 | Andrew Yiu | Intro to semiparametric theory (part 1) | 
