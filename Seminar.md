@@ -12,8 +12,7 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 # Talks for Trinity Term 2024
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
-| 2024.04.26 | 2.00pm | Small Lecture Theatre | Stijn Vansteelandt  |  |
-| 2024.04.26 | 3pm | Small Lecture Theatre | Murat A. Erdogdu  | |
+| 2024.04.26 | 2.00pm <br> 3.00pm | Small Lecture Theatre | Stijn Vansteelandt <br> Murat A. Erdogdu  |  |
 | 2024.05.03 | 2.00pm | Small Lecture Theatre || |
 | 2024.05.06 | 2.00pm | Small Lecture Theatre | Claudia Czado |  |
 | 2024.05.10 | 2.00pm | Small Lecture Theatre || |
