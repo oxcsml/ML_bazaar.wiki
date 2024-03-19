@@ -13,9 +13,14 @@ Organizers: Xi Lin and Vik Shirvaikar.
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
-| TBD |
-
-### Presented Talks
+| 26/04/2024 | Causal roundtable | TBD |
+| 03/05/2024 | Anthony Webster | TBD |
+| 10/05/2024 | Xi Lin | TBD |
+| 17/05/2024 | Jeffrey Tse | TBD |
+| 24/05/2024 | Jack Foxabbott | TBD |
+| 31/05/2024 | Linying Yang | TBD |
+| 07/06/2024 | Ziyu Wang | TBD |
+| 14/06/2024 | Oscar Clivio | TBD |
 
 ## HT 2024
 
