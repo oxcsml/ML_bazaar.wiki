@@ -20,7 +20,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2024.05.24 | 2.00pm | Small Lecture Theatre | Zhu (Michael) Li| |
 | 2024.05.31 | 2.00pm | Small Lecture Theatre || |
 | 2024.06.07 | 2.00pm | Small Lecture Theatre |Benjamin Guedj| |
-| 2024.06.14 | 2.00pm | Small Lecture Theatre || |
+| 2024.06.14 | 2.00pm | Small Lecture Theatre |Nikola Surjanovic| |
 
 # Talks for Hilary Term 2024
 Date | Time |           Location   | Speaker |  Topic                  |
