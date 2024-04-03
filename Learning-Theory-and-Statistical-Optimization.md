@@ -4,15 +4,14 @@ In these meetings, we invite speakers to present on a variety of topics addressi
 ## Schedule
 
 ### Trinity 2024
-This term, the meetings will take place from 16:15 - 17:15 every Tuesday of weeks 1, 3, 5, and 7, and Thursday of week 8. They will take place in the Small Lecture Theatre or the Large Lecture Theatre, in the Department of Statistics.
+This term, the meetings will take place from 16:15 - 17:15 every Tuesday of weeks 2, 5, and 7, and Thursday of week 8, in the Small Lecture Theatre of the Department of Statistics.
 
 Date | Location | Speaker | Title 
 ----- | ------- | ------ | -----
 13/06 | SLT | Johannes Müller | TBA
 04/06 | SLT | Maria-Alexa Tudose | TBA 
 21/05 | SLT | Sílvia Casacuberta Puig | TBA
-07/05 | SLT | TBA | TBA
-23/04 | LLT | TBA | TBA
+30/04 | SLT | Eugenio Clerico | TBA
 
 ### Hilary 2024
 Date | Location | Speaker | Title 
