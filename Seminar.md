@@ -14,7 +14,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
 | 2024.04.10 | 2.00pm  | Small Lecture Theatre |Mareike Hasenpflug | Geodesic slice sampling on Riemannian manifolds |
 | 2024.04.19 | 2.00pm | Small Lecture Theatre |Umut Simsekli|  |
-| 2024.04.26 | 2.00pm <br> 3.00pm | Small Lecture Theatre | Stijn Vansteelandt <br> Murat A. Erdogdu  |  |
+| 2024.04.26 <br> (Week 1) | 2.00pm <br> 3.00pm | Small Lecture Theatre | Stijn Vansteelandt <br> Murat A. Erdogdu  |  |
 | 2024.04.30 | 2.00pm | Small Lecture Theatre | Francesca Panero| |
 | 2024.05.06 | 2.00pm | Small Lecture Theatre | Claudia Czado | Vine copula-based regression models |
 | 2024.05.10 | 2.00pm | Small Lecture Theatre || |
