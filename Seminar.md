@@ -13,7 +13,7 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
 | 2024.04.10 | 2.00pm  | Small Lecture Theatre |Mareike Hasenpflug | Geodesic slice sampling on Riemannian manifolds |
-| 2024.04.19 | 2.00pm | Small Lecture Theatre |Umut Simsekli|  |
+| 2024.04.19 | 2.00pm | Small Lecture Theatre |Umut Simsekli| Implicit Compressibility of Overparametrized Neural Networks Trained with Heavy-Tailed SGD |
 | 2024.04.26 <br> (Week 1) | 2.00pm <br> 3.00pm | Small Lecture Theatre | Stijn Vansteelandt <br> Murat A. Erdogdu  |  |
 | 2024.04.30 <br> (Week 2)  | 2.00pm | Small Lecture Theatre | Francesca Panero| |
 | 2024.05.06 <br> (Week 3)  | 2.00pm | Small Lecture Theatre | Claudia Czado | Vine copula-based regression models |
