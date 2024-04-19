@@ -14,7 +14,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
 | 2024.04.10 | 2.00pm  | Small Lecture Theatre |Mareike Hasenpflug | Geodesic slice sampling on Riemannian manifolds |
 | 2024.04.19 | 2.00pm | Small Lecture Theatre |Umut Simsekli| Implicit compressibility of overparametrized neural networks trained with heavy-tailed SGD |
-| 2024.04.25 <br> (Week 1) | 4.00pm | LG.04 | Murat A. Erdogdu  |  Feature Learning in Two-layer Neural Networks: The Effect of Data Covariance |
+| 2024.04.25 <br> (Week 1) | 4.00pm | LG.04 | Murat A. Erdogdu  |  Feature learning in two-layer neural networks: the effect of data covariance |
 | 2024.04.26 <br> (Week 1) | 2.00pm | Small Lecture Theatre | Stijn Vansteelandt |  |
 | 2024.04.30 <br> (Week 2)  | 2.00pm | Small Lecture Theatre | Francesca Panero| Modeling sparse networks with Bayesian Nonparametrics |
 | 2024.05.06 <br> (Week 3)  | 2.00pm | Small Lecture Theatre | Claudia Czado | Vine copula-based regression models |
