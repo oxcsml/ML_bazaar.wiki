@@ -10,7 +10,7 @@ Date | Location | Speaker | Title
 ----- | ------- | ------ | -----
 13/06 | SLT | Johannes Müller | TBA
 04/06 | SLT | Maria-Alexa Tudose | TBA 
-21/05 | SLT | Sílvia Casacuberta Puig | TBA
+21/05 | SLT | Sílvia Casacuberta Puig | Omniprediction: A new paradigm for loss minimization [(paper)](https://arxiv.org/pdf/2109.05389.pdf)
 30/04 | SLT | Eugenio Clerico | From coin betting to mean estimation and generalisation bounds
 
 ### Hilary 2024
