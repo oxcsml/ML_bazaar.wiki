@@ -15,7 +15,7 @@ Organizers: Xi Lin and Vik Shirvaikar.
 |----------------|------------|------------------------|-----------|
 | 26/04/2024 | Causal roundtable | _Lightning talks from Jack Foxabbott, Lucile Ter-Minassian, and Xi Lin_ |
 | 03/05/2024 | Anthony Webster | Causal attribution fractions - estimating the impact of smoking and BMI on the prevalence of diseases | [Webster (2022)](https://www.nature.com/articles/s41598-022-23877-4)
-| 10/05/2024 | Xi Lin | TBD |
+| 10/05/2024 | Ziwei Mei | Robust Instrumental Analysis for Multiple Treatments: Identification Conditions and Uniform Inference |
 | 17/05/2024 | Jeffrey Tse | TBD |
 | 24/05/2024 | Jack Foxabbott | TBD |
 | 31/05/2024 | Linying Yang | TBD |
