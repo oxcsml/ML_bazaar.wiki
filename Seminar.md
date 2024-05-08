@@ -18,11 +18,11 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2024.04.26 <br> (Week 1) | 2.00pm | Small Lecture Theatre | Stijn Vansteelandt | Assumption-lean modeling and orthogonal learning conditional average treatment effects |
 | 2024.04.30 <br> (Week 2)  | 2.00pm | Small Lecture Theatre | Francesca Panero| Modeling sparse networks with Bayesian nonparametrics |
 | 2024.05.06 <br> (Week 3)  | 2.00pm | Small Lecture Theatre | Claudia Czado | Vine copula-based regression models |
-| 2024.05.17 <br> (Week 4) | 2.00pm | Small Lecture Theatre || |
+| 2024.05.17 <br> (Week 4) | 2.00pm | Small Lecture Theatre |Florian Pfaff|Recursive Bayesian Estimation on Periodic Manifolds and Beyond |
 | 2024.05.24 <br> (Week 5) | 2.00pm | Small Lecture Theatre | Zhu (Michael) Li| |
 | 2024.05.31 <br> (Week 6) | 2.00pm | Small Lecture Theatre || |
 | 2024.06.07 <br> (Week 7) | 2.00pm | Small Lecture Theatre |Benjamin Guedj| |
-| 2024.06.14 <br> (Week 8) | 2.00pm | Small Lecture Theatre |Nikola Surjanovic| |
+| 2024.06.14 <br> (Week 8) | 2.00pm | Small Lecture Theatre || |
 
 # Talks for Hilary Term 2024
 Date | Time |           Location   | Speaker |  Topic                  |
