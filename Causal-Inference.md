@@ -7,22 +7,28 @@ Organizers: Xi Lin and Vik Shirvaikar.
 
 # Schedules
 
-## TT 2024
-
-### Planned Talks
+## Planned Talks
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
-| 26/04/2024 | Causal roundtable | _Lightning talks from Jack Foxabbott, Lucile Ter-Minassian, and Xi Lin_ |
-| 03/05/2024 | Anthony Webster | Causal attribution fractions - estimating the impact of smoking and BMI on the prevalence of diseases | [Webster (2022)](https://www.nature.com/articles/s41598-022-23877-4)
-| 10/05/2024 | Ziwei Mei | Robust Instrumental Analysis for Multiple Treatments: Identification Conditions and Uniform Inference |
-| 17/05/2024 | Jeffrey Tse | Instrumental Variables Estimation with Some Invalid Instruments |
 | 24/05/2024 | Jack Foxabbott | TBD |
 | 31/05/2024 | Linying Yang | TBD |
 | 07/06/2024 | Ziyu Wang | TBD |
 | 14/06/2024 | Oscar Clivio | TBD |
 
-## HT 2024
+## Previous Talks
+
+### TT 2024
+
+| Date           | Presenter  | Title                  | Paper(s)  |
+|----------------|------------|------------------------|-----------|
+| 17/05/2024 | Jeffrey Tse | Instrumental Variables Estimation with Some Invalid Instruments |
+| 10/05/2024 | Ziwei Mei | Robust Instrumental Analysis for Multiple Treatments: Identification Conditions and Uniform Inference |
+| 03/05/2024 | Anthony Webster | Causal attribution fractions - estimating the impact of smoking and BMI on the prevalence of diseases | [Webster (2022)](https://www.nature.com/articles/s41598-022-23877-4)
+| 26/04/2024 | Causal roundtable | _Lightning talks from Jack Foxabbott, Lucile Ter-Minassian, and Xi Lin_ |
+
+
+### HT 2024
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
@@ -37,7 +43,7 @@ Organizers: Xi Lin and Vik Shirvaikar.
 | 12/01/2024 | Linying Yang | Offline policy learning | [Jin et al. (2023)](https://arxiv.org/pdf/2212.09900.pdf)
 
 
-## MT 2023
+### MT 2023
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
@@ -50,7 +56,7 @@ Organizers: Xi Lin and Vik Shirvaikar.
 | 20/10/2023 | BREAK |
 | 13/10/2023 | Vik Shirvaikar and Dan Manela | Causal reinforcement learning |
 
-## TT 2023
+### TT 2023
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
@@ -60,7 +66,7 @@ Organizers: Xi Lin and Vik Shirvaikar.
 | 05/05/2023 | Jakob Zeitler | Introduction to Partial Identification | [Zeitler and Silva (2022)](https://arxiv.org/abs/2202.13851); [Padh et al. (2023)](https://arxiv.org/abs/2202.10806)
 | 28/04/2023 | Linying Yang | CausalEGM: A General Causal Inference Framework by Encoding Generative Modelling |[Liu, Chen and Wong (2023)](https://arxiv.org/abs/2212.05925)
 
-## HT 2023
+### HT 2023
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
@@ -74,7 +80,7 @@ Organizers: Xi Lin and Vik Shirvaikar.
 | 27/01/2023 | Oscar Clivio | Dynamic treatment regimes | 
 | 20/01/2023 | Zhongyi Hu | Randomization tests | [Yao and Zhao (2022)](https://arxiv.org/pdf/2203.10980.pdf), [Yao and Zhao (2021)](https://arxiv.org/pdf/2104.10618.pdf)
 
-## MT 2022
+### MT 2022
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
@@ -86,7 +92,7 @@ Organizers: Xi Lin and Vik Shirvaikar.
 | 21/10/2022  | Xi Lin     | Decision-theoretic perspective of causal inference | [Dawid (2020)](https://arxiv.org/abs/2004.12493)
 | 14/10/2022  | Zhongyi Hu | Markov equivalence for margins of DAGs [(Recording)](https://unioxfordnexus-my.sharepoint.com/:v:/r/personal/scro4203_ox_ac_uk/Documents/Recordings/Causal%20Inference%20Reading%20Group-20221014_100400-Meeting%20Recording.mp4?csf=1&web=1&e=mLhoa2) | [Hu and Evans (2020)](https://proceedings.mlr.press/v124/hu20a.html); [Claassen and Bucur (2022)](https://proceedings.mlr.press/v180/claassen22a.html); [Wienöbst et al. (2022)](https://proceedings.mlr.press/v180/wienobst22a.html)|
 
-## TT 2022
+### TT 2022
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
@@ -99,7 +105,7 @@ Organizers: Xi Lin and Vik Shirvaikar.
 | 06/05/2022 | Frank Windmeijer | Proximal Learning [(Recording)](https://unioxfordnexus-my.sharepoint.com/personal/scro4203_ox_ac_uk/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fscro4203%5Fox%5Fac%5Fuk%2FDocuments%2FRecordings%2FCausal%20Inference%20Reading%20Group%2D20220506%5F100431%2DMeeting%20Recording%2Emp4&parent=%2Fpersonal%2Fscro4203%5Fox%5Fac%5Fuk%2FDocuments%2FRecordings&ga=1) |[Mastouri et al. (2021)](http://proceedings.mlr.press/v139/mastouri21a/mastouri21a.pdf)|
 | 29/04/2022 | Xi Lin | Bespoke Instrumental Variables [(Recording)](https://unioxfordnexus-my.sharepoint.com/personal/scro4203_ox_ac_uk/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fscro4203%5Fox%5Fac%5Fuk%2FDocuments%2FRecordings%2FCausal%20Inference%20Reading%20Group%2D20220429%5F100358%2DMeeting%20Recording%2Emp4&parent=%2Fpersonal%2Fscro4203%5Fox%5Fac%5Fuk%2FDocuments%2FRecordings&ga=1) |[Richardson and Tchetgen Tchetgen (2021)](https://academic.oup.com/aje/advance-article)|
 
-## HT 2022
+### HT 2022
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
@@ -117,7 +123,7 @@ Organizers: Xi Lin and Vik Shirvaikar.
 | 14/01/2022 | Ryan Carey | Why Fair Labels Can Yield Unfair Predictions: Graphical Conditions for Introduced Unfairness | |
 | 07/01/2022 | Faaiz Taufiq | Conformal Inference of Counterfactuals and Individual Treatment Effects | [Lei et al. (2021)](https://arxiv.org/abs/2006.06138) |
 
-## MT 2021
+### MT 2021
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
@@ -134,7 +140,7 @@ Organizers: Xi Lin and Vik Shirvaikar.
 | 23/09/2021 | Ryan Carey  | po-Calculus and Path Specific Effects | [Malinsky et al. (2019)](http://proceedings.mlr.press/v89/malinsky19b.html) |
 | 16/09/2021 | Robin Evans | Identifiability with hidden variables and selection bias | [Evans and Didelez (2015)](http://www.stats.ox.ac.uk/~evans/recover2.pdf) |
 
-## LV 2021
+### LV 2021
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
@@ -144,7 +150,7 @@ Organizers: Xi Lin and Vik Shirvaikar.
 | 05/08/2021 | Jake Fawkes | Explainability via Influence Functions | [Koh and Liang, 2017](http://proceedings.mlr.press/v70/koh17a/koh17a.pdf); [Alaa and van der Schaar, 2019](http://proceedings.mlr.press/v97/alaa19a/alaa19a.pdf) |
 | 29/07/2021 (11:30 AM) | Oscar Clivio | Double/debiased machine learning for treatment and structural parameters | |
 
-## TT 2021
+### TT 2021
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
