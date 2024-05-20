@@ -12,7 +12,7 @@ Weekday | Time | Meeting|
 |Wednesdays |1600-1700| [[Deep and Probabilistic Machine Learning]]  |
 |Fridays |1000-1100| [[Causal Inference]]  | 
 |Fridays (see dates)| 1615-1715| [[Learning Theory and Statistical Optimization]] |
-|Fridays |1530-1630| [[Seminar]] |
+|Fridays |1400-1500| [[Seminar]] |
 
 Other machine learning meetings across Oxford:
 * Deep Reinforcement Learning reading group (CS)
