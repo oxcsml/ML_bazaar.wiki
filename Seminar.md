@@ -9,7 +9,7 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 * Contact: oxcsml-seminars@stats.ox.ac.uk
 * Recorded talks: [Oxford Statistics Podcasts](https://podcasts.ox.ac.uk/series/department-statistics)
 
-# Talks for Trinity Term 2024
+### Talks for Trinity Term 2024
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
 | 2024.04.10 | 2.00pm  | Small Lecture Theatre |Mareike Hasenpflug | Geodesic slice sampling on Riemannian manifolds |
@@ -20,11 +20,9 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2024.05.06 <br> (Week 3)  | 2.00pm | Small Lecture Theatre | Claudia Czado | Vine copula-based regression models |
 | 2024.05.17 <br> (Week 4) | 2.00pm | Small Lecture Theatre |Florian Pfaff|Recursive Bayesian estimation on periodic manifolds and beyond |
 | 2024.05.24 <br> (Week 5) | 2.00pm | Small Lecture Theatre | Zhu (Michael) Li| Nonlinear meta-learning can guarantee faster rates |
-| 2024.05.31 <br> (Week 6) | 2.00pm | Small Lecture Theatre || |
 | 2024.06.07 <br> (Week 7) | 2.00pm | Small Lecture Theatre |Benjamin Guedj|On generalisation and learning|
-| 2024.06.14 <br> (Week 8) | 2.00pm | Small Lecture Theatre || |
 
-# Talks for Hilary Term 2024
+### Talks for Hilary Term 2024
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
 | 2024.01.19 | 2.00pm | Small Lecture Theatre | Rebecca Lewis  | High-dimensional logistic regression with separated data |
@@ -35,7 +33,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2024.03.08 | 2.00pm | Large Lecture Theatre | Mathieu Gerber | Online parameter and state estimation in state space models |
 
 
-# Talks for Michaelmas Term 2023
+### Talks for Michaelmas Term 2023
 
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
@@ -52,7 +50,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2023.12.01 | 2.00pm | Small Lecture Theatre | Antonio Orvieto | Long-range reasoning on graphs without attention |
 
 
-# Talks for Trinity Term 2023
+### Talks for Trinity Term 2023
 
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
@@ -71,7 +69,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2023.06.23 | 2pm | Small Lecture Theatre | Sifan Liu | An Exact Sampler for Inference after Polyhedral Model Selection |
 
 
-# Talks for Hilary Term 2023
+### Talks for Hilary Term 2023
 
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
@@ -86,7 +84,6 @@ Date | Time |           Location   | Speaker |  Topic                  |
 |  | 4pm |  | Gergely Neu  | Optimistic Planning by Regularized Dynamic Programming |
 | 2023.03.10 | 4pm  |  | Tui Nolan  | Orthogonal Bayesian Functional Principal Components Analysis |
 
-## Previous talks
 
 ### Talks for Michaelmas Term 2022
 
@@ -95,7 +92,6 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2022.11.18 | 2:30pm | Large Lecture Theatre | Jakob Foerster  | Opponent-Shaping and Interference in General-Sum Games |
 | 2022.11.25 | 2:30pm | Large Lecture Theatre | Hongseok Yang  | Learning Symmetric Rules with SATNet |
 | 2022.12.02 | 2:30pm | Large Lecture Theatre | Francesca Panero | Achieving fairness with a simple ridge penalty |
-
 
 
 ### Talks for Trinity Term 2022
