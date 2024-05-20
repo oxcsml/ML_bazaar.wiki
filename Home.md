@@ -3,7 +3,7 @@ Welcome to the ML bazaar wiki!
 
 Below is the schedule for the upcoming weekly meetings of the [OxCSML](http://csml.stats.ox.ac.uk/) research group, which can also be found on the OxCSML calendar: [web](https://calendar.google.com/calendar/embed?src=2e61326erj9qkh58cngvu0cqk4%40group.calendar.google.com&ctz=Europe%2FLondon) || [iCal](https://calendar.google.com/calendar/ical/2e61326erj9qkh58cngvu0cqk4%40group.calendar.google.com/public/basic.ics).
 
-Most meetings at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB).
+Most meetings are at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB).
 
 ### Schedule
 Weekday | Time | Meeting|                           
@@ -12,7 +12,7 @@ Weekday | Time | Meeting|
 |Wednesdays |1600-1700| [[Deep and Probabilistic Machine Learning]]  |
 |Fridays |1000-1100| [[Causal Inference]]  | 
 |Fridays (see dates)| 1615-1715| [[Learning Theory and Statistical Optimization]] |
-|Fridays |1400-1500| [[Seminar]] |
+|Fridays |1400-1500| [[OxCSML Seminar]] |
 
 Other machine learning meetings across Oxford:
 * Deep Reinforcement Learning reading group (CS)
