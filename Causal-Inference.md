@@ -11,8 +11,8 @@ Organizers: Xi Lin and Vik Shirvaikar.
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
-| 24/05/2024 | Jack Foxabbott | TBD |
-| 31/05/2024 | Linying Yang | TBD |
+| 24/05/2024 | Jack Foxabbott | A Causal Model of Theory-of-Mind in AI Agents |
+| 31/05/2024 | Linying Yang | Estimand selection |
 | 07/06/2024 | Ziyu Wang | TBD |
 | 14/06/2024 | Oscar Clivio | TBD |
 
