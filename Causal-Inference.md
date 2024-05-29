@@ -13,7 +13,7 @@ Organizers: Xi Lin and Vik Shirvaikar.
 |----------------|------------|------------------------|-----------|
 | 31/05/2024 | Linying Yang | Estimand selection |
 | 07/06/2024 | Qinyu Li | Estimation of Continuous Treatment Effects |
-| 14/06/2024 | TBD | TBD |
+| 14/06/2024 | Zijian Guo | TBD |
 
 ## Previous Talks
 
