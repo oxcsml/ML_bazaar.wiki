@@ -11,7 +11,6 @@ Organizers: Xi Lin and Vik Shirvaikar.
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
-| 24/05/2024 | Jack Foxabbott | A Causal Model of Theory-of-Mind in AI Agents |
 | 31/05/2024 | Linying Yang | Estimand selection |
 | 07/06/2024 | Ziyu Wang | TBD |
 | 14/06/2024 | Oscar Clivio | TBD |
@@ -22,6 +21,7 @@ Organizers: Xi Lin and Vik Shirvaikar.
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
+| 24/05/2024 | Jack Foxabbott | A Causal Model of Theory-of-Mind in AI Agents |
 | 17/05/2024 | Jeffrey Tse | Instrumental Variables Estimation with Some Invalid Instruments |
 | 10/05/2024 | Ziwei Mei | Robust Instrumental Analysis for Multiple Treatments: Identification Conditions and Uniform Inference |
 | 03/05/2024 | Anthony Webster | Causal attribution fractions - estimating the impact of smoking and BMI on the prevalence of diseases | [Webster (2022)](https://www.nature.com/articles/s41598-022-23877-4)
