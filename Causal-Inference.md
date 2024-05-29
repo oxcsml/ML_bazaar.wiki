@@ -12,8 +12,8 @@ Organizers: Xi Lin and Vik Shirvaikar.
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
 | 31/05/2024 | Linying Yang | Estimand selection |
-| 07/06/2024 | Ziyu Wang | TBD |
-| 14/06/2024 | Oscar Clivio | TBD |
+| 07/06/2024 | Qinyu Li | Estimation of Continuous Treatment Effects |
+| 14/06/2024 | TBD | TBD |
 
 ## Previous Talks
 
