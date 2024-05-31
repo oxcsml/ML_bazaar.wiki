@@ -11,8 +11,7 @@ Organizers: Xi Lin and Vik Shirvaikar.
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
-| 31/05/2024 | Linying Yang | Estimand selection |
-| 07/06/2024 | Qinyu Li | Estimation of Continuous Treatment Effects |
+| 07/06/2024 | Linying Yang | Estimand selection |
 | 14/06/2024 | Zijian Guo | TBD |
 
 ## Previous Talks
@@ -21,6 +20,7 @@ Organizers: Xi Lin and Vik Shirvaikar.
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
+| 31/05/2024 | BREAK |
 | 24/05/2024 | Jack Foxabbott | A Causal Model of Theory-of-Mind in AI Agents |
 | 17/05/2024 | Jeffrey Tse | Instrumental Variables Estimation with Some Invalid Instruments |
 | 10/05/2024 | Ziwei Mei | Robust Instrumental Analysis for Multiple Treatments: Identification Conditions and Uniform Inference |
