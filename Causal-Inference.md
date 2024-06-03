@@ -1,6 +1,6 @@
 In the causal inference reading group, we discuss papers and books related to causal inference and graphical models.
 
-Organizers: Xi Lin and Vik Shirvaikar.
+Organizers: Xi Lin (xi.lin at stats.ox.ac.uk) and Vik Shirvaikar (vik.shirvaikar at spc.ox.ac.uk). Contact us with any questions, or to be added to the internal mailing list!
 
 * **Time**: every Friday **10:00-11:00 GMT/BST** (unless specified)
 * **Location**: Meeting Room 3, 3rd Floor of the Statistics Department (24-29 St Giles')
