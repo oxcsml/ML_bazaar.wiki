@@ -21,7 +21,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2024.05.17 <br> (Week 4) | 2.00pm | Small Lecture Theatre |Florian Pfaff|Recursive Bayesian estimation on periodic manifolds and beyond |
 | 2024.05.24 <br> (Week 5) | 2.00pm | Small Lecture Theatre | Zhu (Michael) Li| Nonlinear meta-learning can guarantee faster rates |
 | 2024.06.07 <br> (Week 7) | 2.00pm | Small Lecture Theatre |Benjamin Guedj|On generalisation and learning|
-| 2024.06.20 <br> (Week 9) | 1.00am | Open Research Zone |Pang Wei|Reliable and responsible data use: retrieval-based models and synthetic data|
+| 2024.06.20 <br> (Week 9) | 11.00am | Open Research Zone |Pang Wei|Reliable and responsible data use: retrieval-based models and synthetic data|
 
 ### Talks for Hilary Term 2024
 Date | Time |           Location   | Speaker |  Topic                  |
