@@ -9,10 +9,7 @@ Organizers: Xi Lin (xi.lin at stats.ox.ac.uk) and Vik Shirvaikar (vik.shirvaikar
 
 ## Planned Talks
 
-| Date           | Presenter  | Title                  | Paper(s)  |
-|----------------|------------|------------------------|-----------|
-| 07/06/2024 | Linying Yang | Estimand selection |
-| 14/06/2024 | Zijian Guo | Robust Causal Inference with Possibly Invalid Instruments: Post-selection Problems and A Solution Using Searching and Sampling | [Guo (2023)](https://academic.oup.com/jrsssb/article-pdf/85/3/959/50859817/qkad049.pdf)
+The reading group is now on break for summer and will resume in Michelmas 2024!
 
 ## Previous Talks
 
@@ -20,6 +17,8 @@ Organizers: Xi Lin (xi.lin at stats.ox.ac.uk) and Vik Shirvaikar (vik.shirvaikar
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
+| 14/06/2024 | Zijian Guo | Robust Causal Inference with Possibly Invalid Instruments: Post-selection Problems and A Solution Using Searching and Sampling | [Guo (2023)](https://academic.oup.com/jrsssb/article-pdf/85/3/959/50859817/qkad049.pdf)
+| 07/06/2024 | Linying Yang | Estimand selection |
 | 31/05/2024 | BREAK |
 | 24/05/2024 | Jack Foxabbott | A Causal Model of Theory-of-Mind in AI Agents |
 | 17/05/2024 | Jeffrey Tse | Instrumental Variables Estimation with Some Invalid Instruments |
