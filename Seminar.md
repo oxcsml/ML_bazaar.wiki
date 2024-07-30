@@ -23,6 +23,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2024.06.07 <br> (Week 7) | 2.00pm | Small Lecture Theatre |Benjamin Guedj|On generalisation and learning|
 | 2024.06.12 <br> (Week 8) | 10.30am | Open Research Zone |Pang Wei Koh|Reliable and responsible data use: retrieval-based models and synthetic data|
 | 2024.07.26 <br>  | 4.00pm| Small Lecture Theatre |Andrej Risteski| The statistical cost of score-based losses|
+| 2024.08.09 <br>  | 4.00pm| Small Lecture Theatre |Taeyoung Kim| Transformers can perform distributionally-robust optimisation through in-context learning|
 
 
 ### Talks for Hilary Term 2024
