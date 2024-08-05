@@ -9,21 +9,26 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 * Contact: oxcsml-seminars@stats.ox.ac.uk
 * Recorded talks: [Oxford Statistics Podcasts](https://podcasts.ox.ac.uk/series/department-statistics)
 
+### Talks for Summer 2024
+Date | Time |           Location   | Speaker |  Topic                  |
+|----------------|--------------|----------------|------------------------|-----------|
+| 2024.07.26 <br>  | 4.00pm| Small Lecture Theatre |Andrej Risteski| The statistical cost of score-based losses|
+| 2024.08.09 <br>  | 4.00pm| Small Lecture Theatre |Taeyoung Kim| Transformers can perform distributionally-robust optimisation through in-context learning|
+
+
 ### Talks for Trinity Term 2024
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
 | 2024.04.10 | 2.00pm  | Small Lecture Theatre |Mareike Hasenpflug | Geodesic slice sampling on Riemannian manifolds |
 | 2024.04.19 | 2.00pm | Small Lecture Theatre |Umut Simsekli| Implicit compressibility of overparametrized neural networks trained with heavy-tailed SGD |
-| 2024.04.25 <br> (Week 1) | 4.00pm | LG.04 | Murat A. Erdogdu  |  Feature learning in two-layer neural networks: the effect of data covariance |
-| 2024.04.26 <br> (Week 1) | 2.00pm | Small Lecture Theatre | Stijn Vansteelandt | Assumption-lean modeling and orthogonal learning conditional average treatment effects |
-| 2024.04.30 <br> (Week 2)  | 2.00pm | Small Lecture Theatre | Francesca Panero| Modeling sparse networks with Bayesian nonparametrics |
-| 2024.05.06 <br> (Week 3)  | 2.00pm | Small Lecture Theatre | Claudia Czado | Vine copula-based regression models |
-| 2024.05.17 <br> (Week 4) | 2.00pm | Small Lecture Theatre |Florian Pfaff|Recursive Bayesian estimation on periodic manifolds and beyond |
-| 2024.05.24 <br> (Week 5) | 2.00pm | Small Lecture Theatre | Zhu (Michael) Li| Nonlinear meta-learning can guarantee faster rates |
-| 2024.06.07 <br> (Week 7) | 2.00pm | Small Lecture Theatre |Benjamin Guedj|On generalisation and learning|
-| 2024.06.12 <br> (Week 8) | 10.30am | Open Research Zone |Pang Wei Koh|Reliable and responsible data use: retrieval-based models and synthetic data|
-| 2024.07.26 <br>  | 4.00pm| Small Lecture Theatre |Andrej Risteski| The statistical cost of score-based losses|
-| 2024.08.09 <br>  | 4.00pm| Small Lecture Theatre |Taeyoung Kim| Transformers can perform distributionally-robust optimisation through in-context learning|
+| 2024.04.25  | 4.00pm | LG.04 | Murat A. Erdogdu  |  Feature learning in two-layer neural networks: the effect of data covariance |
+| 2024.04.26  | 2.00pm | Small Lecture Theatre | Stijn Vansteelandt | Assumption-lean modeling and orthogonal learning conditional average treatment effects |
+| 2024.04.30  | 2.00pm | Small Lecture Theatre | Francesca Panero| Modeling sparse networks with Bayesian nonparametrics |
+| 2024.05.06   | 2.00pm | Small Lecture Theatre | Claudia Czado | Vine copula-based regression models |
+| 2024.05.17  | 2.00pm | Small Lecture Theatre |Florian Pfaff|Recursive Bayesian estimation on periodic manifolds and beyond |
+| 2024.05.24 | 2.00pm | Small Lecture Theatre | Zhu (Michael) Li| Nonlinear meta-learning can guarantee faster rates |
+| 2024.06.07  | 2.00pm | Small Lecture Theatre |Benjamin Guedj|On generalisation and learning|
+| 2024.06.12 | 10.30am | Open Research Zone |Pang Wei Koh|Reliable and responsible data use: retrieval-based models and synthetic data|
 
 
 ### Talks for Hilary Term 2024
