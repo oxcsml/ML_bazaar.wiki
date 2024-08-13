@@ -8,7 +8,7 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 * Contact: oxcsml-seminars@stats.ox.ac.uk
 * Recorded talks: [Oxford Statistics Podcasts](https://podcasts.ox.ac.uk/series/department-statistics)
 
-### Talks for Michaelmas 2024
+### Talks for Michaelmas Term 2024
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
 | 2024.10.18 <br>  | 4.00pm| Small Lecture Theatre |Jeremias Knoblauch| T.B.D.|
