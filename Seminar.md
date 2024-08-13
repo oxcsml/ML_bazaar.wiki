@@ -11,8 +11,8 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 ### Talks for Michaelmas 2024
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
-| 2024.10.18 <br>  | 4.00pm| Small Lecture Theatre |Jeremias Knoblauch| |
-| 2024.10.25 <br>  | 4.00pm| Small Lecture Theatre |Nikola Konstantinov| |
+| 2024.10.18 <br>  | 4.00pm| Small Lecture Theatre |Jeremias Knoblauch| T.B.D.|
+| 2024.10.25 <br>  | 4.00pm| Small Lecture Theatre |Nikola Konstantinov| T.B.D.|
 
 ### Talks for Summer 2024
 Date | Time |           Location   | Speaker |  Topic                  |
