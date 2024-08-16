@@ -3,6 +3,8 @@ In these meetings, we invite speakers to present on a variety of topics addressi
 **Organisers**: [Patrick Rebeschini](http://www.stats.ox.ac.uk/~rebeschi/), [Alex Buna-Marginean](https://www.stats.ox.ac.uk/people/alex-buna-marginean)
 ## Schedule
 
+### Michaelmas 2024
+
 ### Trinity 2024
 This term, the meetings will take place from 16:15 - 17:15 every Tuesday of weeks 2, 5, and 7, and Thursday of week 8, in the Small Lecture Theatre of the Department of Statistics.
 
