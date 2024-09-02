@@ -13,7 +13,11 @@ Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
 | 2024.10.18 <br>  | 4.00pm| Small Lecture Theatre |Jeremias Knoblauch| T.B.D.|
 | 2024.10.25 <br>  | 4.00pm| Small Lecture Theatre |Nikola Konstantinov| T.B.D.|
-| 2024.11.2 <br>  | 4.00pm| Small Lecture Theatre |Yingzhen Li| T.B.D.|
+| 2024.11.01 <br>  | 4.00pm| Small Lecture Theatre |||
+| 2024.11.08 <br>  | 4.00pm| Small Lecture Theatre |||
+| 2024.11.15 <br>  | 4.00pm| Small Lecture Theatre |||
+| 2024.11.22 <br>  | 4.00pm| Small Lecture Theatre |Yingzhen Li| T.B.D.|
+| 2024.11.29 <br>  | 4.00pm| Small Lecture Theatre |||
 | 2024.12.06 <br>  | 4.00pm| Small Lecture Theatre |Mona Azadkia| T.B.D.|
 
 ### Talks for Summer 2024
