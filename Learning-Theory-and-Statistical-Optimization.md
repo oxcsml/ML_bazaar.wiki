@@ -1,12 +1,21 @@
-In these meetings, we invite speakers to present on a variety of topics addressing theoretical aspects of machine learning. These meetings are open to members of any department. For people who wish to attend remotely – please contact Alex for access to the Zoom call.
+In these meetings, we invite speakers to present on a variety of topics addressing theoretical aspects of machine learning. These meetings are open to members of any department. For people who wish to attend remotely – please contact Simon for access to the Zoom call.
 
-**Organisers**: [Patrick Rebeschini](http://www.stats.ox.ac.uk/~rebeschi/), [Alex Buna-Marginean](https://www.stats.ox.ac.uk/people/alex-buna-marginean)
+**Organisers**: [Patrick Rebeschini](http://www.stats.ox.ac.uk/~rebeschi/), [Simon Vary](https://simonvary.github.io)
 ## Schedule
 
 ### Michaelmas 2024
 
+This term, the meetings will take place from 16:15 - 17:15 every Wednesdays of weeks 2, 4, 6, and 7, in the Small Seminar Room (LG.04) of the Department of Statistics.
+
+Date | Location | Speaker | Title 
+----- | ------- | ------ | -----
+23/10 | LG.04 | TBA | TBA
+06/11 | LG.04 | TBA | TBA
+20/11 | LG.04 | TBA | TBA
+27/11 | **LG.03** | TBA | TBA
+
+
 ### Trinity 2024
-This term, the meetings will take place from 16:15 - 17:15 every Tuesday of weeks 2, 5, and 7, and Thursday of week 8, in the Small Lecture Theatre of the Department of Statistics.
 
 Date | Location | Speaker | Title 
 ----- | ------- | ------ | -----
