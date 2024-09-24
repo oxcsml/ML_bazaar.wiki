@@ -17,7 +17,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2024.11.08 <br>  | 4.00pm| Small Lecture Theatre |||
 | 2024.11.13 <br>  | 11.00pm| Small Lecture Theatre |Nikolas Nusken|T.B.D.|
 | 2024.11.22 <br>  | 4.00pm| Small Lecture Theatre |Yingzhen Li| T.B.D.|
-| 2024.11.29 <br>  | 4.00pm| Small Lecture Theatre |||
+| 2024.11.29 <br>  | 4.00pm| Small Lecture Theatre |Tingting Zhu| T.B.D.|
 | 2024.12.06 <br>  | 4.00pm| Small Lecture Theatre |Mona Azadkia| T.B.D.|
 
 ### Talks for Summer 2024
