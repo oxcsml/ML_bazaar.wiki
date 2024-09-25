@@ -11,7 +11,7 @@ Date | Location | Speaker | Title
 ----- | ------- | ------ | -----
 23/10 | LG.04 | TBA | TBA
 06/11 | LG.04 | TBA | TBA
-20/11 | LG.04 | TBA | TBA
+20/11 | LG.04 | Shirley Xiaoqi Liu | TBA
 27/11 | **LG.03** | TBA | TBA
 
 
