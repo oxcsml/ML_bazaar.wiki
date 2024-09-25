@@ -1,6 +1,6 @@
 In these meetings, we invite speakers to present on a variety of topics addressing theoretical aspects of machine learning. These meetings are open to members of any department. For people who wish to attend remotely – please contact Simon for access to the Zoom call.
 
-**Organisers**: [Patrick Rebeschini](http://www.stats.ox.ac.uk/~rebeschi/), [Simon Vary](https://simonvary.github.io)
+**Organisers**: [Patrick Rebeschini](http://www.stats.ox.ac.uk/~rebeschi/), [Varun Kanade](https://www.cs.ox.ac.uk/people/varun.kanade/website/) [Simon Vary](https://simonvary.github.io)
 ## Schedule
 
 ### Michaelmas 2024
