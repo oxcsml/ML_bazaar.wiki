@@ -11,14 +11,14 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 ### Talks for Michaelmas Term 2024
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
-| 2024.10.18 <br>  | 4.00pm| Small Lecture Theatre |Jeremias Knoblauch| T.B.D.|
-| 2024.10.25 <br>  | 4.00pm| Small Lecture Theatre |Nikola Konstantinov| T.B.D.|
+| 2024.10.18 <br>  | 4.00pm| Small Lecture Theatre |Jeremias Knoblauch| TBD
+| 2024.10.25 <br>  | 4.00pm| Small Lecture Theatre |Nikola Konstantinov| TBD|
 | 2024.11.01 <br>  | 4.00pm| Small Lecture Theatre |||
-| 2024.11.08 <br>  | 4.00pm| Small Lecture Theatre |||
+| 2024.11.08 <br>  | 4.00pm| Small Lecture Theatre |Miha Bresar|TBD|
 | 2024.11.13 <br>  | 11.00pm| Small Lecture Theatre |Nikolas Nusken|T.B.D.|
-| 2024.11.22 <br>  | 4.00pm| Small Lecture Theatre |Yingzhen Li| T.B.D.|
-| 2024.11.29 <br>  | 4.00pm| Small Lecture Theatre |Tingting Zhu| T.B.D.|
-| 2024.12.06 <br>  | 4.00pm| Small Lecture Theatre |Mona Azadkia| T.B.D.|
+| 2024.11.22 <br>  | 4.00pm| Small Lecture Theatre |Yingzhen Li| TBD|
+| 2024.11.29 <br>  | 4.00pm| Small Lecture Theatre |Tingting Zhu| TBD|
+| 2024.12.06 <br>  | 4.00pm| Small Lecture Theatre |Mona Azadkia| TBD|
 
 ### Talks for Summer 2024
 Date | Time |           Location   | Speaker |  Topic                  |
