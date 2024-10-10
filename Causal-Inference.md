@@ -9,7 +9,9 @@ Organizers: Xi Lin (xi.lin at stats.ox.ac.uk) and Vik Shirvaikar (vik.shirvaikar
 
 ## Planned Talks
 
-The reading group is now on break for summer and will resume in Michelmas 2024!
+| Date           | Presenter  | Title                  | Paper(s)  |
+|----------------|------------|------------------------|-----------|
+| 18/10/2024 | Qinyu Li | TBD |
 
 ## Previous Talks
 
