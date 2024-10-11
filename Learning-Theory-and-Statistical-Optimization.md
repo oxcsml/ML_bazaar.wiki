@@ -5,7 +5,7 @@ In these meetings, we invite speakers to present on a variety of topics addressi
 
 ### Michaelmas 2024
 
-This term, the meetings will take place from 16:15 - 17:15 every Wednesdays of weeks 2, 4, 6, and 7, in the Small Seminar Room (LG.04) of the Department of Statistics.
+This term, the meetings will take place from 16:15 - 17:15 on Wednesdays of weeks 2, 4, 6, and 7, in the Small Seminar Room (LG.04) of the Department of Statistics.
 
 Date | Location | Speaker | Title 
 ----- | ------- | ------ | -----
