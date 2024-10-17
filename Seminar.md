@@ -11,7 +11,7 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 ### Talks for Michaelmas Term 2024
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
-| 2024.10.18 <br>  | 4.00pm| Small Lecture Theatre |Jeremias Knoblauch| Post-Bayesian Machine Learning
+| 2024.10.18 <br>  | 4.00pm| Small Lecture Theatre |Jeremias Knoblauch| Post-Bayesian machine learning
 | 2024.10.25 <br>  | 4.00pm| Small Lecture Theatre |Nikola Konstantinov| |
 | 2024.11.01 <br>  | 4.00pm| Small Lecture Theatre |||
 | 2024.11.08 <br>  | 4.00pm| Small Lecture Theatre |Miha Bresar||
