@@ -12,7 +12,7 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 Date | Time |           Location   | Speaker |  Topic                  |
 |----------------|--------------|----------------|------------------------|-----------|
 | 2024.10.18 <br>  | 4.00pm| Small Lecture Theatre |Jeremias Knoblauch| Post-Bayesian machine learning
-| 2024.10.25 <br>  | 4.00pm| Small Lecture Theatre |Nikola Konstantinov| |
+| 2024.10.25 <br>  | 4.00pm| Small Lecture Theatre |Nikola Konstantinov| Incentivizing collaboration in federated learning|
 | 2024.11.01 <br>  | 4.00pm| Small Lecture Theatre |||
 | 2024.11.08 <br>  | 4.00pm| Small Lecture Theatre |Miha Bresar||
 | 2024.11.13 <br>  | 11.00pm| Small Lecture Theatre |Nikolas Nusken||
