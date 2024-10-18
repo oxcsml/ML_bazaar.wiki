@@ -12,7 +12,7 @@ Organizers: Xi Lin (xi.lin at stats.ox.ac.uk) and Vik Shirvaikar (vik.shirvaikar
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
 | 18/10/2024 | Qinyu Li | Causal inference with continuous treatments |
-| 25/10/2024 | TBD | TBD |
+| 25/10/2024 | Ben Lambert | TBD |
 
 ## Previous Talks
 
