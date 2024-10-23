@@ -12,7 +12,8 @@ Organizers: Xi Lin (xi.lin at stats.ox.ac.uk) and Vik Shirvaikar (vik.shirvaikar
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
 | 18/10/2024 | Qinyu Li | Causal inference with continuous treatments |
-| 25/10/2024 | Ben Lambert | TBD |
+| 25/10/2024 | Robin Evans | Marginal log-linear parameters: lessons for general distributions |
+| 01/11/2024 | Joel Dyer and Nick Bishop | Accelerating decision-making with causal abstraction |
 
 ## Previous Talks
 
