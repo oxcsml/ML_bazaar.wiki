@@ -11,7 +11,7 @@ Date | Location | Speaker | Title
 ----- | ------- | ------ | -----
 23/10 | LG.04 | Arya Akhavan | Blackbox optimization in passive and active schemes
 06/11 | LG.04 | David Janz | Why and when randomised exploration works (in linear bandits)
-20/11 | LG.04 | Dorian Baudry | TBA
+20/11 | **LG.03** | Dorian Baudry | TBA
 27/11 | **LG.03** | Shirley Xiaoqi Liu | TBA
 
 
