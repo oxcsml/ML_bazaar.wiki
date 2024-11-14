@@ -16,7 +16,7 @@ Date | Time |           Location   | Speaker |  Topic                  |
 | 2024.11.01 <br>  | 4.00pm| Small Lecture Theatre |Nicholas Irons|Causally sound priors for binary experiments|
 | 2024.11.08 <br>  | 4.00pm| Small Lecture Theatre |Miha Bresar|Non-asymptotic bounds for forward processes in denoising diffusions: Ornstein-Uhlenbeck is hard to beat|
 | 2024.11.13 <br>  | 11.00pm| Small Lecture Theatre |Nikolas Nusken|Transport meets variational inference: controlled Monte Carlo diffusions|
-| 2024.11.22 <br>  | 4.00pm| Small Lecture Theatre |Yingzhen Li| |
+| 2024.11.22 <br>  | 4.00pm| Small Lecture Theatre |Yingzhen Li| Towards causal deep generative models for sequential data|
 | 2024.11.29 <br>  | 4.00pm| Small Lecture Theatre |Tingting Zhu| |
 | 2024.12.06 <br>  | 4.00pm| Small Lecture Theatre |Mona Azadkia| |
 
