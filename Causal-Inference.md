@@ -12,7 +12,7 @@ Organizers: Xi Lin (xi.lin at stats.ox.ac.uk) and Vik Shirvaikar (vik.shirvaikar
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
 | 29/11/2024 | Joel Dyer and Nick Bishop | Accelerating decision-making with causal abstraction (part 2) | [Zennaro et al. (2024)](https://arxiv.org/abs/2404.17493)
-| 22/11/2024 | Pablo Geraldo | Econometrics case study |
+| 22/11/2024 | BREAK |
 | 15/11/2024 | Vik Shirvaikar | Philosophy and causality: an introduction |
 | 08/11/2024 | Laura Battaglia and Dan Manela | Marginal Causal Flows for Validation and Inference |
 | 01/11/2024 | Joel Dyer and Nick Bishop | Accelerating decision-making with causal abstraction (part 1) | [Dyer et al. (2023)](https://arxiv.org/abs/2312.11158)
