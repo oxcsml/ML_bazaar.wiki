@@ -11,6 +11,7 @@ Organizers: Xi Lin (xi.lin at stats.ox.ac.uk) and Vik Shirvaikar (vik.shirvaikar
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
+| 06/12/2024 | Kosuke Imai | Causal Representation Learning with Generative Artificial Intelligence | [Imai and Nakamura (2024)](https://imai.fas.harvard.edu/research/LLM.html)
 | 29/11/2024 | Joel Dyer and Nick Bishop | Accelerating decision-making with causal abstraction (part 2) | [Zennaro et al. (2024)](https://arxiv.org/abs/2404.17493)
 | 22/11/2024 | BREAK |
 | 15/11/2024 | Vik Shirvaikar | Philosophy and causality: an introduction |
