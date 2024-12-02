@@ -4,7 +4,7 @@ Join our mailing list by sending a blank email to oxcsml-public+subscribe@google
 
 * Time: Fridays at 16.00-17.00 (time varies on a week-by-week basis, please see below)
 * Venue: Small/Large Lecture Theatre (and/or Zoom) at 24 St Giles, Oxford, OX1 3LB.
-* Current organisers: Desi Ivanova and Rebecca Lewis
+* Current organisers: Arya Akhavan and Amitis Shidani
 * Contact: oxcsml-seminars@stats.ox.ac.uk
 * Recorded talks: [Oxford Statistics Podcasts](https://podcasts.ox.ac.uk/series/department-statistics)
 
