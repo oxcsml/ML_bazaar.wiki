@@ -3,9 +3,19 @@ In these meetings, we invite speakers to present on a variety of topics addressi
 **Organisers**: [Patrick Rebeschini](http://www.stats.ox.ac.uk/~rebeschi/), [Varun Kanade](https://www.cs.ox.ac.uk/people/varun.kanade/website/), [Simon Vary](https://simonvary.github.io)
 ## Schedule
 
-### Michaelmas 2024
+### Hilary 2025
 
-This term, the meetings will take place from 16:15 - 17:15 on Wednesdays of weeks 2, 4, 6, and 7, in the Small Seminar Room (LG.04) of the Department of Statistics.
+This term, the meetings will take place from 16:15 - 17:15 on **Thursdays** of weeks 2, 6, 7, and 8 in the Small Seminar Room (LG.04) of the Department of Statistics.
+
+Date | Location | Speaker | Title 
+----- | ------- | ------ | -----
+30/1 | TBA| TBA | TBA
+27/2 | TBA | TBA | TBA
+6/3 | TBA | TBA | TBA
+13/3 | TBA | TBA | TBA
+
+
+### Michaelmas 2024
 
 Date | Location | Speaker | Title 
 ----- | ------- | ------ | -----
