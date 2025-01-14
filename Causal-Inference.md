@@ -7,7 +7,15 @@ Organizers: Xi Lin (xi.lin at stats.ox.ac.uk) and Vik Shirvaikar (vik.shirvaikar
 
 # Schedules
 
-## Planned Talks
+## This Term
+
+| Date           | Presenter  | Title                  | Paper(s)  |
+|----------------|------------|------------------------|-----------|
+| 17/01/2025 | Yuhao Wang | Debiased regression adjustment in completely randomized experiments with moderately high-dimensional covariates | [Lu et al. (2023)](https://arxiv.org/abs/2309.02073)
+
+## Previous Talks
+
+### MT 2024
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
@@ -19,8 +27,6 @@ Organizers: Xi Lin (xi.lin at stats.ox.ac.uk) and Vik Shirvaikar (vik.shirvaikar
 | 01/11/2024 | Joel Dyer and Nick Bishop | Accelerating decision-making with causal abstraction (part 1) | [Dyer et al. (2023)](https://arxiv.org/abs/2312.11158)
 | 25/10/2024 | Robin Evans | Marginal log-linear parameters: lessons for general distributions |
 | 18/10/2024 | Qinyu Li | Causal inference with continuous treatments |
-
-## Previous Talks
 
 ### TT 2024
 
@@ -35,7 +41,6 @@ Organizers: Xi Lin (xi.lin at stats.ox.ac.uk) and Vik Shirvaikar (vik.shirvaikar
 | 03/05/2024 | Anthony Webster | Causal attribution fractions - estimating the impact of smoking and BMI on the prevalence of diseases | [Webster (2022)](https://www.nature.com/articles/s41598-022-23877-4)
 | 26/04/2024 | Causal roundtable | _Lightning talks from Jack Foxabbott, Lucile Ter-Minassian, and Xi Lin_ |
 
-
 ### HT 2024
 
 | Date           | Presenter  | Title                  | Paper(s)  |
@@ -49,7 +54,6 @@ Organizers: Xi Lin (xi.lin at stats.ox.ac.uk) and Vik Shirvaikar (vik.shirvaikar
 | 26/01/2024 | Dan Manela and Vik Shirvaikar | Double/debiased machine learning (part 2) | [Chernozhukov et al. (2018)](https://academic.oup.com/ectj/article/21/1/C1/5056401?login=true)
 | 19/01/2024 | Dan Manela and Vik Shirvaikar | Double/debiased machine learning (part 1) | [Chernozhukov et al. (2018)](https://academic.oup.com/ectj/article/21/1/C1/5056401?login=true)
 | 12/01/2024 | Linying Yang | Offline policy learning | [Jin et al. (2023)](https://arxiv.org/pdf/2212.09900.pdf)
-
 
 ### MT 2023
 
