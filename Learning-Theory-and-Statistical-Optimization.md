@@ -5,7 +5,7 @@ In these meetings, we invite speakers to present on a variety of topics addressi
 
 ### Hilary 2025
 
-This term, the meetings will take place from 16:15 - 17:15 on **Thursdays** of weeks 2, 6, 7, and 8 in the Small Lecture Theatre (LG.03) of the Department of Statistics.
+This term, the meetings will take place from 16:15 - 17:15 on **Thursdays** of weeks 3, 6, 7, and 8 in the Small Lecture Theatre (LG.03) of the Department of Statistics.
 
 Date | Location | Speaker | Title 
 ----- | ------- | ------ | -----
