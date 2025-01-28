@@ -9,7 +9,6 @@ This term, the meetings will take place from 16:15 - 17:15 on **Thursdays** of w
 
 Date | Location | Speaker | Title 
 ----- | ------- | ------ | -----
-6/2 | LG.03| TBA | TBA
 25/2 | LG.03 | TBA | TBA
 6/3 | LG.03 | TBA | TBA
 13/3 | LG.03 | TBA | TBA
