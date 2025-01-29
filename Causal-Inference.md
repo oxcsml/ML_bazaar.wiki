@@ -11,6 +11,8 @@ Organizers: Xi Lin (xi.lin at stats.ox.ac.uk) and Vik Shirvaikar (vik.shirvaikar
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
+| 31/01/2025 | Jakob Zeitler | Expressing Cost of Causal Assumptions Through Partial Identification |
+| 24/01/2025 | BREAK |
 | 17/01/2025 | Yuhao Wang | Debiased regression adjustment in completely randomized experiments with moderately high-dimensional covariates | [Lu et al. (2023)](https://arxiv.org/abs/2309.02073)
 
 ## Previous Talks
