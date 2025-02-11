@@ -11,6 +11,7 @@ Organizers: Xi Lin (xi.lin at stats.ox.ac.uk) and Vik Shirvaikar (vik.shirvaikar
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
+| 14/02/2025 | Xi Lin | Simulating Longitudinal Data from Marginal Structural Models |
 | 07/02/2025 | Emma Prevot | The Arrow of Time: Causality and Physics |
 | 31/01/2025 | Jakob Zeitler | Expressing Cost of Causal Assumptions Through Partial Identification |
 | 24/01/2025 | BREAK |
