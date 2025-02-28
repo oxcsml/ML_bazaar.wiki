@@ -9,7 +9,7 @@ This term, the meetings will take place from 16:15 - 17:15 on **Thursdays** of w
 
 Date | Location | Speaker | Title 
 ----- | ------- | ------ | -----
-6/3 | Meeting Room 1 | Alex Buna-Marginean | TBA
+6/3 | Meeting Room 1 | Alex Buna-Marginean | First order methods for linearly separable data
 13/3 | Meeting Room 1 | Sam Howard | TBA
 20/3 | Meeting Room 1 | TBA | TBA
 
