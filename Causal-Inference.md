@@ -11,8 +11,10 @@ Organizers: Xi Lin (xi.lin at stats.ox.ac.uk) and Vik Shirvaikar (vik.shirvaikar
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
+| 21/03/2025 | Alexis Bellot | To be announced |
+| 14/03/2025 | Margot Stakenborg | To be announced |
 | 07/03/2025 | Nicholas Roy | Active Causal Discovery with Sequential Bayesian Experimental Design | [Tigas et al. (2022)](https://dl.acm.org/doi/10.5555/3600270.3602022)
-| 28/02/2025 | Jeffrey Tse | Selecting Invalid Instruments with Scaled Distances |
+| 28/02/2025 | BREAK |
 | 21/02/2025 | Frank Windmeijer | On Selecting Invalid Instruments |
 | 14/02/2025 | Xi Lin | Simulating Longitudinal Data from Marginal Structural Models |
 | 07/02/2025 | Emma Prevot | The Arrow of Time: Causality and Physics |
