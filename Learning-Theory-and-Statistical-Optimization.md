@@ -5,13 +5,13 @@ In these meetings, we invite speakers to present on a variety of topics addressi
 
 ### Hilary 2025
 
-This term, the meetings will take place from 16:15 - 17:15 on **Thursdays** of weeks 7, 8, and 9 in the Meeting Room 1 of the Department of Statistics.
+This term, the meetings will take place from 16:15 - 17:15 on **Thursdays** of weeks 7, 8, and 9 in the Meeting Room 2 and the Open Research Area (ORA) of the Department of Statistics.
 
 Date | Location | Speaker | Title 
 ----- | ------- | ------ | -----
-6/3 | Open Research Area | Alex Buna-Marginean | First order methods for linearly separable data
+6/3 | ORA | Alex Buna-Marginean | First order methods for linearly separable data
 13/3 | Meeting Room 2 | Sam Howard | Schrödinger bridge solvers and connections to mirror descent
-20/3 | Open Research Area | Jack Mayo | TBA
+20/3 | ORA | Jack Mayo | TBA
 
 ### Michaelmas 2024
 
