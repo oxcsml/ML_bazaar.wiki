@@ -2,12 +2,20 @@ In the causal inference reading group, we discuss papers and books related to ca
 
 Organizers: Xi Lin (xi.lin at stats.ox.ac.uk) and Vik Shirvaikar (vik.shirvaikar at spc.ox.ac.uk). Contact us with any questions, or to be added to the internal mailing list!
 
-* **Time**: every Friday **10:00-11:00 GMT/BST** (unless specified)
+From TT 2025, the reading group is arranged in collaboration with the Copenhagen [Pioneer Centre for SMARTbiomed](https://smartbiomed.dk/)! Featured speakers will rotate between both institutions, in addition to visiting guests as usual.
+
+* **Time**: Fridays at **10:00am UK** / **11:00am DK** (unless specified)
 * **Location**: Meeting Room 3, 3rd Floor of the Statistics Department (24-29 St Giles')
 
 # Schedules
 
 ## This Term
+
+To be announced!
+
+## Previous Talks
+
+### HT 2025
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
@@ -21,8 +29,6 @@ Organizers: Xi Lin (xi.lin at stats.ox.ac.uk) and Vik Shirvaikar (vik.shirvaikar
 | 31/01/2025 | Jakob Zeitler | Expressing Cost of Causal Assumptions Through Partial Identification |
 | 24/01/2025 | BREAK |
 | 17/01/2025 | Yuhao Wang | Debiased regression adjustment in completely randomized experiments with moderately high-dimensional covariates | [Lu et al. (2023)](https://arxiv.org/abs/2309.02073)
-
-## Previous Talks
 
 ### MT 2024
 
