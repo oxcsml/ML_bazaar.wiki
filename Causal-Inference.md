@@ -11,7 +11,9 @@ From TT 2025, the reading group is arranged in collaboration with the Copenhagen
 
 ## This Term
 
-To be announced!
+| Date           | Presenter  | Title                  | Paper(s)  |
+|----------------|------------|------------------------|-----------|
+| 02/05/2025 | Cory McCartan | Bias in Proximal and IV Estimators Under Imperfect Identification |
 
 ## Previous Talks
 
