@@ -13,6 +13,7 @@ From TT 2025, the reading group is arranged in collaboration with the Copenhagen
 
 | Date           | Presenter  | Title                  | Paper(s)  |
 |----------------|------------|------------------------|-----------|
+| 09/05/2025 | Michael Sachs | Improved small-sample inference for causal bounds |
 | 02/05/2025 | Cory McCartan | Bias in Proximal and IV Estimators Under Imperfect Identification |
 
 ## Previous Talks
