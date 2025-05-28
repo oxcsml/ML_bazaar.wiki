@@ -11,11 +11,14 @@ From TT 2025, the reading group is arranged in collaboration with the Copenhagen
 
 ## This Term
 
-| Date           | Presenter  | Title                  | Paper(s)  |
-|----------------|------------|------------------------|-----------|
-| 16/05/2025 | Jeffrey Tse | Selecting Invalid Instruments with Scaled Distances |
-| 09/05/2025 | Michael Sachs | Improved small-sample inference for causal bounds |
-| 02/05/2025 | Cory McCartan | Bias in Proximal and IV Estimators Under Imperfect Identification |
+| Date           | Presenter  | Venue | Title                  |
+|----------------|------------|-------|------------------------|
+| 06/06/2025 | Linying Yang | Oxford | Frugal, Flexible, Faithful: Causal Data Simulation via Frengression |
+| 30/05/2025 | Mark Bech Knudsen | Copenhagen | On the limitations for causal inference in Cox models with time-varying treatment |
+| 23/05/2025 | Maria Glymour | Copenhagen | Evidence Triangulation in Dementia Research |
+| 16/05/2025 | Jeffrey Tse | Oxford | Selecting Invalid Instruments with Scaled Distances |
+| 09/05/2025 | Michael Sachs | Copenhagen | Improved small-sample inference for causal bounds |
+| 02/05/2025 | Cory McCartan | Oxford | Bias in Proximal and IV Estimators Under Imperfect Identification |
 
 ## Previous Talks
 
