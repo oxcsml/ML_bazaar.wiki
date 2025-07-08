@@ -10,6 +10,11 @@ From TT 2025, the reading group is arranged in collaboration with the Copenhagen
 # Schedules
 
 ## This Term
+We are taking the summer break and will be back at October 17th, 2025!
+
+## Previous Talks
+
+### TT 2025
 
 | Date           | Presenter  | Venue | Title                  |
 |----------------|------------|-------|------------------------|
@@ -19,8 +24,6 @@ From TT 2025, the reading group is arranged in collaboration with the Copenhagen
 | 16/05/2025 | Jeffrey Tse | Oxford | Selecting Invalid Instruments with Scaled Distances |
 | 09/05/2025 | Michael Sachs | Copenhagen | Improved small-sample inference for causal bounds |
 | 02/05/2025 | Cory McCartan | Oxford | Bias in Proximal and IV Estimators Under Imperfect Identification |
-
-## Previous Talks
 
 ### HT 2025
 
