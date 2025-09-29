@@ -9,8 +9,17 @@ From TT 2025, the reading group is arranged in collaboration with the Copenhagen
 
 # Schedules
 
-## This Term
-We are taking the summer break and will be back at October 17th, 2025!
+## MT 2025
+| Date           | Presenter  | Venue | Title                  |
+|----------------|------------|-------|------------------------|
+| 17/10/2025 | Alex Gruen | Oxford |  |
+| 24/10/2025 | Daniel Manela | Oxford |  |
+| 30/10/2025 | Marie Breum | Copenhagen | |
+| 07/11/2025 | Jakob Zeitler  | Oxford |  |
+| 14/11/2025 | Christine Bang | Copenhagen | |
+| 21/11/2025 | Sydney Tucker  | Oxford |  |
+| 28/11/2025 | Paweł Morzywołek | Copenhagen |  |
+| 05/12/2025 | Michael Sachs | Copenhagen |  |
 
 ## Previous Talks
 
