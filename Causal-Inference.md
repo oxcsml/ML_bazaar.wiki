@@ -14,12 +14,12 @@ From TT 2025, the reading group is arranged in collaboration with the Copenhagen
 |----------------|------------|-------|------------------------|
 | 17/10/2025 | Alex Gruen | Oxford | ManyData: A multiple dimensional power likelihood to combine observational and experimental data |
 | 24/10/2025 | Yasin Ibrahim | Oxford |  Causal Generative Modeling for Counterfactual Brain MRI Synthesis |
-| 30/10/2025 | Marie Breum | Copenhagen | |
+| 30/10/2025 | Marie Breum | Copenhagen | Nonparametric efficient estimation of the longitudinal front-door functional |
 | 07/11/2025 | Jakob Zeitler  | Oxford |  |
 | 14/11/2025 | Christine Bang | Copenhagen | |
 | 21/11/2025 | Sydney Tucker  | Oxford |  |
 | 28/11/2025 | Paweł Morzywołek | Copenhagen |  |
-| 05/12/2025 | Michael Sachs | Copenhagen |  |
+| 05/12/2025 | Michael Sachs | Copenhagen | Deriving Linear Constraints in General DAGs for Discrete Settings |
 
 ## Previous Talks
 
