@@ -13,7 +13,7 @@ From TT 2025, the reading group is arranged in collaboration with the Copenhagen
 | Date           | Presenter  | Venue | Title                  |
 |----------------|------------|-------|------------------------|
 | 24/10/2025 | Yasin Ibrahim | Oxford |  Causal Generative Modeling for Counterfactual Brain MRI Synthesis |
-| 30/10/2025 | Marie Breum | Copenhagen | Nonparametric efficient estimation of the longitudinal front-door functional |
+| 31/10/2025 | Marie Breum | Copenhagen | Nonparametric efficient estimation of the longitudinal front-door functional |
 | 07/11/2025 | Jakob Zeitler  | Oxford |  |
 | 14/11/2025 | Christine Bang | Copenhagen | |
 | 21/11/2025 | Sydney Tucker  | Oxford |  |
