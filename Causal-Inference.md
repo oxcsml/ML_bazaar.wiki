@@ -25,8 +25,9 @@ From TT 2025, the reading group is arranged in collaboration with the Copenhagen
 
 | Date           | Presenter  | Venue | Title                  |
 |----------------|------------|-------|------------------------|
-### TT 2025
 | 17/10/2025 | Alex Gruen | Oxford | ManyData: A multiple dimensional power likelihood to combine observational and experimental data |
+
+### TT 2025
 | Date           | Presenter  | Venue | Title                  |
 |----------------|------------|-------|------------------------|
 | 06/06/2025 | Linying Yang | Oxford | Frugal, Flexible, Faithful: Causal Data Simulation via Frengression |
