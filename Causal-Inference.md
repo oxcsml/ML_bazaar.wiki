@@ -12,7 +12,7 @@ From TT 2025, the reading group is arranged in collaboration with the Copenhagen
 ## MT 2025
 | Date           | Presenter  | Venue | Title                  |
 |----------------|------------|-------|------------------------|
-| 07/11/2025 | Jakob Zeitler  | Oxford |  |
+| 07/11/2025 | Jakob Zeitler  | Oxford | Causal Microscoping: Cost-optimal scientific inquiry using multi-fidelity causal active learning |
 | 14/11/2025 | Christine Bang | Copenhagen | |
 | 21/11/2025 | Sydney Tucker  | Oxford |  |
 | 28/11/2025 | Paweł Morzywołek | Copenhagen |  |
