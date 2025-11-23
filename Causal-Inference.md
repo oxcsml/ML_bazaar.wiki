@@ -12,8 +12,7 @@ From TT 2025, the reading group is arranged in collaboration with the Copenhagen
 ## MT 2025
 | Date           | Presenter  | Venue | Title                  |
 |----------------|------------|-------|------------------------|
-| 21/11/2025 | Sydney Tucker  | Oxford | Crisis Methods for Crisis Settings: Evaluating the Effectiveness of Interventions to Protect Children Amidst War and Crisis |
-| 28/11/2025 | Paweł Morzywołek | Copenhagen |  |
+| 28/11/2025 | Paweł Morzywołek | Copenhagen | Inference on Local Variable Importance Measures for Heterogeneous Treatment Effect |
 | 05/12/2025 | Michael Sachs | Copenhagen | Deriving Linear Constraints in General DAGs for Discrete Settings |
 
 ## Previous Talks
@@ -21,6 +20,7 @@ From TT 2025, the reading group is arranged in collaboration with the Copenhagen
 
 | Date           | Presenter  | Venue | Title                  |
 |----------------|------------|-------|------------------------|
+| 21/11/2025 | Sydney Tucker  | Oxford | Crisis Methods for Crisis Settings: Evaluating the Effectiveness of Interventions to Protect Children Amidst War and Crisis |
 | 14/11/2025 | Christine Bang | Copenhagen | Causal discovery with temporal background knowledge |
 | 07/11/2025 | Jakob Zeitler  | Oxford | Causal Microscoping: Cost-optimal scientific inquiry using multi-fidelity causal active learning |
 | 31/10/2025 | Marie Breum | Copenhagen | Nonparametric efficient estimation of the longitudinal front-door functional |
