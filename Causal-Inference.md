@@ -9,8 +9,8 @@ From TT 2025, the reading group is arranged in collaboration with the Copenhagen
 
 # Schedules
 
-## HT 2025
-We are in the winter break now. Will resume the series from Januaray 30th, 2026!
+## HT 2026
+We are taking the winter break now. Will resume the series from Januaray 30th, 2026!
 
 
 ## Previous Talks
