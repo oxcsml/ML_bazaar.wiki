@@ -9,16 +9,16 @@ From TT 2025, the reading group is arranged in collaboration with the Copenhagen
 
 # Schedules
 
-## MT 2025
-| Date           | Presenter  | Venue | Title                  |
-|----------------|------------|-------|------------------------|
-| 05/12/2025 | Michael Sachs | Copenhagen | Deriving Linear Constraints in General DAGs for Discrete Settings |
+## HT 2025
+We are in the winter break now. Will resume the series from Januaray 30th, 2026!
+
 
 ## Previous Talks
 ### MT 2025
 
 | Date           | Presenter  | Venue | Title                  |
 |----------------|------------|-------|------------------------|
+| 05/12/2025 | Michael Sachs | Copenhagen | Deriving Linear Constraints in General DAGs for Discrete Settings |
 | 28/11/2025 | Paweł Morzywołek | Copenhagen | Inference on Local Variable Importance Measures for Heterogeneous Treatment Effect |
 | 21/11/2025 | Sydney Tucker  | Oxford | Crisis Methods for Crisis Settings: Evaluating the Effectiveness of Interventions to Protect Children Amidst War and Crisis |
 | 14/11/2025 | Christine Bang | Copenhagen | Causal discovery with temporal background knowledge |
