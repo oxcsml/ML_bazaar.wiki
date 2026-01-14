@@ -13,7 +13,7 @@ We are taking the winter break now. Will resume the series from Januaray 30th, 2
 | Date           | Presenter  |  Title                 |
 |----------------|------------|------------------------|
 | 30/01/2026 | Jordan Penn |  |
-| 06/02/2026 | Emma Prevot |  |
+| 06/02/2026 | tbd |  |
 | 13/02/2026 | Fatima & Ruoxi | Special edition for Professor Frank Windmeijer's birthday!  |
 | 20/02/2026 | Break |   |
 | 27/02/2026 | Daniel Manela |   |
