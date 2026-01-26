@@ -12,7 +12,7 @@ Organizer: Linying Yang (linying.yang at stats.ox.ac.uk). Reach out with any que
 We are taking the winter break now. Will resume the series from Januaray 30th, 2026!
 | Date           | Presenter  |  Title                 |
 |----------------|------------|------------------------|
-| 30/01/2026 | Jordan Penn |  |
+| 30/01/2026 | Jordan Penn | Unsupervised causal abstraction via lossy compression |
 | 06/02/2026 | Emma Prevot |  |
 | 13/02/2026 | Fatima & Ruoxi | Special edition for Professor Frank Windmeijer's birthday!  |
 | 20/02/2026 | Break |   |
