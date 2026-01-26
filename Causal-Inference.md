@@ -16,7 +16,7 @@ We are taking the winter break now. Will resume the series from Januaray 30th, 2
 | 06/02/2026 | Emma Prevot |  |
 | 13/02/2026 | Fatima & Ruoxi | Special edition for Professor Frank Windmeijer's birthday!  |
 | 20/02/2026 | Break |   |
-| 27/02/2026 | Daniel Manela |   |
+| 27/02/2026 | Ilya Shpitser |   |
 | 06/03/2026 | Marcel Hedman |   |
 
 
