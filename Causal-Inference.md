@@ -3,7 +3,7 @@ In the causal inference reading group, we discuss papers and books related to ca
 Organizer: Linying Yang (linying.yang at stats.ox.ac.uk). Reach out with any questions, or to be added to the internal mailing list!
 
 
-* **Time**: Fridays at **10:00am UK** / **11:00am DK** (unless specified)
+* **Time**: Fridays at **10:00am UK** (unless specified)
 * **Location**: Meeting Room 3, 3rd Floor of the Statistics Department (24-29 St Giles')
 
 # Schedules
