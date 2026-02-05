@@ -9,7 +9,7 @@ Organizer: Linying Yang (linying.yang at stats.ox.ac.uk). Reach out with any que
 # Schedules
 
 ## HT 2026
-We are taking the winter break now. Will resume the series from Januaray 30th, 2026!
+
 | Date           | Presenter  |  Title                 |
 |----------------|------------|------------------------|
 | 30/01/2026 | Jordan Penn | Unsupervised causal abstraction via lossy compression |
