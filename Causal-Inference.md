@@ -12,8 +12,6 @@ Organizer: Linying Yang (linying.yang at stats.ox.ac.uk). Reach out with any que
 
 | Date           | Presenter  |  Title                 |
 |----------------|------------|------------------------|
-| 30/01/2026 | Jordan Penn | Unsupervised causal abstraction via lossy compression |
-| 06/02/2026 | Emma Prevot |  |
 | 13/02/2026 | Fatima & Ruoxi | Special edition for Professor Frank Windmeijer's birthday!  |
 | 20/02/2026 | Break |   |
 | 27/02/2026 | Ilya Shpitser |   |
@@ -21,6 +19,11 @@ Organizer: Linying Yang (linying.yang at stats.ox.ac.uk). Reach out with any que
 
 
 ## Previous Talks
+### HT 2026
+| Date           | Presenter  |  Title                 |
+|----------------|------------|------------------------|
+| 06/02/2026 | Emma Prevot | Causal Reasoning with Large Language Model |
+| 30/01/2026 | Jordan Penn | Unsupervised causal abstraction via lossy compression |
 ### MT 2025
 
 | Date           | Presenter  | Venue | Title                  |
