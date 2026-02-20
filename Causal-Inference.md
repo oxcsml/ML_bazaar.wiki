@@ -12,9 +12,7 @@ Organizer: Linying Yang (linying.yang at stats.ox.ac.uk). Reach out with any que
 
 | Date           | Presenter  |  Title                 |
 |----------------|------------|------------------------|
-| 13/02/2026 | Fatima & Ruoxi | Special edition for Professor Frank Windmeijer's birthday!  |
-| 20/02/2026 | Break |   |
-| 27/02/2026 | Ilya Shpitser |   |
+| 27/02/2026 | Ilya Shpitser | Identification is easy, factorization is hard  |
 | 06/03/2026 | Marcel Hedman |   |
 
 
@@ -22,6 +20,7 @@ Organizer: Linying Yang (linying.yang at stats.ox.ac.uk). Reach out with any que
 ### HT 2026
 | Date           | Presenter  |  Title                 |
 |----------------|------------|------------------------|
+| 13/02/2026 | Fatima & Ruoxi |  Efficient Two-Sample Instrumental Variable Estimation and Over-Identification Testing &  Weak Instrument Testing in Two-Sample Instrumental Variables Regression|
 | 06/02/2026 | Emma Prevot | Causal Reasoning with Large Language Model |
 | 30/01/2026 | Jordan Penn | Unsupervised causal abstraction via lossy compression |
 ### MT 2025
