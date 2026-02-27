@@ -12,14 +12,14 @@ Organizer: Linying Yang (linying.yang at stats.ox.ac.uk). Reach out with any que
 
 | Date           | Presenter  |  Title                 |
 |----------------|------------|------------------------|
-| 27/02/2026 | Ilya Shpitser | Identification is easy, factorization is hard  |
-| 06/03/2026 | Marcel Hedman |   |
+| 06/03/2026 | Marcel Hedman | What Can Model-Based Reinforcement Learning Teach Us About Adaptive Bayesian Experimental Design?  |
 
 
 ## Previous Talks
 ### HT 2026
 | Date           | Presenter  |  Title                 |
 |----------------|------------|------------------------|
+| 27/02/2026 | Ilya Shpitser | Identification is easy, factorization is hard  |
 | 13/02/2026 | Fatima & Ruoxi |  Efficient Two-Sample Instrumental Variable Estimation and Over-Identification Testing &  Weak Instrument Testing in Two-Sample Instrumental Variables Regression|
 | 06/02/2026 | Emma Prevot | Causal Reasoning with Large Language Model |
 | 30/01/2026 | Jordan Penn | Unsupervised causal abstraction via lossy compression |
