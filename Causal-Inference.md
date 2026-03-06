@@ -7,18 +7,26 @@ Organizer: Linying Yang (linying.yang at stats.ox.ac.uk). Reach out with any que
 * **Location**: Meeting Room 3, 3rd Floor of the Statistics Department (24-29 St Giles')
 
 # Schedules
-
-## HT 2026
+We are currently taking a break and will resume the reading group in the Trinity Term!
+## TT 2026
 
 | Date           | Presenter  |  Title                 |
 |----------------|------------|------------------------|
-| 06/03/2026 | Marcel Hedman | What Can Model-Based Reinforcement Learning Teach Us About Adaptive Bayesian Experimental Design?  |
+| 01/05/2026 | Richard Guo |   |
+| 08/05/2026 | Nancy Cartwright |   |
+| 15/05/2026 | Kyra Delray|   |
+| 22/05/2026 | Yuhao Wang |   |
+| 29/05/2026 | Daniel Manela |   |
+| 05/06/2026 | Linying Yang |   |
+| 12/06/2026 | Jun Park |   |
+| 19/06/2026 | Ruizi Yan |   |
 
 
 ## Previous Talks
 ### HT 2026
 | Date           | Presenter  |  Title                 |
 |----------------|------------|------------------------|
+| 06/03/2026 | Marcel Hedman | What Can Model-Based Reinforcement Learning Teach Us About Adaptive Bayesian Experimental Design?  |
 | 27/02/2026 | Ilya Shpitser | Identification is easy, factorization is hard  |
 | 13/02/2026 | Fatima & Ruoxi |  Efficient Two-Sample Instrumental Variable Estimation and Over-Identification Testing &  Weak Instrument Testing in Two-Sample Instrumental Variables Regression|
 | 06/02/2026 | Emma Prevot | Causal Reasoning with Large Language Model |
