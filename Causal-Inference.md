@@ -14,7 +14,7 @@ We are currently taking a break and will resume the reading group in the Trinity
 |----------------|------------|------------------------|
 | 01/05/2026 | Richard Guo |  Hunt-and-test strategies for ML-powered hypothesis testing |
 | 08/05/2026 | Daniel Manela |   |
-| 15/05/2026 | Ruizi Yan & Kyra Delray|   |
+| 15/05/2026 | Kyra Delray|   |
 | 22/05/2026 | Yuhao Wang |   |
 | 29/05/2026 | Pablo Geraldo Bastías |   |
 | 05/06/2026 | Nancy Cartwright|   |
