@@ -7,7 +7,6 @@ Organizer: Linying Yang (linying.yang at stats.ox.ac.uk). Reach out with any que
 * **Location**: Meeting Room 3, 3rd Floor of the Statistics Department (24-29 St Giles')
 
 # Schedules
-We are currently taking a break and will resume the reading group in the Trinity Term!
 ## TT 2026
 
 | Date           | Presenter  |  Title                 |
