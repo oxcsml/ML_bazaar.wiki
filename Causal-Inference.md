@@ -11,8 +11,7 @@ Organizer: Linying Yang (linying.yang at stats.ox.ac.uk). Reach out with any que
 
 | Date           | Presenter  |  Title                 |
 |----------------|------------|------------------------|
-| 01/05/2026 | Richard Guo |  Hunt-and-test strategies for ML-powered hypothesis testing |
-| 08/05/2026 | Daniel Manela |   |
+| 08/05/2026 | Daniel Manela |  Rethinking Error Control When Trials Borrow External Evidence |
 | 15/05/2026 | Kyra Delray|   |
 | 22/05/2026 | Yuhao Wang |   |
 | 29/05/2026 | Pablo Geraldo Bastías |   |
@@ -22,6 +21,10 @@ Organizer: Linying Yang (linying.yang at stats.ox.ac.uk). Reach out with any que
 
 
 ## Previous Talks
+### TT 2026
+| Date           | Presenter  |  Title                 |
+|----------------|------------|------------------------|
+| 01/05/2026 | Richard Guo |  Hunt-and-test strategies for ML-powered hypothesis testing |
 ### HT 2026
 | Date           | Presenter  |  Title                 |
 |----------------|------------|------------------------|
