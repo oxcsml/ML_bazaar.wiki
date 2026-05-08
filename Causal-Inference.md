@@ -11,8 +11,8 @@ Organizer: Linying Yang (linying.yang at stats.ox.ac.uk). Reach out with any que
 
 | Date           | Presenter  |  Title                 |
 |----------------|------------|------------------------|
-| 08/05/2026 | Daniel Manela |  Rethinking Error Control When Trials Borrow External Evidence |
-| 15/05/2026 | Kyra Delray|   |
+
+| 15/05/2026 | Kyra Delray| Building Equitable Dynamic Treatment Regimes for Women in Digital Health  |
 | 22/05/2026 | Yuhao Wang |   |
 | 29/05/2026 | Pablo Geraldo Bastías |   |
 | 05/06/2026 | Nancy Cartwright|   |
@@ -24,7 +24,9 @@ Organizer: Linying Yang (linying.yang at stats.ox.ac.uk). Reach out with any que
 ### TT 2026
 | Date           | Presenter  |  Title                 |
 |----------------|------------|------------------------|
+| 08/05/2026 | Daniel Manela |  Rethinking Error Control When Trials Borrow External Evidence |
 | 01/05/2026 | Richard Guo |  Hunt-and-test strategies for ML-powered hypothesis testing |
+
 ### HT 2026
 | Date           | Presenter  |  Title                 |
 |----------------|------------|------------------------|
