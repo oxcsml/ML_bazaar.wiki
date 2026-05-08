@@ -11,7 +11,6 @@ Organizer: Linying Yang (linying.yang at stats.ox.ac.uk). Reach out with any que
 
 | Date           | Presenter  |  Title                 |
 |----------------|------------|------------------------|
-
 | 15/05/2026 | Kyra Delray| Building Equitable Dynamic Treatment Regimes for Women in Digital Health  |
 | 22/05/2026 | Yuhao Wang |   |
 | 29/05/2026 | Pablo Geraldo Bastías |   |
