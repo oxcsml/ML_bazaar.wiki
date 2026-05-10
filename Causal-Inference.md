@@ -16,7 +16,7 @@ Organizer: Linying Yang (linying.yang at stats.ox.ac.uk). Reach out with any que
 | 29/05/2026 | Pablo Geraldo Bastías |   |
 | 05/06/2026 | Nancy Cartwright|   |
 | 12/06/2026 | Jun Park |   |
-| 19/06/2026 | Linying Yang |   |
+| 19/06/2026 | (Cancel - CIF workshop) |   |
 
 
 ## Previous Talks
