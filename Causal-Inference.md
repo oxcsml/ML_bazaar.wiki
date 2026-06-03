@@ -11,7 +11,7 @@ Organizer: Linying Yang (linying.yang at stats.ox.ac.uk). Reach out with any que
 
 | Date           | Presenter  |  Title                 |
 |----------------|------------|------------------------|
-| 12/06/2026 | Jun Park |   |
+| 12/06/2026 | Jun Park |   Causal Spaces: A Measure-Theoretic Axiomatisation of Causality |
 | 19/06/2026 | Cancelled - CIF workshop |   |
 
 
