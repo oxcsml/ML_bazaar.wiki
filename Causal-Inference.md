@@ -11,7 +11,7 @@ Organizer: Linying Yang (linying.yang at stats.ox.ac.uk). Reach out with any que
 
 | Date           | Presenter  |  Title                 |
 |----------------|------------|------------------------|
-| 29/05/2026 | Pablo Geraldo Bastías |  Stratified victimization and its impact on students’ outcomes: Evidence from Chilean administrative records |
+
 | 05/06/2026 | Cancelled - speaker couldn't make it|   |
 | 12/06/2026 | Jun Park |   |
 | 19/06/2026 | Cancelled - CIF workshop |   |
