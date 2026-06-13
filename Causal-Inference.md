@@ -7,18 +7,13 @@ Organizer: Linying Yang (linying.yang at stats.ox.ac.uk). Reach out with any que
 * **Location**: Meeting Room 3, 3rd Floor of the Statistics Department (24-29 St Giles')
 
 # Schedules
-## TT 2026
-
-| Date           | Presenter  |  Title                 |
-|----------------|------------|------------------------|
-| 12/06/2026 | Jun Park |   Causal Spaces: A Measure-Theoretic Axiomatisation of Causality |
-| 19/06/2026 | Cancelled - CIF workshop |   |
-
+We will resume the causal inference reading group MT 2026!
 
 ## Previous Talks
 ### TT 2026
 | Date           | Presenter  |  Title                 |
 |----------------|------------|------------------------|
+| 12/06/2026 | Jun Park |   Causal Spaces: A Measure-Theoretic Axiomatisation of Causality |
 | 29/05/2026 | Pablo Geraldo Bastías |  Stratified victimization and its impact on students’ outcomes: Evidence from Chilean administrative records |
 | 22/05/2026 | Yuhao Wang |  Latent confounding in high-dimensional nonlinear models |
 | 15/05/2026 | Kyra Delray| Building Equitable Dynamic Treatment Regimes for Women in Digital Health  |
