@@ -1,7 +1,25 @@
-In these meetings, we invite speakers to present on a variety of topics addressing theoretical aspects of machine learning. These meetings are open to members of any department. For people who wish to attend remotely – please contact Simon for access to the Zoom call.
+The Learning Theory and Statistical Optimization seminar series brings together researchers interested in the theoretical foundations of machine learning, statistics, and optimization. We invite speakers to present recent advances and open problems in these areas. The seminars are open to members of all departments.
 
-**Organisers**: [Patrick Rebeschini](http://www.stats.ox.ac.uk/~rebeschi/), [Varun Kanade](https://www.cs.ox.ac.uk/people/varun.kanade/website/), [Simon Vary](https://simonvary.github.io)
+For those wishing to attend remotely, please contact Debolina for the Teams meeting link.
+
+**Organisers**: [Patrick Rebeschini](http://www.stats.ox.ac.uk/~rebeschi/), [Varun Kanade](https://www.cs.ox.ac.uk/people/varun.kanade/website/), [Benjamin Dupuis](https://benjidupuis.github.io/),[Debolina Paul](https://scholar.google.com/citations?hl=en&user=TDakv1QAAAAJ)
+
 ## Schedule
+
+### Hilary 2027
+
+This term, the seminars will take place on **Mondays of Weeks 1, 3, 5, and 7**, from **16:00 to 17:00 (UK time)**, with the exception of Week 3, when the seminar will take place from **17:00 to 18:00**.
+
+Date | Week | Time (UK) | Speaker | Title | Location
+----- | ----- | ----- | ----- | ----- | -----
+18 January | 1 | 16:00–17:00 | [Hanlin Zhang](https://hanlin-zhang.com/) | TBA | TBA
+1 February | 3 | 17:00–18:00 | [Dylan Foster](https://dylanfoster.net/) | TBA | TBA
+15 February | 5 | 16:00–17:00 | [Nikita Zhivotovskiy](https://www.stat.berkeley.edu/~zhivotovskiy/) | TBA | TBA
+1 March | 7 | 16:00–17:00 | [Spencer Frei](https://spencerfrei.github.io/) | TBA | TBA
+
+***
+
+## Previous talks
 
 ### Hilary 2025
 
@@ -50,7 +68,6 @@ Date | Speaker | Title
 03/11 | Alex Buna-Marginean | First Order Methods through Fenchel Games  [(paper)](https://arxiv.org/pdf/2111.11309.pdf)
 
 ***
-## Previous talks
 
 ### Trinity 2023
 Date | Speaker | Title
