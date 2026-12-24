@@ -1,6 +1,6 @@
 The Learning Theory and Statistical Optimization seminar series brings together researchers interested in the theoretical foundations of machine learning, statistics, and optimization. We invite speakers to present recent advances and open problems in these areas. The seminars are open to members of all departments.
 
-The seminars will take place in the **Department of Statistics** (room to be announced). For those wishing to attend remotely, please contact Debolina for the Microsoft Teams meeting link.
+The seminars will take place in the **Department of Statistics** (room to be announced). For those wishing to attend remotely, please contact Debolina (debolina.paul@stats.ox.ac.uk) for the Microsoft Teams meeting link.
 
 **Organisers**: [Patrick Rebeschini](http://www.stats.ox.ac.uk/~rebeschi/), [Varun Kanade](https://www.cs.ox.ac.uk/people/varun.kanade/website/), [Benjamin Dupuis](https://benjidupuis.github.io/), [Debolina Paul](https://scholar.google.com/citations?hl=en&user=TDakv1QAAAAJ)
 
